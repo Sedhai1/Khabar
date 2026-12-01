@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-01-am",
+  "generated_at": "2026-12-01T06:14:00+05:45",
+  "markets": {
+    "as_of": "अमेरिकी बजार: सोमबार, नोभेम्बर ३० को बन्द · NEPSE: सोमबार, नोभेम्बर ३० (मंसिर १४) को बन्द · डलर: नेपाल राष्ट्र बैंकको मंगलबार, डिसेम्बर १ को खरिद दर (बिक्री दर रु १४७.९९) · ब्रेन्ट तेल: सोमबार, नोभेम्बर ३० को बन्द",
+    "items": [
+      {"name": "S&P 500", "value": 7344.73, "change_pct": 0.65, "source": "द मोट्ली फुल", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"},
+      {"name": "Nasdaq Composite", "value": 24479.21, "change_pct": 1.45, "source": "द मोट्ली फुल", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"},
+      {"name": "Dow Jones", "value": 50823.73, "change_pct": 0.10, "source": "द मोट्ली फुल", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"},
+      {"name": "NEPSE", "value": 2616.64, "change_pct": -0.44, "source": "नेप्से ट्रेडिङ", "url": "https://nepsetrading.com/nepse-leaks/post/2064"},
+      {"name": "डलर (USD→NPR)", "value": 147.39, "unit": "रु", "change_pct": null, "source": "नेपाल राष्ट्र बैंक (रातोपाटी)", "url": "https://english.ratopati.com/story/88986/this-is-the-foreign-exchange-rate-on-tuesday"},
+      {"name": "ब्रेन्ट तेल", "value": 95.66, "unit": "$", "change_pct": 0.23, "source": "द सर्किट्री (सीएनबीसीअनुसार)", "url": "https://thecircuitry.to/article/brent-settles-at-9566-and-wti-at-8240-after-a-21-november-drop-mx3sbt8z"}
+    ]
+  },
+  "stories": [
+    {
+      "section": "nepal",
+      "title": "सरकारले अर्थतन्त्र चलायमान बनाउन २५ बुँदे सुधार कार्यक्रम ल्यायो, घरायसी बिजुलीमा भ्याट १ प्रतिशतमा झर्ने",
+      "summary": "अर्थमन्त्री स्वर्णिम वाग्लेले सोमबार २५ बुँदे आर्थिक सुधार कार्यक्रम सार्वजनिक गरे। यसअनुसार महिनामा १५० युनिटभन्दा बढी बिजुली खपत गर्ने घरायसी ग्राहकले तिर्ने भ्याट ५ प्रतिशतबाट घटेर १ प्रतिशत हुनेछ, जुन डिसेम्बरको मध्यदेखि लागू हुनेछ। घरबाहेकका ग्राहकको १३ प्रतिशत भ्याट भने यथावत् रहन्छ। कार्यक्रममा पहिलो पटक घर किन्नेलाई ८० प्रतिशतसम्म कर्जा र ४० वर्षे अवधि, साना तथा मझौला उद्योगलाई पुनरुत्थान कर्जा, गैरआवासीय नेपालीलाई नागरिकसरह लगानी र सम्पत्ति किन्ने अधिकार, तथा इमानदार व्यापार असफलतालाई फौजदारी होइन आर्थिक दायित्व मात्र मान्ने कानुन संशोधनका बुँदा छन्।",
+      "unverified": "बिजुलीको भ्याट घटाउने निर्णय लागू हुने मिति स्रोतअनुसार फरक छ: रिपब्लिकाअनुसार डिसेम्बर १७, अन्नपूर्ण एक्सप्रेसअनुसार डिसेम्बर १६।",
+      "sources": [
+        {"name": "द अन्नपूर्ण एक्सप्रेस", "url": "https://theannapurnaexpress.com/story/69201/"},
+        {"name": "रिपब्लिका", "url": "https://myrepublica.nagariknetwork.com/news/govt-cuts-electricity-vat-for-household-consumers-to-1-percent-38-30.html"},
+        {"name": "काठमाडौं पोस्ट (शीर्षक)", "url": "https://kathmandupost.com/money/2026/11/30/government-unveils-25-point-reform-package-to-revive-sluggish-economy"}
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "भोटेकोशी बाढीपीडितलाई घर बनाउन ८ लाखसम्म अनुदान, ऋणमा ब्याज छुट दिने सरकारको घोषणा",
+      "summary": "भदौ (अगस्ट २६) मा आएको रसुवा–भोटेकोशी बाढीपीडितका लागि सरकारले राहत प्याकेज घोषणा गरेको छ। पूरै भत्किएका घर बनाउन हिमाली जिल्लामा ८ लाख, पहाडमा ७ लाख र तराईमा ६ लाख रुपैयाँसम्म अनुदान दिइने र घर बनाउन प्रति परिवार २५ लाख रुपैयाँसम्म सहुलियत ऋण दिने तयारी छ। बाढीले प्रभावित व्यवसायीको ऋणमा १२ महिनाको ब्याज अनुदान दिइनेछ, र ऋणी मरेका वा व्यवसाय पूरै नष्ट भएकाहरूको ऋण र ब्याजको केही अंश मिनाहा गर्न ९० दिनभित्र निर्देशिका आउनेछ। क्षतिग्रस्त सडक र पुलको ठेक्का डिसेम्बर १५ भित्र आह्वान गरिनेछ।",
+      "impact": "अनलाइनखबरका अनुसार यो बाढीले झन्डै ८ हजार घरमा क्षति पुर्‍याएको अनुमान छ।",
+      "sources": [
+        {"name": "काठमाडौं पोस्ट", "url": "https://kathmandupost.com/money/2026/11/30/government-offers-interest-subsidies-to-bhotekoshi-flood-hit-borrowers"},
+        {"name": "अनलाइनखबर", "url": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html"}
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "अध्यादेश सरकारलाई पुनर्विचारका लागि फिर्ता पठाउन कानुनविद्को राष्ट्रपतिलाई सुझाव",
+      "summary": "राष्ट्रपति रामचन्द्र पौडेलले सोमबार साँझ शीतल निवासमा नेपाल बार एसोसिएसनका अध्यक्ष विजयप्रसाद मिश्रसहित वरिष्ठ अधिवक्ताहरूसँग तीन अध्यादेशबारे परामर्श गरे। रातोपाटीका अनुसार कानुनविद्हरूले तीनवटै अध्यादेश संविधानको धारा ११४ विपरीत भएकाले तुरुन्तै जारी नगरी प्रधानमन्त्रीलाई पत्र लेखेर पुनर्विचारका लागि फिर्ता पठाउन सुझाव दिए। अध्यादेशहरू प्रेस काउन्सिल ऐन संशोधन, नेपाल वायुसेवा निगममा अस्थायी नियुक्ति, र जेनजी आन्दोलनका घटनाको छानबिन, क्षतिपूर्ति र मेलमिलाप आयोगसँग सम्बन्धित छन्।",
+      "sides": [
+        {"who": "प्रधानमन्त्री बालेन्द्र शाह (शीतल निवासका स्रोतअनुसार)", "says": "जेनजी अध्यादेशको दीर्घकालीन असर छैन र जेनजी प्रतिनिधिसँगको सम्झौता लागू गर्न यो तुरुन्त आवश्यक छ।"},
+        {"who": "कानुनविद् र नेपाल पत्रकार महासंघ", "says": "अध्यादेश संविधानको धारा ११४ विपरीत छन्; प्रेस काउन्सिल अध्यादेशले प्रेस र अभिव्यक्ति स्वतन्त्रता खुम्च्याउन सक्छ।"}
+      ],
+      "sources": [
+        {"name": "रातोपाटी", "url": "https://www.ratopati.com/story/608661/legal-experts-suggestion-to-the-president-send-the-ordinance-back-to-the-government"},
+        {"name": "काठमाडौं पोस्ट", "url": "https://kathmandupost.com/politics/2026/11/30/president-to-consult-constitutional-experts-on-pending-ordinances"},
+        {"name": "अनलाइनखबर (शीर्षक)", "url": "https://www.onlinekhabar.com/2026/11/2068279/experts-tell-president-about-ordinance-if-you-disagree-tell-the-prime-minister"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "स्पेनको निर्वाचनमा प्रधानमन्त्री सान्चेजको दल पराजित, दक्षिणपन्थी पीपी र भोक्सको बहुमत",
+      "summary": "स्पेनको आम निर्वाचनमा ९९ प्रतिशतभन्दा बढी मत गनिँदा फेइखोको नेतृत्वको रूढिवादी पपुलर पार्टी (पीपी) ले ३५० सिटको संसद्मा १३२ सिट जितेको छ। प्रधानमन्त्री पेद्रो सान्चेजको सोसलिस्ट पार्टीले ११६ र अति दक्षिणपन्थी भोक्सले ५२ सिट पाएका छन्। पीपी र भोक्स मिल्दा बहुमत पुग्छ, र यससँगै सान्चेजको आठ वर्षे सरकार अन्त्य हुने भएको छ। मतदान ७९.५२ प्रतिशत भयो।",
+      "sides": [
+        {"who": "पीपी नेता फेइखो (एबीसी न्युजअनुसार)", "says": "भोक्सले बाहिरबाट समर्थन गर्ने अल्पमत सरकार चाहन्छन्, गठबन्धन गर्ने कुरा अझै पुष्टि गरेका छैनन्।"},
+        {"who": "भोक्स पार्टी", "says": "संसदमा आफ्नो सिट अनुपातमा मन्त्री पद माग्ने बताएको छ।"}
+      ],
+      "sources": [
+        {"name": "एबीसी न्युज (अस्ट्रेलिया)", "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758"},
+        {"name": "बीबीसी नेपाली (शीर्षक)", "url": "https://www.bbc.com/nepali/articles/c6n83vrv759go?at_medium=RSS&at_campaign=rss"},
+        {"name": "काठमाडौं पोस्ट (शीर्षक)", "url": "https://kathmandupost.com/world/2026/11/30/spain-s-conservatives-win-election-expected-to-govern-with-far-right"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "जापोरिज्जिया आणविक केन्द्रको बिजुली लाइन मर्मत गर्न डिसेम्बर ५ देखि स्थानीय युद्धविरामको रुसी प्रस्ताव",
+      "summary": "रुसको सरकारी आणविक कम्पनी रोसाटमका प्रमुख अलेक्सेई लिखाचेभले युक्रेनको रुसी नियन्त्रणमा रहेको जापोरिज्जिया आणविक केन्द्रमा बिजुली ल्याउने 'फेरोस्प्लाभ्ना' लाइन मर्मत गर्न डिसेम्बर ५ देखि स्थानीय युद्धविराम प्रस्ताव गरेका छन्। केन्द्रले बिजुली उत्पादन गर्दैन, तर रिएक्टरको इन्धन चिसो राख्न बिजुली चाहिन्छ, र अहिले डिजेल जेनेरेटरबाट काम चलाइएको छ। संयुक्त राष्ट्रसंघको आणविक निगरानी निकाय आईएईएले दुवै पक्षसँग युद्धविरामका लागि काम गरिरहेको बताएको थियो। रोसाटमका अनुसार युक्रेनले अझै जवाफ दिएको छैन।",
+      "sources": [
+        {"name": "रोयटर्स (द प्रिन्ट)", "url": "https://theprint.in/world/russia-proposes-local-ceasefire-from-december-5-to-repair-power-line-to-zaporizhzhia-nuclear-plant/3113794/"},
+        {"name": "रोयटर्स (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "इरान युद्ध: साउदीको ग्यास केन्द्रमा ड्रोन आक्रमण, होर्मुजमा अमेरिकाले इरानी ड्रोन डुंगा नष्ट गर्‍यो",
+      "summary": "साउदी नेतृत्वको गठबन्धनका प्रवक्ता तुर्की अल–मालिकीका अनुसार सोमबार साउदी अरबको खामिस मुसैत सहरमा रहेको एउटा निजी ग्यास केन्द्रमा हुथी विद्रोहीको ड्रोन आक्रमण भयो। यसले सानो आगलागी भयो तर कोही घाइते भएनन् र काममा असर परेन। अमेरिकी सैन्य कमान्ड सेन्टकमले नोभेम्बर २९ मा होर्मुज जलडमरूमध्यमा बारुदी सुरुङ बिछ्याउन खोजिरहेको इरानी चालकरहित डुंगा सुरुङ राख्नुअघि नै नष्ट गरेको बताएको छ।",
+      "sides": [
+        {"who": "साउदी नेतृत्वको गठबन्धन", "says": "आक्रमण हुथीको ड्रोनबाट भएको हो, क्षति सीमित छ।"},
+        {"who": "हुथी (अल जजिराको शीर्षकअनुसार)", "says": "हुथीले आक्रमणको दाबी गरेका छन्।"}
+      ],
+      "sources": [
+        {"name": "मिडल इस्ट आई", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-gas-facility-khamis-mushait-attacked-houthis"},
+        {"name": "खलिज टाइम्स", "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-30-2026"},
+        {"name": "अल जजिरा (शीर्षक)", "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss"}
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "किम जोङ उन निजी रेलबाट चीन पुगे, सी जिनपिङसँग वार्ता हुने",
+      "summary": "उत्तर कोरियाका नेता किम जोङ उन सोमबार साँझ प्योङयाङबाट निजी रेलमा चीनको राजकीय भ्रमणका लागि हिँडे। उनीसँग पत्नी री सोल–जु, विदेशमन्त्री चोए सोन हुई र पार्टीका वरिष्ठ नेता छन्। जापानी सञ्चारमाध्यमका अनुसार रेल मंगलबार बिहान करिब १ बजे सीमा नदीको पुल तरेर चीनको दान्दोङ पुग्यो। चिनियाँ विदेश मन्त्रालयका अनुसार राष्ट्रपति सी जिनपिङले स्वागत समारोह, भोज र साझा चासोका विषयमा वार्ता गर्नेछन्। सी र किमबीच अन्तिम भेट यसै वर्ष जुनमा प्योङयाङमा भएको थियो।",
+      "sources": [
+        {"name": "एएफपी (याहू न्युज)", "url": "https://www.yahoo.com/news/world/articles/north-korean-leader-kim-jong-022324353.html"},
+        {"name": "सउल इकोनोमिक डेली", "url": "https://en.sedaily.com/politics/2026/12/01/kim-jong-un-travels-to-china-with-wife-top-party-officials"},
+        {"name": "बीबीसी (शीर्षक)", "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"}
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "भारतको लोकसभामा सिट ८५० पुर्‍याउने परिसीमन विधेयकमा आज मतदान",
+      "summary": "भारतको लोकसभामा आज मंगलबार दिउँसो ४ बजे परिसीमन (दोस्रो) विधेयक र १३२औँ संविधान संशोधन विधेयकमाथि मतदान हुँदैछ। प्रस्तावअनुसार लोकसभाको अधिकतम सिट ८५० हुनेछ, हरेक राज्यको सिट ५० प्रतिशतले बढ्नेछ, र सिट बाँडफाँटका लागि जनसंख्या २०५१ सम्म स्थिर राखिनेछ। संविधान संशोधन भएकाले दुवै सदनमा दुईतिहाइ मत चाहिन्छ; राज्यसभामा डिसेम्बर २ र ३ मा विशेष बैठक हुनेछ। अप्रिलमा यसअघिको संस्करण लोकसभामा पराजित भएको थियो।",
+      "sides": [
+        {"who": "सरकार पक्ष", "says": "पीटीआईलाई एक अधिकारीले दुईतिहाइभन्दा बढी, ३७१ सांसदको समर्थन रहेको दाबी गरे; डीएमके र आन्ध्रका मुख्यमन्त्री नायडूले पनि समर्थन गरेका छन्।"},
+        {"who": "कांग्रेस", "says": "लोकसभालाई ८५० सिट बनाउँदा लोकतन्त्र कमजोर हुन सक्ने भन्दै विरोध जारी राखेको छ।"}
+      ],
+      "sources": [
+        {"name": "साउथ म्याटर्स", "url": "https://www.southmatters.com/national/delimitation-second-bill-tabled-lok-sabha-850-seats-vote-december-1-2026/"},
+        {"name": "द हिन्दु (शीर्षक)", "url": "https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece"}
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "भारतको अर्थतन्त्र जुलाई–सेप्टेम्बरमा ७.९ प्रतिशतले बढ्यो",
+      "summary": "भारत सरकारको तथ्यांक मन्त्रालयले सोमबार सार्वजनिक गरेको तथ्यांकअनुसार जुलाई–सेप्टेम्बर त्रैमासमा भारतको अर्थतन्त्र (जीडीपी) ७.९ प्रतिशतले बढ्यो, जुन अघिल्लो त्रैमासको ७.८ प्रतिशतभन्दा केही बढी हो र अर्थशास्त्रीको अनुमानभन्दा माथि छ। उद्योग र सेवा क्षेत्र बलियो रह्यो, तर कृषि २.१ प्रतिशतले मात्र बढ्यो। प्रधानमन्त्री मोदीले भारत विश्वको 'उज्यालो बिन्दु' बनिरहेको बताए।",
+      "unverified": "उत्पादन (म्यानुफ्याक्चरिङ) क्षेत्रको वृद्धिदर स्रोतअनुसार फरक छ: स्क्रोलअनुसार १२ प्रतिशत, डीडी न्युजअनुसार ९.३ प्रतिशत।",
+      "sources": [
+        {"name": "डीडी न्युज", "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"},
+        {"name": "स्क्रोल", "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre"},
+        {"name": "सीएनबीसी (शीर्षक)", "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"}
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "नोभेम्बरमा कच्चा तेल १८ प्रतिशतभन्दा बढी सस्तियो; अमेरिकी सेयर बजार महिनाको अन्तिम दिन उकालो",
+      "summary": "सोमबार ब्रेन्ट कच्चा तेल प्रति ब्यारेल ९५.६६ डलरमा बन्द भयो; नोभेम्बर महिनाभर यो १८ प्रतिशतभन्दा बढी घट्यो। अमेरिकी तेल (WTI) महिनाभरमा झन्डै २१ प्रतिशत घट्यो, जुन मार्च २०२० यताकै ठूलो मासिक गिरावट हो। मध्यपूर्वबाट तेल निर्यात फेरि बढ्दा विश्वमा आपूर्ति बढी हुने अनुमानले मूल्य घटेको हो। उता अमेरिकी सेयर बजार सोमबार AI कम्पनीको सेयर फेरि बढ्दा उकालो लाग्यो; गुगलको मूल कम्पनी अल्फाबेट ७ प्रतिशतभन्दा बढी चढ्यो। तैपनि एसएन्डपी ५०० र नास्डाकका लागि यो २००८ यताकै सबैभन्दा कमजोर नोभेम्बर रह्यो।",
+      "sources": [
+        {"name": "द सर्किट्री", "url": "https://thecircuitry.to/article/brent-settles-at-9566-and-wti-at-8240-after-a-21-november-drop-mx3sbt8z"},
+        {"name": "द मोट्ली फुल", "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"},
+        {"name": "सीएनबीसी (शीर्षक)", "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"}
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "एन्थ्रोपिकले अर्को AI मोडलको तालिम छ हप्ता पछि सार्‍यो, AI को गति नियन्त्रण गर्ने कानुन माग",
+      "summary": "AI कम्पनी एन्थ्रोपिकका प्रमुख डारियो अमोडेईले आफ्नो लेखमा कम्पनीको अर्को ठूलो मोडलको प्रारम्भिक तालिम कम्तीमा छ हप्ता, नोभेम्बरबाट जनवरीसम्म, पछि सारिएको बताए। मोडलको सुरक्षा र मानिसको हितअनुसार चल्ने क्षमता (अलाइनमेन्ट) सुधार्न १०० भन्दा बढी प्राविधिक कर्मचारीलाई सुरक्षा काममा सारिएको छ। उनले निश्चित क्षमता पुगेका मोडललाई सुरक्षा सुधार नभई तालिम वा प्रयोग गर्न रोक्ने, सरकारी वा तेस्रो पक्षबाट अनिवार्य परीक्षण गराउने, र AI ले आफैँलाई छिटो सुधार्ने क्रममा ६० देखि ९० दिन पर्खाइ राख्ने कानुन प्रस्ताव गरेका छन्। टेकक्रन्चको शीर्षकअनुसार ओपनएआईले पनि AI को गति नियन्त्रण गर्ने कुरामा सहमति जनायो, तर विस्तृत विवरण दिएन।",
+      "sides": [
+        {"who": "अमोडेई", "says": "उच्च सुरक्षा मापदण्ड कायम राख्न ढिलाइ गरिएको हो; यो कुनै विशेष घटनाको प्रतिक्रिया होइन।"},
+        {"who": "आलोचक (ल–एआईका चार्ली बुलक)", "says": "लेखमा भनिएको भए पनि एन्थ्रोपिकले व्यवहारमा कडा सुरक्षा कानुनको विरोधमा लबिइङ गर्दै आएको छ।"}
+      ],
+      "sources": [
+        {"name": "टेकक्रन्च", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"},
+        {"name": "द भर्ज (शीर्षक)", "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"},
+        {"name": "टेकक्रन्च (शीर्षक)", "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"}
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "अमेजनले माइक्रोसफ्ट र गुगलसँग प्रतिस्पर्धा गर्न AI सहितको कागजात, स्प्रेडसिट र स्लाइड एप ल्यायो",
+      "summary": "अमेजनको क्लाउड कम्पनी एडब्लुएसले सोमबार 'क्विक' नामक कार्यस्थलभित्र क्विक डक्स, क्विक सिट्स र क्विक स्लाइड्स एप घोषणा गर्‍यो। यी एपमा कर्मचारी र AI एजेन्ट (आफैँ काम गर्ने AI सहायक) सँगै काम गर्छन्: एजेन्टले तथ्यांक अद्यावधिक गर्ने, टिप्पणीको जवाफ दिने र सुधार सुझाउने गर्छ, जुन मानिसले स्वीकृत गर्नुपर्छ। क्विक डक्स डिसेम्बरमा र अरू दुई जनवरी २०२७ मा परीक्षणका रूपमा खुल्नेछन्। यी एप माइक्रोसफ्ट ३६५ र गुगल वर्कस्पेससँग प्रतिस्पर्धा गर्ने गरी ल्याइएका हुन्।",
+      "sources": [
+        {"name": "टेकक्रन्च", "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"},
+        {"name": "द नेक्स्ट वेब", "url": "https://thenextweb.com/news/aws-quick-docs-sheets-slides-microsoft-365-google-workspace"},
+        {"name": "द भर्ज (शीर्षक)", "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"}
+      ]
+    }
+  ]
+}
