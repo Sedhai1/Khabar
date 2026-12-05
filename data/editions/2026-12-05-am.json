@@ -1,0 +1,312 @@
+{
+ "id": "2026-12-05-am",
+ "generated_at": "2026-12-05T06:40:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार: शुक्रबार, डिसेम्बर ४ को बन्द · NEPSE: शुक्रबार, मंसिर १८ (डिसेम्बर ४) को बन्द · डलर: नेपाल राष्ट्र बैंकको शुक्रबार, मंसिर १८ (डिसेम्बर ४) को खरिद दर (बिक्री दर रु १४९.०४) · ब्रेन्ट तेल: शुक्रबार, डिसेम्बर ४ को बन्द मूल्य",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7297.07,
+    "change_pct": -1.47,
+    "source": "द लाइब्रेरी (क्लोजिङ रिपोर्ट)",
+    "url": "https://thelibraryestate.com/united-states-markets-closing-report-tech-selloff-deepens-at-the-close-as-ai-shares-slide-dec-4-2026/"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 24186.78,
+    "change_pct": -2.37,
+    "source": "द लाइब्रेरी (क्लोजिङ रिपोर्ट)",
+    "url": "https://thelibraryestate.com/united-states-markets-closing-report-tech-selloff-deepens-at-the-close-as-ai-shares-slide-dec-4-2026/"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 50760.79,
+    "change_pct": -0.77,
+    "source": "द लाइब्रेरी (क्लोजिङ रिपोर्ट)",
+    "url": "https://thelibraryestate.com/united-states-markets-closing-report-tech-selloff-deepens-at-the-close-as-ai-shares-slide-dec-4-2026/"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2608.78,
+    "change_pct": -0.62,
+    "source": "रातोपाटी",
+    "url": "https://www.ratopati.com/story/609556/nepse-index-drops-by-1616-points-turnover-close-to-45-billion"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 148.44,
+    "unit": "रु",
+    "change_pct": null,
+    "source": "नेपाल राष्ट्र बैंक (कान्तिपुर)",
+    "url": "https://ekantipur.com/business/2026/12/04/december-4-2026-whats-the-exchange-rate.html"
+   },
+   {
+    "name": "ब्रेन्ट तेल",
+    "value": 91.63,
+    "unit": "$",
+    "change_pct": -1.4,
+    "source": "ब्लुमबर्ग (रिगजोन)",
+    "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "पर्यटन बोर्डको प्रमुख बन्ने योग्यता अध्यादेशबाट फेरियो, छनोट चलिरहेका बेला गरिएको संशोधनमा विवाद",
+   "summary": "राष्ट्रपति रामचन्द्र पौडेलले बिहीबार जारी गरेको संस्कृति, पर्यटन र नागरिक उड्डयनसम्बन्धी अध्यादेशले नेपाल पर्यटन बोर्डको प्रमुख कार्यकारी अधिकृत (सीईओ) बन्ने योग्यता बदलेको छ। पहिले स्नातकोत्तर गरेपछि पर्यटन क्षेत्रमा १० वर्षको अनुभव चाहिन्थ्यो; अब स्नातकोत्तरअघिको अनुभव पनि गनिने भएको छ। बोर्ड करिब सात महिनादेखि नेतृत्वविहीन छ र सीईओ छनोटमा ३८ आवेदकमध्ये ८ जना अन्तिम सूचीमा छन्। अध्यादेशले नेपाल वायुसेवा निगममा पद खाली हुँदा सरकारले अस्थायी नियुक्ति गर्न पाउने र पर्यटन बोर्डमातहत छुट्टै सचिवालय बनाउन सकिने व्यवस्था पनि गरेको छ।",
+   "sides": [
+    {
+     "who": "सरकार र छनोट समिति",
+     "says": "पर्यटन सचिव मुकुन्द निरौलाका अनुसार सीईओ छनोट पुरानै कानुनअनुसार हुनेछ र अध्यादेश स्पष्टताका लागि मात्र ल्याइएको हो; छनोट उपसमितिले स्नातकोत्तर र १० वर्षको अनुभवलाई छुट्टाछुट्टै योग्यता मानेको र कानुनी सल्लाह लिएको बताएको छ। सरकारले २०२६–२०३५ लाई 'पर्यटन दशक' घोषणा गरेकाले कार्यान्वयन संयन्त्र चाहिने तर्क गरेको छ।"
+    },
+    {
+     "who": "आलोचक",
+     "says": "वरिष्ठ अधिवक्ता गान्धी पण्डितले छनोट चलिरहेका बेला कानुन फेर्नु कुनै खास व्यक्तिका लागि गरिएजस्तो देखिने बताए; सभामुख डोलप्रसाद अर्याल र पूर्वबोर्ड सदस्य अच्युत गुरागाईंले यी विषय अत्यावश्यक नभएकाले संसद्बाटै पारित गर्न सकिने तर्क गरेका छन्।"
+    }
+   ],
+   "unverified": "अनलाइनखबर र रातोपाटीले नाम नखुलाइएका स्रोतलाई उद्धृत गर्दै यो संशोधन एक जना उम्मेदवारलाई लाभ पुर्‍याउन गरिएको दाबी छापेका छन्; सम्बन्धित उम्मेदवारले आफू योग्य रहेको बताएका छन्।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2070381/law-amended-to-make-ineligible-person-ceo-of-tourism-board"
+    },
+    {
+     "name": "रातोपाटी",
+     "url": "https://www.ratopati.com/story/609526/four-points-of-the-tourism-and-civil-aviation-ordinance-the-manipulation-of-self-centered-appointments"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "बेलायती विश्वविद्यालयको विदेशी विद्यार्थी भर्ना इजाजत खारेज, करिब ३०० नेपाली प्रभावित",
+   "summary": "बेलायती गृह मन्त्रालयले बिहीबार (डिसेम्बर ३) बकिङ्घमशायर न्यू युनिभर्सिटीको अन्तर्राष्ट्रिय विद्यार्थीलाई भिसा दिलाउने 'स्पोन्सर लाइसेन्स' खारेज गरेको छ। विश्वविद्यालयका विदेशी विद्यार्थीमध्ये पढाइ पूरा गर्नेको दर ७३ प्रतिशत मात्र रहेको (न्यूनतम ८५ प्रतिशत चाहिने) र हाजिरी तथा अभिलेख राख्ने काममा कमजोरी देखिएको मन्त्रालयले जनाएको छ। सन् २०२४/२५ मा त्यहाँ १ हजार ५३० विदेशी विद्यार्थी थिए; अनलाइनखबरका अनुसार तीमध्ये करिब ३०० नेपाली छन्। विश्वविद्यालयले अब नयाँ विदेशी विद्यार्थी भर्ना गर्न पाउँदैन र प्रभावित विद्यार्थीलाई अर्को विश्वविद्यालयमा सर्न सघाउन सरकारले कार्यदल बनाउने भएको छ।",
+   "sides": [
+    {
+     "who": "बेलायती गृह मन्त्रालय",
+     "says": "आप्रवासन मन्त्री जो ह्वाइटले विद्यार्थी भर्ना गर्ने हरेक संस्थाले नियम मान्नुपर्ने बताइन्; मन्त्रालयका अनुसार विद्यार्थीले तुरुन्त पढाइ रोक्नुपर्दैन र धेरैले कोर्स पूरा गर्न सक्नेछन्।"
+    },
+    {
+     "who": "विश्वविद्यालय",
+     "says": "प्रवक्ताले निर्णयलाई विद्यार्थी र परिवारका लागि 'विनाशकारी र असमानुपातिक' भने; नयाँ नेतृत्वले सुधार गरेको, हरेक विद्यार्थीको साथमा रहने र १० महिनापछि फेरि इजाजत माग्न सकिने बताए।"
+    }
+   ],
+   "impact": "प्रभावित नेपाली विद्यार्थीले आफ्नो भिसा र पढाइको अवस्थाबारे विश्वविद्यालयको आधिकारिक सूचना हेर्नुपर्नेछ; अनलाइनखबरले उद्धृत गरेका एक वकिलले अहिले बेलायत नछाड्न सल्लाह दिएका छन्।",
+   "unverified": "हालका विद्यार्थीले यही विश्वविद्यालयमा कोर्स पूरा गर्न पाउने कि छ महिनाभित्र अर्को विश्वविद्यालय सर्नुपर्ने भन्नेमा स्रोतअनुसार फरक विवरण छ।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2070373/more-than-1500-students-including-nepalis-suffer-when-british-university-loses-license"
+    },
+    {
+     "name": "द पाई न्युज",
+     "url": "https://thepienews.com/breaking-uk-home-office-revokes-buckinghamshire-new-universitys-student-sponsor-licence/"
+    },
+    {
+     "name": "नेपाली लिंक",
+     "url": "https://www.nepalilink.com/2026/12/03/129622.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "ट्रम्पका पूर्वराष्ट्रिय सुरक्षा सल्लाहकार जोन बोल्टनलाई गोप्य सामग्री दुरुपयोग मुद्दामा ६ महिना जेल सजाय",
+   "summary": "अमेरिकाको मेरिल्यान्डस्थित संघीय अदालतले शुक्रबार राष्ट्रपति ट्रम्पका पूर्वराष्ट्रिय सुरक्षा सल्लाहकार जोन बोल्टनलाई गोप्य जानकारी अनधिकृत रूपमा राखेको मुद्दामा ६ महिना जेल सजाय सुनाएको छ। ७८ वर्षीय बोल्टनले सन् २०१८ देखि २०२५ सम्म १ हजारभन्दा बढी पानाका डायरीजस्ता टिपोट व्यक्तिगत इमेलबाट परिवारका दुई सदस्यलाई पठाएका थिए र जुनमा एउटा अभियोग स्वीकारेका थिए। न्यायाधीश थियोडोर चुआङले प्रोबेसन मात्र पर्याप्त नहुने भने। उनले फेब्रुअरी ८ भित्र जेल जानुपर्नेछ र सहमतिअनुसार २२ लाख ५० हजार डलर तिर्नुपर्नेछ।",
+   "sides": [
+    {
+     "who": "सरकारी पक्ष",
+     "says": "अभियोजकले ५ वर्ष जेल मागेका थिए; महान्यायवादी टड ब्ल्यान्चले बोल्टनले जनविश्वास तोडेको र राष्ट्रिय सुरक्षा जोखिममा पारेको बताए। ट्रम्पले बोल्टनको आलोचना गर्दै सामाजिक सञ्जालमा लेखे।"
+    },
+    {
+     "who": "बोल्टन र बचाउ पक्ष",
+     "says": "बोल्टनले आफूले 'गम्भीर गल्ती' गरेको स्वीकार्दै देशलाई जानाजान हानि नगर्ने बताए; वकिलहरूले अपराधको पुरानो रेकर्ड नभएकाले प्रोबेसन मागेका थिए। बोल्टनले यसअघि आफूलाई ट्रम्पका आलोचकविरुद्ध न्याय विभाग प्रयोग गरिएको बताएका थिए, जुन आरोप सरकारले अस्वीकार गर्छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "याहु न्युज",
+     "url": "https://www.yahoo.com/news/politics/article/john-bolton-trumps-former-national-security-adviser-sentenced-to-6-months-in-prison-for-mishandling-classified-material-182942016.html"
+    },
+    {
+     "name": "सीबीएस न्युज",
+     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    },
+    {
+     "name": "बीबीसी (शीर्षक)",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "लेबनानमा हिजबुल्लाहले आह्वान गरेको 'आक्रोश दिवस': विस्फोटक मुद्दा विशेष अदालत पठाएको विरोधमा प्रदर्शन र झडप",
+   "summary": "लेबनानमा हिजबुल्लाहले शुक्रबार देशभर मस्जिदअगाडि प्रदर्शन गर्न 'आक्रोश दिवस' आह्वान गरेको थियो। अक्टोबर ५ मा बेका क्षेत्रको दहर अल-बैदर जाँच चौकीमा विस्फोटक बोकेको ट्रक समातिएको मुद्दा मन्त्रिपरिषद्ले डिसेम्बर १ मा 'न्यायिक परिषद्' भन्ने विशेष अदालतमा पठाएपछि विरोध सुरु भएको हो; यो अदालतको फैसलामाथि पुनरावेदन लाग्दैन। अल जजीराका अनुसार तीन रातदेखि बेरुतमा प्रदर्शन भइरहेका छन्, सरकारी भवन नजिक सुरक्षाकर्मीले अश्रुग्यास प्रहार गरेका छन् र पाँच जना पक्राउ परेका छन्। डीडब्ल्यूका अनुसार शुक्रबार दक्षिणी बेरुतमा प्रहरी र प्रदर्शनकारीबीच झडप भयो।",
+   "sides": [
+    {
+     "who": "हिजबुल्लाह",
+     "says": "ट्रक आफ्नो भएको र विस्फोटक इजरायली सेनाविरुद्ध प्रयोग गर्न ल्याइएको बताउँदै सामान फिर्ता र पक्राउ परेकालाई रिहाइ माग गरेको छ; नेता वफिक सफाले आफ्ना सदस्यमाथि हात उठाउनेको 'हात काटिने' चेतावनी दिए।"
+    },
+    {
+     "who": "सरकार र निर्णयका पक्षधर",
+     "says": "यो मुद्दा राज्यको सुरक्षासँग जोडिएकाले न्यायिक प्रक्रियाबाटै टुंगिनुपर्ने तर्क गरेका छन्; यो विवाद हतियारमा राज्यको मात्र अधिकार हुनुपर्ने बहससँग जोडिएको छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "अल जजीरा (अरबी)",
+     "url": "https://www.aljazeera.net/news/2026/12/4/%D9%82%D8%B6%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D8%B6%D9%87%D8%B1-%D8%A7%D9%84%D8%A8%D9%8A%D8%AF%D8%B1-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA"
+    },
+    {
+     "name": "युरोन्युज (अरबी)",
+     "url": "https://arabic.euronews.com/2026/12/04/lebanon-friday-of-anger-protests-hezbollah-official-warning"
+    },
+    {
+     "name": "डीडब्ल्यू (शीर्षक)",
+     "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODc0b014V1hHcERwRG5MX0FnM1ZUbUVOY3A3aUpzbHdWT1E2QjNqVXFhTWZMZGlOQ0xGdEowaUNfRVd5dEwwYUVUalB4bjgzem9YeE5VNlJ2aV9CTXhucTZ3RWVkakxrTjM2Z1l4bkM1cDJoa2ZkeFFSRmRxbFpaaHFFeVdHSXdac1ZTbGFCOUVZT1Z6Z01NTXNTbVR3VVdWYTF4WlJPTVI3Slk3MDVRRW1tSU1yclJJdHgzSFpJVzFNMExwQ3hQdnQ4R3A4TzQ?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "इरानी राष्ट्रपतिले अमेरिकासँग वार्ता गर्न तयार रहेको बताए, होर्मुजमा ट्यांकरमा विस्फोटको दाबी",
+   "summary": "इरानका राष्ट्रपति मसुद पेजेस्कियानले शुक्रबार तेहरानमा भएको आर्थिक सहयोग संगठन (ECO) को १८औं शिखर सम्मेलनमा इरान अझै अमेरिकासँग वार्ता गर्न तयार रहेको र शान्तिपूर्ण समाधान चाहेको बताए। उनले फेरि आक्रमण नहुने ग्यारेन्टी र क्षतिको क्षतिपूर्ति माग गरे। पाकिस्तानका प्रधानमन्त्री शहबाज शरीफले इस्लामाबादमा नयाँ इरान–अमेरिका वार्ता गर्न प्रस्ताव गरे। यसैबीच इरानको रिभोलुसनरी गार्डले होर्मुज जलमार्गमा तीन तेल ट्यांकर समुद्री माइनमा ठोक्किएको दाबी गरेको छ; दुई ओमानको खसाब बन्दरगाहको उत्तर र एउटा मुसन्दम नजिक परेको उसको भनाइ छ।",
+   "sides": [
+    {
+     "who": "इरान",
+     "says": "पेजेस्कियानले वार्ताको पक्षमा भएको दाबी गर्नेहरूले नै वार्ताका बेला तीन पटक आक्रमण गरेको आरोप लगाउँदै पनि वार्ताका प्रस्ताव स्वागत गर्ने बताए; आत्मरक्षाको अधिकार राख्ने पनि भने।"
+    },
+    {
+     "who": "अमेरिका",
+     "says": "पढिएका समाचारमा अमेरिकी सरकारको प्रतिक्रिया छैन; अप्रिलदेखि अमेरिकाले इरानमाथि नौसैनिक नाकाबन्दी र कडा प्रतिबन्ध लगाइरहेको छ।"
+    }
+   ],
+   "unverified": "ट्यांकर माइनमा परेको विवरण रिभोलुसनरी गार्डको मात्र दाबी हो; स्वतन्त्र स्रोतबाट पुष्टि भएको छैन।",
+   "sources": [
+    {
+     "name": "रोयटर्स (कोरिया टाइम्स)",
+     "url": "https://www.koreatimes.co.kr/world/20261205/iranian-president-says-iran-is-ready-for-dialogue-with-us"
+    },
+    {
+     "name": "अल जजीरा",
+     "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war"
+    },
+    {
+     "name": "द हिन्दु (शीर्षक)",
+     "url": "https://www.thehindu.com/news/international/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/article71778585.ece"
+    },
+    {
+     "name": "द नेसनल",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "भारतले बंगलादेशको हस्तक्षेप आरोप अस्वीकार गर्‍यो, अशान्ति त्यहाँकै आन्तरिक कारणले भएको भन्यो",
+   "summary": "भारतीय विदेश मन्त्रालयका प्रवक्ता रणधीर जयसवालले शुक्रबार बंगलादेशका सरकारी पदाधिकारीले लगाएका आरोप अस्वीकार गरे। बंगलादेशका गृहमन्त्री सलाहुद्दीन अहमदले डिसेम्बर १ मा ढाकाको र्‍यालीमा भारतलाई बंगलादेशको आन्तरिक मामिलामा हस्तक्षेप नगर्न चेतावनी दिँदै भारतले अवामी लिगका फरार नेतालाई आश्रय दिएको आरोप लगाएका थिए। सन् २०२४ अगस्टदेखि भारतमा रहेकी पूर्वप्रधानमन्त्री शेख हसिना डिसेम्बर ३१ भित्र स्वदेश फर्कने अवामी लिगले बताएको छ; बंगलादेशले भने उनलाई सुपुर्दगीमार्फत मात्र फर्काउनुपर्ने भनेको छ। दुई देशबीचको गंगा पानी सम्झौता डिसेम्बर १२ मा सकिँदैछ र नवीकरण वार्ता सुरु भएको छैन।",
+   "sides": [
+    {
+     "who": "भारत",
+     "says": "बंगलादेशको अशान्ति त्यहाँकै आन्तरिक घटनाक्रमबाट सुरु भएको हो; भारत बंगलादेशसँग सकारात्मक र अगाडि हेर्ने सम्बन्ध चाहन्छ, अल्पसंख्यकमाथिको आक्रमणप्रति गम्भीर चिन्ता छ र गंगाबारे संयुक्त नदी आयोगमा छलफल हुनुपर्छ।"
+    },
+    {
+     "who": "बंगलादेश सरकार",
+     "says": "गृहमन्त्री अहमदले भारतले बंगलादेशको लोकतान्त्रिक प्रक्रियामा हस्तक्षेप गर्न खोजेको आरोप लगाए; विदेश राज्यमन्त्री हुमायुन कबिरले गंगा सम्झौताबारे पटकपटक वार्ता मागे पनि जवाफ नआएको बताए।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "पीटीआई (द फेडेरल)",
+     "url": "https://thefederal.com/category/news/india-rejects-bangladesh-allegations-of-interference-internal-affairs-265005"
+    },
+    {
+     "name": "द वायर",
+     "url": "https://m.thewire.in/article/south-asia/india-rejects-bangladeshs-allegations-of-interference-says-unrest-stems-from-its-internal-issues"
+    },
+    {
+     "name": "द हिन्दु (शीर्षक)",
+     "url": "https://www.thehindu.com/news/national/india-rejects-allegations-by-bangladesh-government-functionaries/article71777835.ece"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "अमेरिकामा नोभेम्बरमा ६ हजार रोजगारी घटे, तर बेरोजगारी दर घटेर ४ प्रतिशत",
+   "summary": "अमेरिकी श्रम विभागका अनुसार नोभेम्बरमा अमेरिकामा ६ हजार रोजगारी घटे; क्यापिटल इकोनोमिक्सले ९० हजार थपिने अनुमान गरेको थियो। सेप्टेम्बर र अक्टोबरको संख्या पनि जम्मा ७८ हजारले घटाएर सच्याइएको छ। तैपनि बेरोजगारी दर घटेर ४.० प्रतिशतमा झर्‍यो, किनकि काम खोज्ने मानिसको संख्या (श्रम शक्ति) १ लाख ७८ हजारले घट्यो। अर्थशास्त्रीहरूले यसको कारण आप्रवासन घट्नु र कामदार बूढो हुँदै जानु बताएका छन्। ज्याला वर्षभरिमा ३ प्रतिशत बढ्यो, जुन करिब ४ प्रतिशतको महँगीभन्दा कम हो। रोयटर्सका अनुसार अमेरिकी केन्द्रीय बैंक (फेड) ले अर्को साता ब्याजदर बढाउने अनुमान छ।",
+   "sources": [
+    {
+     "name": "फर्च्युन",
+     "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/"
+    },
+    {
+     "name": "एपी (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "एनभिडियाको सेयर करिब ८ प्रतिशत झर्‍यो, अमेरिकी सेयर बजार घट्यो; त्रैमासिक वित्तीय विवरण ढिलो हुने खबर",
+   "summary": "अमेरिकी सेयर बजार शुक्रबार घट्यो: S&P 500 सूचकाङ्क १.४७ प्रतिशत र प्रविधि कम्पनी धेरै भएको Nasdaq २.३७ प्रतिशत झरे। AI चिप बनाउने कम्पनी एनभिडियाको सेयर ७.८ प्रतिशत घटेर १३८.८१ डलरमा बन्द भयो। एनभिडियाले अमेरिकी नियामक निकाय (SEC) मा बुझाउनुपर्ने त्रैमासिक वित्तीय विवरण (10-Q) शुक्रबारको समयसीमाभित्र नबुझाउने खबर समाचार संस्था सेमाफोरले दिएको थियो; नियमअनुसार ५ दिन थप माग्न सकिन्छ। कम्पनीकी वित्त प्रमुख कोलेट क्रेसले केही दिनअघि एकैपटक धेरै घटना भएकाले जोखिमहरू थप जाँच्नुपरेको बताएकी थिइन्। ओपनएआईको आम्दानी लक्ष्यभन्दा कम रहेको खबर र कमजोर रोजगारी तथ्यांकले पनि बजारमा दबाब परेको समाचारमा उल्लेख छ।",
+   "sources": [
+    {
+     "name": "मोटली फुल",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+    },
+    {
+     "name": "इन्भेस्टिङ डट कम",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+    },
+    {
+     "name": "याहु फाइनान्स",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-drops-another-10-171158053.html"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "बेलायतका राजा चार्ल्स र ठूला AI कम्पनीहरूले 'मानवकेन्द्रित' AI का १० सिद्धान्त सार्वजनिक गरे",
+   "summary": "बेलायतका राजा चार्ल्स तृतीय र एनभिडिया, ओपनएआई, गुगल डिपमाइन्ड, एन्थ्रोपिकलगायत कम्पनीहरूले शुक्रबार लन्डनको बकिङ्घम दरबारमा कृत्रिम बुद्धिमत्ता (AI) विकासका १० सिद्धान्त सार्वजनिक गरे। यी सिद्धान्त सेप्टेम्बरमा स्कटल्यान्डमा भएको भेलापछि तयार पारिएका हुन्। यसमा AI सुरक्षित, इमानदार र पारदर्शी हुनुपर्ने, यसको फाइदा र भार न्यायोचित रूपमा बाँडिनुपर्ने, अर्थपूर्ण काम र शिक्षाका अवसर बढाउनुपर्ने र सबैभन्दा महत्त्वपूर्ण निर्णयको जिम्मेवारी मानिसकै हातमा रहनुपर्ने जस्ता कुरा छन्। यी सिद्धान्त कानुन वा बाध्यकारी नियम होइनन्; यिनको उद्देश्य AI बनाउँदा मानिसलाई केन्द्रमा राख्न प्रोत्साहन गर्नु हो।",
+   "sides": [
+    {
+     "who": "राजा चार्ल्स",
+     "says": "प्राविधिक प्रगति र मानवीय मूल्य एकअर्काका विरोधी होइनन्; जिम्मेवार AI को प्रश्न सेप्टेम्बरयता झन् गम्भीर भएको छ र भविष्य अन्ततः मानिसकै हातमा छ।"
+    },
+    {
+     "who": "गुगल डिपमाइन्डका डेमिस हसाबिस",
+     "says": "यो पहल नियमन (कानुनी नियन्त्रण) भन्दा पर गएर सोच्ने प्रयास हो।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "रोयटर्स (द स्टार)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/king-charles-unveiling-039human-centered039-ai-principles-with-tech-giants"
+    },
+    {
+     "name": "एपी (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXFQR1dNdWlrQThYS0ZsSGdKMGd6UnJFVGRRaENHQWNMNkJQY3MwTGp3OHpWQThKR1kyaTd3Tl9iZXd0WnZaV3Z2RkpoOHdEZTR2dDM2YjNIS1ZMME5QbEhFTjB0eWR1b0EyWVN2MFU0VVV5QUNCcXJWeGhGTjZhMjFRdWY1VU1lNXdVZzNCNA?oc=5"
+    },
+    {
+     "name": "बीबीसी (शीर्षक)",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ]
+}
