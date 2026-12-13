@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-13-am",
+  "generated_at": "2026-12-13T06:16:00+05:45",
+  "markets": {
+    "as_of": "अमेरिकी बजार र ब्रेन्ट: शुक्रबार, डिसेम्बर ११ को बन्द (शनिबार बजार बन्द) · NEPSE: शुक्रबार, मंसिर २५ (डिसेम्बर ११) को बन्द · डलर: नेपाल राष्ट्र बैंकको आइतबार, मंसिर २७ को खरिद दर (बिक्री दर रु १४८.१८)",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": 7066.17,
+        "change_pct": 0.28,
+        "source": "एपी (बीएनएन ब्लूमबर्गमा)",
+        "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 23587.96,
+        "change_pct": 1.09,
+        "source": "एपी (याहू फाइनान्समा)",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+      },
+      {
+        "name": "Dow Jones",
+        "value": 48993.88,
+        "change_pct": -0.31,
+        "source": "एपी (याहू फाइनान्समा)",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+      },
+      {
+        "name": "ब्रेन्ट तेल (प्रति ब्यारेल)",
+        "value": 84.77,
+        "unit": "डलर",
+        "change_pct": -6.0,
+        "source": "एनर्जी नाउ",
+        "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+      },
+      {
+        "name": "NEPSE",
+        "value": 2591.5,
+        "change_pct": -0.38,
+        "source": "कान्तिपुर",
+        "url": "https://ekantipur.com/business/2026/12/11/share-market-at-2592-turnover-limited-to-rs-3-billion.html"
+      },
+      {
+        "name": "डलर (USD→NPR)",
+        "value": 147.58,
+        "unit": "रु",
+        "change_pct": null,
+        "source": "नेपाल राष्ट्र बैंक (राजधानी दैनिकमा)",
+        "url": "https://rajdhanidaily.com/id/153026"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "section": "nepal",
+      "title": "संसद् अधिवेशन बोलाउन राष्ट्रपतिसमक्ष निवेदन दिन विपक्षी पाँच दलले सांसदको हस्ताक्षर संकलन थाले",
+      "summary": "सरकारले हिउँदे अधिवेशन नबोलाएपछि कांग्रेस, एमाले, नेपाली कम्युनिस्ट पार्टी, श्रम संस्कृति पार्टी र राप्रपाले शनिबारदेखि सांसदको हस्ताक्षर संकलन सुरु गरेका छन्। संविधानको धारा ९३(३) अनुसार प्रतिनिधिसभाका एक चौथाइ अर्थात् २७५ मध्ये कम्तीमा ६९ सांसदले निवेदन दिए राष्ट्रपतिले अधिवेशन बोलाउन सक्छन्। यी पाँच दलसँग कुल ९२ सांसद छन्, जुन आवश्यकभन्दा २३ बढी हो। कांग्रेस संसदीय दलका नेता भीष्मराज आङदेम्बेले सरकारलाई सोमबारसम्मको समय दिएका थिए।",
+      "unverified": "हस्ताक्षर कति संकलन भए र निवेदन कहिले बुझाइन्छ भन्ने स्रोतमा उल्लेख छैन। अधिवेशन किन नबोलाइएको भन्नेबारे सरकारपक्षको भनाइ पढिएका समाचारमा भेटिएन।",
+      "sources": [
+        {
+          "name": "रातोपाटी",
+          "url": "https://www.ratopati.com/story/611336/opposition-begins-collecting-signatures-to-petition-the-president"
+        },
+        {
+          "name": "बिजमाण्डु",
+          "url": "https://bizmandu.com/content/20261212192125.html"
+        },
+        {
+          "name": "अनलाइनखबर (शीर्षक)",
+          "url": "https://www.onlinekhabar.com/2026/12/2075926/opposition-parties-begin-collecting-signatures-to-call-a-parliamentary-session"
+        },
+        {
+          "name": "काठमाडौं पोस्ट",
+          "url": "https://kathmandupost.com/politics/2026/12/10/nepal-opposition-meets-president-seeking-house-session-without-further-delay"
+        }
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "गेटा विश्वविद्यालयबारे सहमतिपछि विद्यार्थी नेता बिष्टले अनशन तोडे, डा. केसीको अनशन जारी",
+      "summary": "कैलालीको गेटामा शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालय सञ्चालनको माग राखेर आमरण अनशन बसेका विद्यार्थी नेता भुवनसिंह बिष्टले शनिबार राति शिक्षामन्त्री सस्मित पोखरेलसँग पाँचबुँदे सहमति गरेर अनशन तोडे। सहमतिअनुसार यही शैक्षिक सत्रदेखि एमबीबीएससहित पाँच चिकित्सा कार्यक्रम सुरु हुनेछन्, विश्वविद्यालयको स्वायत्ततामा असर पार्ने अध्यादेश ल्याइने छैन र ऐन संशोधन नियमित प्रक्रियाबाट हुनेछ। यता डा. गोविन्द केसी शुक्रबार बेलुकादेखि महोत्तरीको बर्दिबासमा २६ औँ पटक अनशन बसेका छन्।",
+      "sides": [
+        {
+          "who": "डा. गोविन्द केसीको भनाइ",
+          "says": "२४ औँ र २५ औँ अनशनका बेला भएका सहमति लागू भएनन्; सहमति लागू भइसकेको भनेर सरकारले भ्रम फैलाइरहेको छ। मन्त्रिपरिषद् बैठकसम्म पर्खन मन्त्रीले गरेको आग्रह उनले अस्वीकार गरे।"
+        },
+        {
+          "who": "शिक्षामन्त्री पोखरेलको भनाइ",
+          "says": "मापदण्ड पूरा भएपछि गेटा विश्वविद्यालय यसै वर्ष सञ्चालन हुन्छ, यो कुनै अनशनमा निर्भर छैन। सरकारले केसीका माग गम्भीरतापूर्वक लिएको छ र बर्दिबास मेडिकल कलेजको निर्माण अघि बढिरहेको छ।"
+        }
+      ],
+      "sources": [
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2076041/student-leader-bista-ends-hunger-strike-after-five-point-agreement-with-government"
+        },
+        {
+          "name": "नेपालखबर",
+          "url": "https://nepalkhabar.com/society/293717-2026-12-12-23-39-30"
+        },
+        {
+          "name": "कान्तिपुर",
+          "url": "https://ekantipur.com/news/2026/12/11/dr-kc-on-26th-hunger-strike-rejects-education-ministers-request-to-wait-until-cabinet-meeting-46-03.html"
+        },
+        {
+          "name": "खबरहब",
+          "url": "https://khabarhub.com/2026/13/1057531/"
+        }
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "पार्टी नीतिविपरीत गतिविधि गर्ने क्षेत्रीय प्रतिनिधिको नाम एक साताभित्र पठाउन कांग्रेस अनुशासन समितिको निर्देशन",
+      "summary": "नेपाली कांग्रेसको केन्द्रीय अनुशासन समितिले शनिबार सानेपामा बसेको बैठकबाट १५ औँ महाधिवेशनमा निर्वाचित तर पार्टीको नीति, विचार र सिद्धान्तविपरीत गतिविधिमा लागेका क्षेत्रीय प्रतिनिधिको नाम एक साताभित्र पठाउन जिल्ला र क्षेत्रीय कार्यसमितिलाई निर्देशन दिएको छ। समितिका संयोजक सहमहामन्त्री योगेन्द्र चौधरी हुन्। पार्टीले त्यस्ता प्रतिनिधिमाथि कारबाही गर्ने जनाएको छ, तर कस्तो कारबाही हुने भन्ने खुलाएको छैन।",
+      "unverified": "नेपालन्युजको शीर्षकअनुसार यो कदम देउवा पक्षमा लागेका प्रतिनिधिविरुद्ध हो; पढिएका दुई समाचारमा भने देउवा पक्षको नाम उल्लेख छैन। देउवा पक्षको प्रतिक्रिया भेटिएन।",
+      "sources": [
+        {
+          "name": "रातोपाटी",
+          "url": "https://www.ratopati.com/story/611344/congress-directs-to-send-names-of-representatives-involved-in-undisciplined-activities-within-a-week"
+        },
+        {
+          "name": "लोकान्तर",
+          "url": "https://lokaantar.com/story/335297/2026/12/12/politics/congress-action"
+        },
+        {
+          "name": "नेपालन्युज (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPclNuT2FrLWJ2eVhya1Qxa1VXWVlEUkYtdVBlazNLSFV5ejdzaVlfN2k3MXdiZEUtaVlfWDh4UFY2enVEbkdiYlg3RlM0V1JjelplUzlwZWM4bnRjZ3hYMG9URF9tUlY1S2JTbWJTQTlMbXpuaTVhUHQzTnk1ZzhIS2MzY0RuTjQzYVdLM0tMQzdjVWZrLVZ2YWRqTmlaajdKZmlqTV9QaHNTaHV1U0lEUkUtSlhMSzlYekE?oc=5"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "सर्बियामा विस्फोटक पदार्थ बनाउने कारखानामा शृङ्खलाबद्ध विस्फोट, कम्तीमा ११ जनाको मृत्यु",
+      "summary": "राजधानी बेलग्रेडनजिकको बारिच गाउँमा रहेको सरकारी रक्षा उद्योग 'प्र्भा इस्क्रा' कारखानामा शनिबार बिहान करिब साढे ३ बजेदेखि १५ मिनेटभित्र १० भन्दा बढी विस्फोट भए। कम्तीमा ११ जनाको मृत्यु भएको छ, जसमा एक दमकलकर्मी छन्। घाइतेको संख्या स्रोतअनुसार फरक छ, करिब १,६०० देखि १,७७० भन्दा बढीसम्म। करिब ६,६०० जनसंख्याको पूरै गाउँ खाली गराइएको छ र सरकारले तीन दिनको राष्ट्रिय शोक घोषणा गरेको छ।",
+      "unverified": "विस्फोटको कारण अझै पत्ता लागेको छैन। कारखानाका निर्देशकका अनुसार पहिलो विस्फोट विस्फोटक सुकाउने भवनमा भयो। रक्षामन्त्री ब्रातिस्लाभ गासिचले तोडफोडको सम्भावना पनि नकार्न नसकिने बताए, तर त्यसको आधार खुलाएनन्।",
+      "sources": [
+        {
+          "name": "आरटीएस (सर्बियाली सार्वजनिक प्रसारक, सर्बियाली)",
+          "url": "https://www.rts.rs/lat/vesti/hronika/6105329/baric-eksplozija-prva-iskra.html"
+        },
+        {
+          "name": "युरोन्युज",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated"
+        },
+        {
+          "name": "एबीसी अस्ट्रेलिया (समाचार एजेन्सीको आधारमा)",
+          "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+        },
+        {
+          "name": "एपी (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5"
+        },
+        {
+          "name": "बीबीसी नेपाली (शीर्षक)",
+          "url": "https://www.bbc.com/nepali/articles/cxm2mgzmy54yo"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "क्याटालोनियाका पूर्वनेता पुइग्देमोन ९ वर्षपछि स्पेन फर्किए, स्वतन्त्रताको माग दोहोर्‍याए",
+      "summary": "सन् २०१७ मा क्याटालोनियालाई स्पेनबाट अलग गर्ने असफल प्रयासको नेतृत्व गरेका कार्लेस पुइग्देमोन शनिबार ब्रसेल्सबाट बार्सिलोना आइपुगे। स्पेनको सर्वोच्च अदालतले नोभेम्बरमा आममाफी कानुन लागू गरी उनीविरुद्धको मुद्दा तामेलीमा राखेपछि उनी पक्राउ परेनन्। उनी सिधै क्याटालोनियाको प्रदेशसभा पुगे, जहाँ हजारौँ समर्थकले स्वागत गरे। अक्टोबरको एक सर्वेक्षणअनुसार स्वतन्त्रताको समर्थन २०१७ को करिब ५० प्रतिशतबाट घटेर ४३ प्रतिशतमा झरेको छ।",
+      "sides": [
+        {
+          "who": "पुइग्देमोन र समर्थकको भनाइ",
+          "says": "स्वतन्त्र मानिसका रूपमा घर फर्कनु स्पेनको हार हो; बार्सिलोना राजधानी भएको छुट्टै देश बनाउने लक्ष्य कायम छ।"
+        },
+        {
+          "who": "पीपी र भक्स दलको अडान",
+          "says": "स्वतन्त्रताको विरोध गर्ने यी दुई दलसँग संसद्‌मा बहुमत छ र उनीहरूले आममाफी कानुन खारेज गर्ने वाचा गरेका छन्; पीपीका एक प्रवक्ताले यो खारेजी धेरैजसो प्रतीकात्मक हुने बताएका थिए।"
+        }
+      ],
+      "sources": [
+        {
+          "name": "रोयटर्स (याहू, स्पेनी)",
+          "url": "https://es-us.noticias.yahoo.com/separatista-catal%C3%A1n-puigdemont-regresa-espa%C3%B1a-130919743.html"
+        },
+        {
+          "name": "एपी (याहू, स्पेनी)",
+          "url": "https://es-us.noticias.yahoo.com/independentista-catal%C3%A1n-carles-puigdemont-regresa-125645903.html"
+        },
+        {
+          "name": "बीबीसी (शीर्षक)",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "युरोपेली संघका राजदूतहरूले रुसविरुद्ध २२ औँ प्रतिबन्ध प्याकेजमा सहमति गरे, सोमबार औपचारिक स्वीकृति हुने",
+      "summary": "युरोपेली संघ (ईयू) का राजदूतहरूले शुक्रबार रुसविरुद्ध २२ औँ प्रतिबन्ध प्याकेजमा सहमति गरे, जसलाई सोमबार विदेशमन्त्रीहरूको बैठकले औपचारिक रूपमा पारित गर्ने तयारी छ। यसमा ऊर्जा क्षेत्रका सेवा र थप रुसी बैंकसँग कारोबारमा रोक, प्रतिबन्ध छल्न प्रयोग हुने क्रिप्टो सेवामा रोक, रुसी झण्डामुनि खेलाडी सहभागी हुन नपाउने र युक्रेनमा लडेका रुसी लडाकुमा भिसा प्रतिबन्ध छन्। आर्थिक प्रतिबन्ध अब ६ महिनाको सट्टा ३ वर्षका लागि लागू हुनेछन्। पर्यटक भिसामा पूर्ण रोकबारे सहमति भएन। युरोपेली आयोगकी अध्यक्ष उर्सुला भोन डेर लेयनले यसलाई युरोपेली एकताको प्रदर्शन भनिन्।",
+      "sources": [
+        {
+          "name": "किभ पोस्ट",
+          "url": "https://www.kyivpost.com/post/92747"
+        },
+        {
+          "name": "पेस्टर लोयड (जर्मन)",
+          "url": "https://pesterlloyd.net/eu-sanktionen-gegen-russland-neues-paket-trifft-athleten-und-krypto-plattformen"
+        },
+        {
+          "name": "फ्रान्स २४ (शीर्षक)",
+          "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
+        }
+      ],
+      "unverified": "पढिएका स्रोतमा यस प्याकेजबारे रुसको प्रतिक्रिया उल्लेख छैन।"
+    },
+    {
+      "section": "india_china",
+      "title": "भारत र क्यानडाबीच व्यापक आर्थिक साझेदारी सम्झौता (सेपा) को वार्ता सकियो",
+      "summary": "भारतीय प्रधानमन्त्री नरेन्द्र मोदी र क्यानडाली प्रधानमन्त्री मार्क कार्नीको उपस्थितिमा शनिबार ओटावामा व्यापार सम्झौताको वार्ता सकिएको घोषणा भयो; सम्झौतामा अझै हस्ताक्षर भएको छैन। भारतका वाणिज्यमन्त्री पीयूष गोयलका अनुसार क्यानडाले करिब ९८ प्रतिशत वस्तुमा भन्सार हटाउनेछ भने भारतले ८४ प्रतिशत वस्तुमा सहुलियत दिनेछ। दुई देशले सन् २०२५ को करिब २१.३ अर्ब डलरको व्यापार सन् २०३० सम्म ५० अर्ब डलर (५ हजार करोड डलर) पुर्‍याउने लक्ष्य राखेका छन्। युरेनियम आपूर्ति, साना आणविक रिएक्टर, अन्तरिक्ष र रक्षामा पनि सहकार्य गर्ने भनिएको छ।",
+      "sides": [
+        {
+          "who": "दुवै सरकारको भनाइ",
+          "says": "मोदीले यसलाई आर्थिक सम्बन्धको 'ऐतिहासिक कोसेढुंगा' र भरोसालाई ठोस नतिजामा बदल्ने बेला भने; कार्नीले क्यानडाली पोटास उत्पादकका लागि भन्सार ८ प्रतिशतबाट शून्यमा झर्ने बताए।"
+        },
+        {
+          "who": "आलोचक पक्ष",
+          "says": "डीडब्लूका अनुसार सन् २०२३ मा क्यानडामा एक सिख पृथकतावादीको हत्यापछि उठेको सुरक्षा चिन्ता र तनाव अझै बाँकी छ; अल जजिराका अनुसार केही सिखहरूमा 'धोका पाएको' भावना छ।"
+        }
+      ],
+      "sources": [
+        {
+          "name": "अमर उजाला (हिन्दी, एएनआईको आधारमा)",
+          "url": "https://www.amarujala.com/world/pm-modi-and-canadian-pm-mark-carney-deliver-joint-statement-after-ottawa-talks-india-canada-cepa-trade-ties-2026-12-13"
+        },
+        {
+          "name": "द ट्रिब्युन (एएनआईको आधारमा)",
+          "url": "https://www.tribuneindia.com/news/business/canada-to-offer-duty-free-access-to-over-97-of-tariff-lines-says-piyush-goyal"
+        },
+        {
+          "name": "डीडब्लू (शीर्षक)",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203"
+        }
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "अमेरिकाले मेक्सिकोको उत्पादन नीतिलाई 'अनुचित' र कारबाहीयोग्य ठहर्‍यायो, भन्सारको बाटो खुल्यो",
+      "summary": "अमेरिकी व्यापार प्रतिनिधि (यूएसटीआर) कार्यालयले बिहीबार व्यापार ऐनको धारा ३०१ अन्तर्गत मेक्सिकोका उत्पादनसम्बन्धी नीतिहरूले चाहिनेभन्दा बढी उत्पादन क्षमता बनाएर अमेरिकी उद्योगलाई हानि पुर्‍याएको निष्कर्ष निकाल्यो। करिब २०८ पृष्ठको प्रतिवेदनमा कम ज्याला, कमजोर श्रम अधिकार, निर्यातकलाई कर छुट जस्ता आठ नीति औंल्याइएका छन्; मोटर, कपडा, चिकित्सा उपकरण, प्रशोधित खाना र इलेक्ट्रोनिक्स क्षेत्र नाम लिइएका छन्। भन्सार वा अन्य कस्तो कदम चाल्ने भन्ने पछि प्रस्ताव गरिने र कूटनीतिक वार्ता जारी रहने यूएसटीआरले जनाएको छ।",
+      "unverified": "मेक्सिको सरकारको प्रतिक्रिया पढिएका समाचारमा भेटिएन।",
+      "sources": [
+        {
+          "name": "ला राजोन (मेक्सिको, स्पेनी)",
+          "url": "https://www.razon.com.mx/negocios/2026/12/12/eu-apunta-contra-el-modelo-industrial-de-mexico-bajo-la-seccion-301-advierte-posibles-aranceles/"
+        },
+        {
+          "name": "एल इन्फोर्मादोर (मेक्सिको, स्पेनी)",
+          "url": "https://www.informador.mx/economia/estados-unidos-declara-irrazonables-y-punibles-las-practicas-de-manufactura-en-mexico-20261212-0048.html"
+        },
+        {
+          "name": "रोयटर्स (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5"
+        }
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "बेलायतको आणविक ऊर्जा निकायमा साइबर आक्रमण, होटल र अनलाइन बजारका कम्पनीमा पनि डाटा चोरी",
+      "summary": "बेलायतको आणविक ऊर्जा प्राधिकरण (यूकेएईए) ले यो साता आफ्नो कम्प्युटर प्रणालीमा अनधिकृत पहुँच भएको पुष्टि गर्दै केही काम रोकेको छ; बुधबारदेखि कर्मचारीले माइक्रोसफ्टको इमेल र टिम्स चलाउन पाएनन्। निकायले आक्रमण नियन्त्रणमा आएको र सबै आणविक स्थल सुरक्षित रहेको जनाएको छ; राष्ट्रिय साइबर सुरक्षा केन्द्रले सघाइरहेको छ। यही साता होटल कम्पनी प्रिमियर इनले बुकिङ विवरणमा अनधिकृत पहुँच भएको (भुक्तानी विवरण होइन) र अनलाइन बजार गमट्रीले ग्राहकको सम्पर्क विवरण र सुरक्षित रूपमा राखिएका पासवर्ड प्रतिलिपि भएको बताए।",
+      "unverified": "यूकेएईएमा आक्रमण कसले र कसरी गर्‍यो भन्ने खुलेको छैन।",
+      "sources": [
+        {
+          "name": "द गार्डियन (एओएलमा)",
+          "url": "https://www.aol.co.uk/articles/uk-nuclear-agency-forced-suspend-162955000.html"
+        },
+        {
+          "name": "द गार्डियन (शीर्षक)",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks"
+        },
+        {
+          "name": "रोयटर्स (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1ZMR3UxOEUyUFQ1RzJzSDdFODlza2F2TzhxSXFMS3c4YUNYczJnQmZNaERZQmNaSi1hMnlKT1dxS3hEUHZFeEZadW5qLTV0SnZiMFc2dWNEa2RMYjRFU3hlWkhuQzhDTndMbUxBY2Znc296OTg1bkJPOUxYTmwzTHpPTTY3YldNbklGTFh1YVVVWXpveUFmTUY5Qk9tNHk2V2pTcVF0ZHpxbE5zUkxicg?oc=5"
+        }
+      ]
+    }
+  ]
+}
