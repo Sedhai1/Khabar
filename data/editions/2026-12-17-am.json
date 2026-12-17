@@ -1,0 +1,171 @@
+{
+  "id": "2026-12-17-am",
+  "generated_at": "2026-12-17T06:16:00+05:45",
+  "markets": {
+    "as_of": "अमेरिकी बजार: बुधबार, डिसेम्बर १६ को बन्द · NEPSE: बुधबार, पुस १ को बन्द · डलर: नेपाल राष्ट्र बैंकको बिहीबार, पुस २ को खरिद दर (बिक्री दर रु १४७.६५) · ब्रेन्ट: बुधबार, डिसेम्बर १६ (GMT १२:२६) को कारोबार मूल्य",
+    "items": [
+      {"name": "S&P 500", "value": 6974.08, "change_pct": 1.17,
+       "source": "एपी (याहु फाइनान्समा)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"},
+      {"name": "Nasdaq Composite", "value": 23448.50, "change_pct": 1.48,
+       "source": "एपी (याहु फाइनान्समा)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"},
+      {"name": "Dow Jones", "value": 47916.42, "change_pct": 0.43,
+       "source": "एपी (याहु फाइनान्समा)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"},
+      {"name": "NEPSE", "value": 2578.63, "change_pct": 0.15,
+       "source": "अन्नपूर्ण पोस्ट", "url": "https://www.annapurnapost.com/story/513400/"},
+      {"name": "डलर (USD→NPR)", "value": 147.05, "unit": "रु", "change_pct": 0.11,
+       "source": "नेपाल राष्ट्र बैंक (अनलाइनखबरमा)", "url": "https://www.onlinekhabar.com/2026/12/2078764/todays-foreign-exchange-rate-20"},
+      {"name": "ब्रेन्ट तेल (प्रतिब्यारल)", "value": 84.71, "change_pct": 1.85,
+       "source": "रोयटर्स (किटकोमा)", "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/oil-prices-rise-more-1-remain-near-four-month-lows"}
+    ]
+  },
+  "stories": [
+    {
+      "section": "nepal",
+      "title": "सिरियामा इजरायली गोलाबारीले राष्ट्रसंघीय चौकीमा चार नेपाली शान्ति सैनिक मारिए",
+      "summary": "दक्षिणी सिरियाको बफर क्षेत्रमा रहेको राष्ट्रसंघीय शान्ति सेना (UNDOF) को चौकीमा बुधबार इजरायली सेनाको गोला खस्दा नेपाली शान्ति सैनिक मारिएका छन्। सुरुमा दुई जनाको मृत्यु भएको खबर आएको थियो, पछि मृतक संख्या चार पुगेको अल जजिरा र कान्तिपुरले जनाएका छन्। घाइतेको संख्या राष्ट्रसंघका महासचिव एन्टोनियो गुटेरेसका अनुसार १२ र अल जजिराका अनुसार १५ छ (स्रोतअनुसार फरक); घाइतेलाई उपचारका लागि इजरायल लगिएको कान्तिपुरले लेखेको छ। UNDOF सन् १९७४ देखि इजरायल–सिरिया युद्धविराम निगरानी गर्दै आएको छ।",
+      "sides": [
+        {"who": "इजरायली सेना", "says": "गोला अनजानमा लक्ष्य छाडेर चौकीमा खसेको भन्दै दु:ख व्यक्त गर्‍यो र तुरुन्त विस्तृत छानबिन गर्ने बतायो; सेनापति इयाल जमिरले ब्रिगेडियर जनरलको नेतृत्वमा छानबिन समिति बनाए। विदेशमन्त्री यायर लापिदले नेपाली विदेशमन्त्री शिशिर खनाललाई फोन गरेर समवेदना दिए।"},
+        {"who": "नेपाल सरकार", "says": "विदेशमन्त्री खनालले लापिदसँग गम्भीर चिन्ता जनाउँदै घटनाको विस्तृत विवरण मागे; सरकारले राष्ट्रसंघ र इजरायल सरकारलाई पूर्ण छानबिन गर्न आग्रह गरेको छ।"}
+      ],
+      "unverified": "पढिएका स्रोतमा मृतकको संख्याबारे नेपाली सेनाको अन्तिम आधिकारिक पुष्टि र मृतकका नाम भेटिएनन्। हमलामा गोलाबारीको आवश्यकता नै नभएको इजरायली सैन्य स्रोतको भनाइ हारेत्जलाई उद्धृत गर्दै अल जजिराले छापेको छ।",
+      "sources": [
+        {"name": "कान्तिपुर", "url": "https://ekantipur.com/news/2026/12/17/the-number-of-nepali-peacekeepers-killed-in-israeli-military-attacks-in-syria-has-reached-four-36-53.html"},
+        {"name": "अनलाइनखबर", "url": "https://www.onlinekhabar.com/2026/12/2078752/two-nepali-peacekeepers-killed-in-israeli-attack-in-syria"},
+        {"name": "अल जजिरा", "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"},
+        {"name": "बीबीसी नेपाली (शीर्षक)", "url": "https://www.bbc.com/nepali/articles/c65y1nn4dgedo"}
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "कांग्रेस सहमहामन्त्री रामहरि खतिवडा करिब ३ करोड ठगीको आरोपमा पक्राउ",
+      "summary": "नेपाली कांग्रेसका सहमहामन्त्री तथा पूर्वसांसद रामहरि खतिवडा (५७) लाई प्रहरीले बुधबार साँझ काठमाडौंको घट्टेकुलोस्थित निवासबाट पक्राउ गरेको छ। जिल्ला प्रहरी कार्यालय भक्तपुरको टोलीले भक्तपुर जिल्ला अदालतबाट पक्राउ पुर्जी लिएर ठगी र आपराधिक विश्वासघातको आरोपमा उनलाई समातेको हो। अनलाइनखबरका अनुसार विनोद गौतमले ठेक्का मिलाइदिने भन्दै खतिवडाले करिब ३ करोड रुपैयाँ लिएको दाबी गर्दै जाहेरी दिएका थिए। उनलाई थप अनुसन्धानका लागि भक्तपुर प्रहरीको हिरासतमा राखिएको छ।",
+      "unverified": "खतिवडा वा कांग्रेसको प्रतिक्रिया पढिएका स्रोतमा थिएन; आरोप अदालतमा प्रमाणित भइसकेको छैन।",
+      "sources": [
+        {"name": "रातोपाटी", "url": "https://ratopati.com/story/612210/congress-joint-general-secretary-ramhari-khatiwada-arrested"},
+        {"name": "कानुन खबर", "url": "https://www.kanunkhabar.com/contemporary/35030/"},
+        {"name": "अनलाइनखबर (शीर्षक)", "url": "https://www.onlinekhabar.com/2026/12/2078729/binod-gautams-complaint-against-ramhari-khatiwada-claims-that-he-took-30-million-rupees-on-the-pretext-of-arranging-a-contract"},
+        {"name": "रिपब्लिका (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNXhoRDJ5WkN1dElCcVM1cXBRMU94MWxuTHRBYkNvYzNHZFZZaWZuc3hyX2ZHbWJMeXFuVUItRkh3VG5kWmF4M0hqN2M5SGxpbFRLLTFlOXRlOEotOURmbUtHT2Rmd20zeWxTeXd6bUwwTURJdEt4UGlaVkxmdDFDZlVKWkpURkxTVGppQTJBb0tjTkNKZVNsV25kZzU1LWw4cy1IRjZLSjhNbzlGSGx5ZEFGay1DTnZ5clEyUGVR?oc=5"}
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "सरकारले तोकेको उखुको मूल्य किसानले अस्वीकार गरे, आज आन्दोलन घोषणा गर्ने",
+      "summary": "सरकारले आर्थिक वर्ष २०८३/८४ का लागि साधारण उखुको न्यूनतम मूल्य प्रतिक्विन्टल ६५० र उन्नत जातको ६८० रुपैयाँ तोकेको छ; सरकारी प्रोत्साहन ७० रुपैयाँ थप्दा किसानले क्रमशः ७२० र ७५० रुपैयाँ पाउनेछन्। गत वर्ष मूल्य ६२० रुपैयाँ र अनुदान ३५ रुपैयाँ थियो। उखु उत्पादक किसान महासंघले यो मूल्य लागत र चिनीको बजार भाउअनुसार नभएको भन्दै अस्वीकार गरेको छ र बिहीबार बिहान ११ बजे बैठक बसेर आन्दोलनका कार्यक्रम घोषणा गर्ने जनाएको छ।",
+      "sides": [
+        {"who": "उखु किसान महासंघ", "says": "अध्यक्ष श्यामबाबु राईका अनुसार यो दरले लागत पनि उठ्दैन, किसान यसलाई मान्दैनन्; कान्तिपुरका अनुसार महासंघले प्रतिक्विन्टल १,००० रुपैयाँ मागेको थियो र आन्दोलनमा चिनी उद्योग सञ्चालन रोक्ने कार्यक्रम पनि हुनेछ।"},
+        {"who": "सरकार", "says": "सरकारले साधारण उखुमा ६५० रुपैयाँ र प्रोत्साहन ७० रुपैयाँ गरी गत वर्षभन्दा बढी मूल्य तोकेको छ; किसानको आपत्तिबारे सरकारको प्रतिक्रिया पढिएका स्रोतमा थिएन।"}
+      ],
+      "sources": [
+        {"name": "अनलाइनखबर", "url": "https://www.onlinekhabar.com/2026/12/2078731/farmers-object-to-sugarcane-price-set-by-government-protest-program-announced-tomorrow"},
+        {"name": "कान्तिपुर", "url": "https://ekantipur.com/business/2026/12/16/farmers-unhappy-after-sugarcane-support-price-set-at-rs-650-02-51.html"},
+        {"name": "काठमाडौं पोस्ट (शीर्षक)", "url": "https://kathmandupost.com/national/2026/12/16/government-raises-minimum-sugarcane-price-to-rs650-per-quintal"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "क्यानडाका जासुसी प्रमुखले टोरन्टोका यहुदी स्थल र अमेरिकी कन्सुलेटमा भएको गोलीकाण्डमा इरानको संलग्नता देखाए",
+      "summary": "क्यानडाको गुप्तचर संस्था (CSIS) का निर्देशक ड्यान रोजर्सले बुधबार ओटावामा वार्षिक भाषण दिँदै टोरन्टोका सिनागग (यहुदी प्रार्थनास्थल), यहुदीका बेकरी र अमेरिकी कन्सुलेटमा भएका गोलीकाण्डमा 'इरानी शैलीका संकेत' देखिएको बताए। उनका अनुसार इरानले विरोधीलाई निशाना बनाउन आपराधिक समूहलाई भाडामा प्रयोग गरेको छ र अनुसन्धान जारी छ। अमेरिकी कन्सुलेटमा मार्च १० र जुलाई २७ मा गोली चलेको थियो, कसैलाई चोट लागेको थिएन। रोजर्सले रुसले पनि विदेशमा हिंसा र तोडफोडका लागि अपराधीलाई प्रयोग गर्ने गरेको बताए।",
+      "sides": [
+        {"who": "क्यानडा सरकार", "says": "प्रधानमन्त्री मार्क कार्नीले इरानलाई यस्ता गतिविधि तुरुन्त रोक्न भने र दोषीमाथि मुद्दा चलाउने बताए।"},
+        {"who": "इरान", "says": "यो आरोपमा इरानको सीधा प्रतिक्रिया पढिएका स्रोतमा थिएन; एपीका अनुसार अन्य देशमा लागेका यस्तै आरोपमा इरानले संलग्नता अस्वीकार गर्दै आएको छ।"}
+      ],
+      "sources": [
+        {"name": "एपी (बोस्टन ग्लोबमा)", "url": "https://www.bostonglobe.com/2026/12/16/world/canada-spy-chief-iran-us-consulate-synagogues-shootings/"},
+        {"name": "सीटीभी न्युज", "url": "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-canadas-jewish-community-shooting-at-us-consulate/"},
+        {"name": "द हिन्दु (शीर्षक)", "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece"},
+        {"name": "फ्रान्स २४ (शीर्षक)", "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "क्युबाले क्रिसमसअघि ७०९ कैदीलाई माफी दिने घोषणा गर्‍यो",
+      "summary": "क्युबा सरकारले मंगलबार राति सरकारी टेलिभिजनमार्फत ७०९ कैदीलाई राष्ट्रपतीय माफी दिने घोषणा गरेको छ। सरकारले क्रिसमस र भ्याटिकनसँगको 'सम्मानजनक सम्बन्ध' लाई कारण देखाएको छ; अपराधको प्रकृति, जेलमा राम्रो आचरण, सजायको ठूलो भाग भुक्तान र स्वास्थ्य अवस्था हेरेर कैदी छानिने भनिएको छ। यो यस वर्षको तेस्रो पटकको रिहाइ हो। एएफपीका अनुसार अमेरिकाले यो वर्ष क्युबामाथि प्रतिबन्ध कडा पारेको र तेल नाकाबन्दी लगाएको छ।",
+      "sides": [
+        {"who": "क्युबा सरकार", "says": "माफी उचित कानुनी प्रक्रियाबाट सजाय पाएका कैदीलाई सजाय पूरा हुनुअघि दिइएको हो र यसबारे भ्याटिकनलाई जानकारी दिइएको छ।"},
+        {"who": "मानवअधिकार संस्था", "says": "क्युबन मानवअधिकार अवलोकन केन्द्र (OCDH) ले केही राजनीतिक कैदी छुटेको सूचना पाएको तर उनीहरू कम गम्भीर सजायका भएको बतायो; कुबालेक्सले छुटेका धेरैको सजाय जसरी पनि सकिन लागेको र दुई–तीन जनाको नाम मात्र पुष्टि भएको बतायो।"}
+      ],
+      "unverified": "राजनीतिक कैदी माफीमा परेका छन् कि छैनन् भन्ने अधिकारीहरूले खुलाएका छैनन्; रिहाइको मिति पनि तोकिएको छैन।",
+      "sources": [
+        {"name": "भ्याटिकन न्युज (स्पेनिस)", "url": "https://www.vaticannews.va/es/mundo/news/2026-12/cuba-indulto-presidencial-detenidos-fiestas-navidenas.html"},
+        {"name": "एएफपी (याहु नोटिसियासमा)", "url": "https://es-us.noticias.yahoo.com/cuba-anuncia-indulto-700-presos-015018969.html"},
+        {"name": "बीबीसी (शीर्षक)", "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o"}
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "अमेरिकी सिनेटले चिनियाँ गाडीमा सन् २०४२ सम्म प्रतिबन्ध लगाउने विधेयक पारित गर्‍यो",
+      "summary": "अमेरिकी सिनेटले बुधबार सर्वसम्मतिले अमेरिकामा चिनियाँ गाडी बेच्न र बनाउन कम्तीमा सन् २०४२ सम्म रोक लगाउने विधेयक पारित गरेको छ। सिनेटर रान्ड पलले रोकेपछि चिनियाँ होल्डिङ कम्पनीको अल्पसंख्यक स्वामित्व सीमा बढाउने सम्झौता गरेर विधेयक अघि बढाइएको हो। प्रतिनिधिसभाले अघिल्लो हप्ता पुरानो संस्करण सर्वसम्मत पारित गरेको थियो; संशोधित विधेयक फेरि त्यहाँबाट पारित भएपछि राष्ट्रपति ट्रम्पकहाँ हस्ताक्षरका लागि जानेछ। प्रतिनिधिसभाले पुरानो संस्करण पारित गर्दा डिसेम्बर १० मा चिनियाँ विदेश मन्त्रालयकी प्रवक्ता माओ निङले यसलाई संरक्षणवादी, अमेरिकी उपभोक्ताकै हित बिगार्ने र व्यापारलाई राजनीतिकरण गर्ने कदम भनेकी थिइन्।",
+      "unverified": "सिनेटबाट पारित विधेयकमाथि चीनको नयाँ प्रतिक्रिया पढिएका स्रोतमा थिएन।",
+      "sources": [
+        {"name": "रोयटर्स (एससीएमपीमा)", "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042"},
+        {"name": "डेट्रोइट न्युज (याहुमा)", "url": "https://www.yahoo.com/news/politics/articles/us-senate-passes-chinese-vehicle-234142747.html"},
+        {"name": "द पेपर (澎湃新闻, चिनियाँ)", "url": "https://www.thepaper.cn/newsDetail_forward_34668564"}
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "भारतले अमेरिकाबाट ५०० अर्ब डलरको सामान किन्ने ट्रम्पको दाबी, भारतीय पक्षले शर्त जोड्यो",
+      "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पले मंगलबार जी२० सम्मेलनको अन्त्यमा पत्रकार सम्मेलनमा भारतले अमेरिकाबाट कम्तीमा ५०० अर्ब डलर (५ खर्ब डलर) बराबरको प्रविधि सामान, विमान, विमानका पार्टपुर्जा र कोइला किन्ने बताए। उनले भारतले गाडीसमेत सबै अमेरिकी औद्योगिक सामानमा भन्सार घटाउने वा हटाउने र आफ्नो प्रायः सबै कोइला अमेरिकाबाट किन्ने पनि दाबी गरे। भारत–अमेरिका व्यापार सम्झौताको पहिलो चरण डिसेम्बर १४ मा घोषणा भएको थियो; दुवै देशले लागू गर्नुअघि आन्तरिक कानुनी प्रक्रिया पूरा गर्नुपर्नेछ।",
+      "sides": [
+        {"who": "राष्ट्रपति ट्रम्प", "says": "भारत कम्तीमा ५०० अर्ब डलरको अमेरिकी सामान किन्न, औद्योगिक सामानमा भन्सार हटाउन र कोइला अमेरिकाबाटै किन्न राजी भएको छ।"},
+        {"who": "भारतीय पक्ष (बिजनेस स्ट्यान्डर्ड हिन्दीका अनुसार)", "says": "भारतले पाँच वर्षमा करिब ५०० अर्ब डलरको खरिद गर्ने मनसाय देखाएको हो, तर त्यो सामानको उपलब्धता, प्राविधिक आवश्यकता र व्यापारिक शर्तमा भर पर्छ; भन्सार र कोइलाबारे दाबीमा भारत सरकारको आधिकारिक प्रतिक्रिया आएको छैन।"}
+      ],
+      "sources": [
+        {"name": "बिजनेस स्ट्यान्डर्ड हिन्दी", "url": "https://hindi.business-standard.com/economy/international/india-us-trade-deal-trump-claims-india-to-cut-industrial-tariffs-buy-most-coal-from-america-id-17950535680/"},
+        {"name": "द हिन्दु (शीर्षक)", "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece"}
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "भारत र युरोपेली संघबीच ब्रसेल्समा मुक्त व्यापार सम्झौतामा हस्ताक्षर",
+      "summary": "भारत र युरोपेली संघ (EU) ले बुधबार बेल्जियमको ब्रसेल्समा मुक्त व्यापार सम्झौतामा हस्ताक्षर गरेका छन्; प्रधानमन्त्री नरेन्द्र मोदी, युरोपेली परिषद्का अध्यक्ष एन्टोनियो कोस्टा र युरोपेली आयोगकी अध्यक्ष उर्सुला भोन डेर लेयेन उपस्थित थिए। भारतीय अनुसन्धान संस्था GTRI को विश्लेषणअनुसार EU ले ७०.४ प्रतिशत भन्सार शीर्षकमा तुरुन्तै र सात वर्षभित्र ९०.६ प्रतिशतमा भन्सार हटाउनेछ, भारतले दस वर्षभित्र ९० प्रतिशतभन्दा बढी EU सामानमा भन्सार हटाउनेछ। दुई पक्षबीच वस्तु र सेवाको व्यापार अहिले करिब २२० अर्ब डलर छ; इन्डियन एक्सप्रेसको शीर्षकअनुसार पाँच वर्षमा व्यापार दोब्बर बनाउने लक्ष्य छ। सम्झौता लागू हुन युरोपेली संसद् र भारतीय मन्त्रिपरिषद्को स्वीकृति चाहिन्छ।",
+      "sides": [
+        {"who": "प्रधानमन्त्री मोदी", "says": "संसारमा व्यापारिक अवरोध बढिरहेका बेला भारत र EU ले नयाँ पुल बनाएका छन्; यो भारतको इतिहासकै सबैभन्दा ठूलो मुक्त व्यापार सम्झौता हो र भारतका ९९.५ प्रतिशत निर्यात सामानले सहुलियतपूर्ण पहुँच पाउनेछन्।"},
+        {"who": "आलोचनात्मक विश्लेषण (GTRI)", "says": "EU का कार्बन सीमा कर, वन विनाशसम्बन्धी नियम, रसायनको दर्ता शुल्क र बासमती, चिया तथा मसलामा कीटनाशक सीमाजस्ता नियम भारतीय निर्यातका लागि मुख्य जोखिम हुन्; १ लाख टन स्याउ आयात कोटाले कश्मीर र हिमाचलका किसानलाई असर गर्न सक्छ।"}
+      ],
+      "sources": [
+        {"name": "ईटीभी भारत (हिन्दी)", "url": "https://www.etvbharat.com/hi/international/india-and-the-european-union-sign-the-landmark-free-trade-agreement-in-brussels-belgium-hin26121608138"},
+        {"name": "वेबदुनिया (हिन्दी)", "url": "https://hindi.webdunia.com/international-hindi-news/india-eu-free-trade-agreement-signed-pm-modi-brussels-benefits-126121600067_1.html"},
+        {"name": "इन्डियन एक्सप्रेस (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb0Q1a25zTEN1MTc3SHhXWmlBNEdMUW5XOVRnMWk5ZExFZXR4M2hVdUFKdHUySk1ma2ZfeVpwVnJGemdZMHBHMEVzQTMxYmN0N2ZVeTU4VFFaVllkczFNVlVEbENSWEVveFd3eDktWEJjSEp0c1E3TU4zNUJ0YXBxSkc5ejJOeW1aQ3hYSlFLZ3NhQXhkMm5fY2w3bmtaSlVBczJrSnBKd19wYURvOXZoTtIBtwFBVV95cUxNaDJZZ2NXbWZpS2JJSE53WW9ZUm9Yd280UVpkWXg1OEh6NkM0aU1pT2w5LWRBYUVna0pwVVZFclM0S0M1VE9rQTVPZUFCYzJuQ0tsVWFBd01KUW5YMnp4bnpBTGpJUlEtd3FtQTFDQ3QwSDM2dWpGZzkwLUpsUUNoS0hHZFZwbFJSWC1kOWh1T2NmX0VvXzRTSlVkcHQ5LUFoUVloQWRtQ3FLQVlKLXJJN3FzbVFqQ0E?oc=5"}
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "चिप कम्पनीको सेयर उकालो लाग्दा अमेरिकी सेयर बजार हप्तौंपछि सबैभन्दा धेरै बढ्यो",
+      "summary": "अमेरिकी सेयर बजार बुधबार बढेको छ: S&P 500 सूचकांक १.१७ प्रतिशत बढेर ६,९७४.०८, प्रविधि कम्पनी धेरै भएको Nasdaq सूचकांक १.४८ प्रतिशत बढेर २३,४४८.५० र Dow Jones ०.४३ प्रतिशत बढेर ४७,९१६.४२ मा बन्द भए। एपीका अनुसार यो हप्तौंयताकै सबैभन्दा राम्रो दिन थियो र AI सँग जोडिएका चिप कम्पनीको सेयरले बजार उठायो; अर्धचालक (सेमिकन्डक्टर) कम्पनीहरूको PHLX सूचकांक करिब ६ प्रतिशत बढ्यो। अघिल्लो दिन मंगलबार तीनवटै सूचकांक घटेका थिए। ब्रेन्ट कच्चा तेल पनि बुधबार दिउँसो (GMT) १.८५ प्रतिशत बढेर प्रतिब्यारल ८४.७१ डलर पुगेको रोयटर्सले जनाएको छ; अमेरिकी तेल भण्डार अनपेक्षित रूपमा घटेको र मध्यपूर्वमा आपूर्ति अवरोधलाई कारण देखाइएको छ।",
+      "sources": [
+        {"name": "एपी (याहु फाइनान्समा)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"},
+        {"name": "सीईओ इकोनोमी", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"},
+        {"name": "एपी (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5"},
+        {"name": "रोयटर्स (किटकोमा)", "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/oil-prices-rise-more-1-remain-near-four-month-lows"}
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "अमेरिकाका चार राज्यले उन्नत AI बनाउने कम्पनीविरुद्ध मुद्दा हाले, स्वतन्त्र सुरक्षा जाँच माग",
+      "summary": "अमेरिकाका रोड आइल्यान्ड, केन्टकी, न्यु ह्याम्पसायर र न्यु मेक्सिको राज्यका महान्यायाधिवक्ताले बुधबार रोड आइल्यान्डको संघीय अदालतमा OpenAI, Meta, Anthropic, Google, SpaceX र चिनियाँ कम्पनी DeepSeek, Alibaba, Moonshot तथा Zhipu विरुद्ध मुद्दा दायर गरेका छन्। उनीहरूले 'उच्च जोखिम' भएका नयाँ AI (कृत्रिम बुद्धि) मोडेल सार्वजनिक गर्नुअघि सुरक्षा उपाय अनिवार्य गराउन अदालती आदेश मागेका छन्। मागमा स्वतन्त्र निरीक्षकको स्वीकृतिबिना उन्नत मोडेल विकास नगर्ने र कम्प्युटिङ क्षमताको कम्तीमा १० प्रतिशत सुरक्षा अनुसन्धानमा लगाउने कुरा छन्। राज्यहरूले जरिवाना नमागेको र AI को विरोधी नभएको बताएका छन्।",
+      "sides": [
+        {"who": "चार राज्य", "says": "कम्पनीहरू जानीजानी खतरनाक उच्च जोखिमका AI मा काम गरिरहेका छन् र पुरानै कानुनले यसलाई रोक्ने अधिकार दिन्छ।"},
+        {"who": "कम्पनीहरू", "says": "पढिएका स्रोतमा मुद्दाबारे कम्पनीहरूको प्रतिक्रिया थिएन।"}
+      ],
+      "sources": [
+        {"name": "एपी (एबीसी७ मा)", "url": "https://abc7.com/story/ai-companies-sued-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/20168642/"},
+        {"name": "बीबीसी (शीर्षक)", "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"}
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "गुगलले अमेरिकी नियामकसँग १ अर्ब डलर तिर्ने सम्झौता गर्‍यो, विद्यालयले AI खोज बन्द गर्न पाउने",
+      "summary": "गुगलले अमेरिकी संघीय व्यापार आयोग (FTC) सँग १ अर्ब डलर (१०० करोड डलर) तिर्ने गरी सम्झौता गरेको छ। गुगलमाथि अभिभावकको सहमतिबिना १३ वर्षमुनिका बालबालिकालाई आफ्नो AI च्याटबट Gemini उपलब्ध गराएको र बालबालिकाको अनलाइन डाटा कानुन उल्लंघन गरेको आरोप थियो। सम्झौताअनुसार विद्यालय र अभिभावकले AI सारांश र AI मोडबिनाको सामान्य 'वेब सर्च मोड' रोज्न पाउनेछन्, अभिभावकले Gemini बन्द गर्न पनि सक्नेछन्।",
+      "sides": [
+        {"who": "FTC (रोयटर्सका अनुसार)", "says": "गुगलले बालबालिकामा AI उपकरण भ्रामक तरिकाले पुर्‍याएको र विद्यालयलाई खोजमा AI बन्द गर्ने विकल्प नदिएको आरोप थियो।"},
+        {"who": "गुगल", "says": "प्रवक्ताले तुरुन्त प्रतिक्रिया दिएनन्; गुगलले यसअघि विद्यार्थीको AI प्रयोगमा शिक्षकलाई नियन्त्रण दिन उनीहरूसँग काम गरिरहेको बताउँदै आएको छ।"}
+      ],
+      "sources": [
+        {"name": "रोयटर्स (याहु फाइनान्समा)", "url": "https://finance.yahoo.com/technology/ai/articles/google-let-schools-opt-ai-165615222.html"},
+        {"name": "एपी (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5"},
+        {"name": "बीबीसी (शीर्षक)", "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo"}
+      ]
+    }
+  ]
+}
