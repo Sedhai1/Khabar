@@ -1,0 +1,367 @@
+{
+ "id": "2026-12-21-am",
+ "generated_at": "2026-12-21T06:16:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार: शुक्रबार, डिसेम्बर १८ को बन्द · NEPSE: शुक्रबार, पुस ३ को बन्द · डलर: नेपाल राष्ट्र बैंकको आइतबार, पुस ५ को खरिद दर · ब्रेन्ट: शुक्रबार, डिसेम्बर १८ को बन्द मूल्य",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7301.33,
+    "change_pct": 1.46,
+    "source": "रोयटर्स (द स्ट्यान्डर्डमा)",
+    "url": "https://www.thestandard.com.hk/finance/article/351808/Stocks-close-higher-for-third-day-but-Micron-weighs-on-chip-rally"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 24888.18,
+    "change_pct": 1.92,
+    "source": "रोयटर्स (द स्ट्यान्डर्डमा)",
+    "url": "https://www.thestandard.com.hk/finance/article/351808/Stocks-close-higher-for-third-day-but-Micron-weighs-on-chip-rally"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 49574.63,
+    "change_pct": 1.23,
+    "source": "रोयटर्स (द स्ट्यान्डर्डमा)",
+    "url": "https://www.thestandard.com.hk/finance/article/351808/Stocks-close-higher-for-third-day-but-Micron-weighs-on-chip-rally"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2571.38,
+    "change_pct": 0.01,
+    "source": "समय पोस्ट",
+    "url": "https://www.samayapost.com/12/486424.html"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 147.4,
+    "unit": "रु",
+    "change_pct": null,
+    "source": "नेपाल राष्ट्र बैंक (कान्तिपुरमा)",
+    "url": "https://ekantipur.com/business/2026/12/20/december-20-2026-whats-the-exchange-rate.html"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 90.02,
+    "unit": "$",
+    "change_pct": 0.4,
+    "source": "द नेसन (थाइल्यान्ड)",
+    "url": "https://www.nationthailand.com/news/world/40074805"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "मधेशमा यादव सरकार ढल्यो, नयाँ मुख्यमन्त्रीका लागि पुस ९ सम्म दाबी पेस गर्न आह्वान",
+   "summary": "मधेश प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले आइतबार प्रदेशसभामा विश्वासको मत पाएनन्। उनको पक्षमा २७ मत मात्र पर्‍यो, विपक्षमा मत परेन र ६७ जना तटस्थ बसे; १०३ सदस्यीय सभामा बहुमतका लागि ५२ मत चाहिन्थ्यो। कांग्रेस, एमाले, नेकपा र जनमत पार्टी तटस्थ रहे। त्यसपछि प्रदेश प्रमुख सुरेन्द्र लाभ कर्णले संविधानको धारा १६८(५) अनुसार बहुमत जुटाउन सक्ने सदस्यलाई पुस ९ (बिहीबार) दिउँसो ४ बजेसम्म दाबी पेस गर्न आह्वान गरेका छन्। यो प्रक्रियाबाट पनि सरकार नबने प्रदेशसभा विघटन हुन सक्छ।",
+   "sources": [
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/madhesh-pradesh/2026/12/20/provincial-chief-calls-for-formation-of-new-government-in-madhesh-26-55.html"
+    },
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2081172/provincial-chief-calls-for-formation-of-new-government-in-madhesh"
+    },
+    {
+     "name": "नेपालवाच",
+     "url": "https://nepalwatch.com/2026/12/20/217771"
+    },
+    {
+     "name": "हिमालय टाइम्स",
+     "url": "https://ehimalayatimes.com/2026/12/504028/"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "नेपाली शान्ति सैनिक मारिएको ठाउँमा पुगे परराष्ट्रमन्त्री खनाल, घाइतेलाई अस्पतालमा भेटे",
+   "summary": "परराष्ट्रमन्त्री शिशिर खनालले आइतबार सिरियाको हर्मोन पहाडनजिक राष्ट्रसंघीय शान्ति सेना (UNDOF) को क्याम्प–१२ को निरीक्षण गरे। यहीँ पुस १ मा इजरायली गोला लागेर चार नेपाली सैनिक मारिएका र ११ जना घाइते भएका थिए। खनालले मिसनकी प्रमुख मेजर जनरल अनिता अस्मालाई भेटे र घाइतेको पूरा उपचार तथा हेरचाह सरकारले गर्ने बताए। मिसनका अधिकारीले उनलाई आक्रमण, सुरक्षा अवस्था र भइरहेको छानबिनबारे जानकारी दिए।",
+   "sides": [
+    {
+     "who": "नेपाल सरकार",
+     "says": "राष्ट्रसंघको संरचनामा आक्रमण अन्तर्राष्ट्रिय कानुनको उल्लंघन हो; राष्ट्रसंघको नेतृत्वमा स्वतन्त्र र निष्पक्ष छानबिन हुनुपर्छ।"
+    },
+    {
+     "who": "इजरायल",
+     "says": "प्रारम्भिक छानबिनअनुसार गोला अनजानमा राष्ट्रसंघको चौकीमा लागेको हो।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "रातोपाटी",
+     "url": "https://ratopati.com/story/613057/foreign-minister-inspects-the-scene-of-the-incident-in-syria"
+    },
+    {
+     "name": "रेडियो नेपाल",
+     "url": "https://radionepalonline.com/2026/12/20/757818.html"
+    },
+    {
+     "name": "कान्तिपुर (इजरायलको भनाइ)",
+     "url": "https://ekantipur.com/news/2026/12/18/nepal-to-demand-international-investigation-into-killing-of-peacekeepers-29-55.html"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "एसईई परीक्षा प्रदेश सरकारले लिने र कक्षा ९ देखि सीपमूलक विषय अनिवार्य गर्ने प्रस्ताव",
+   "summary": "विद्यालय शिक्षाको राष्ट्रिय पाठ्यक्रम प्रारूप पुनरवलोकन गर्न बनेको कार्यदलले एसईई परीक्षा लिने र प्रमाणपत्र दिने काम प्रदेश सरकारलाई दिन सुझाव दिएको छ। अहिले यो काम राष्ट्रिय परीक्षा बोर्डले गर्छ। प्रस्तावअनुसार कक्षा ८ को परीक्षा स्थानीय तहले र कक्षा १२ को परीक्षा बोर्डले लिनेछ। कक्षा ९ र १० मा विद्यार्थीले कम्तीमा एउटा व्यावसायिक (सीपमूलक) विषय पढ्नैपर्नेछ, र कक्षा ४ देखि ८ सम्म नैतिक शिक्षा राखिनेछ। प्रा.डा. बालचन्द्र लुइँटेल नेतृत्वको कार्यदलले पुस २ मा शिक्षामन्त्री सस्मित पौडेललाई प्रतिवेदन बुझाएको हो।",
+   "unverified": "यो प्रस्ताव मात्र हो; कहिलेदेखि लागू हुने भन्ने मिति तोकिएको छैन।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2080941/national-curriculum-framework-see-provinces-to-adopt-proposal-to-teach-moral-education"
+    },
+    {
+     "name": "अन्नपूर्ण टिभी",
+     "url": "https://tvannapurna.com/258246/2026/12/20/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "क्राइमिया पुलको रेलमार्ग चल्न नसक्ने बनाएको युक्रेनको दाबी",
+   "summary": "रुस र रुसले कब्जा गरेको क्राइमिया जोड्ने पुलमा आइतबार भएको आक्रमणमा २० भन्दा बढी प्रहार लागेको र रेल खण्ड चल्न नसक्ने भएको युक्रेनी सेनाको मुख्यालयले जनाएको छ। युक्रेनका अनुसार उसका फ्लेमिङ्गो मिसाइल पुलको कमजोर मानिने जोर्नीमा लागे। आक्रमणपछिका भूउपग्रह तस्बिरमा रेल खण्डको आर्च र एउटा खम्बामा क्षति देखिएको मस्को टाइम्सले जनाएको छ। पुलको सडक खण्ड नोभेम्बरदेखि नै बन्द छ।",
+   "sides": [
+    {
+     "who": "युक्रेन",
+     "says": "रेल खण्डको आर्च, खम्बा र जोर्नीमा प्रहार लाग्यो; रुसबाट क्राइमिया जाने बाटो पूरै रोकिएको छ।"
+    },
+    {
+     "who": "रुसी पक्ष",
+     "says": "क्राइमियाका रुसी प्रमुख अक्स्योनोभले पुलतर्फ २०० भन्दा बढी ड्रोन र मिसाइल प्रहार भएको बताए; रुसको यातायात मन्त्रालयले रेल सेवा रोकेको जनायो।"
+    }
+   ],
+   "unverified": "पुलमा भएको क्षतिको पूरा विवरण स्वतन्त्र रूपमा पुष्टि भएको छैन।",
+   "sources": [
+    {
+     "name": "मस्को टाइम्स (रुसी)",
+     "url": "https://ru.themoscowtimes.com/2026/12/20/neprigodno-dlya-perevozok-ukraina-zayavila-chto-razrushila-zheleznodorozhnoe-a814692"
+    },
+    {
+     "name": "क्रिम रियालिटी (रुसी)",
+     "url": "https://ru.krymr.com/a/krym-news-most-jd-chast/33924514.html"
+    },
+    {
+     "name": "बीबीसी (शीर्षक)",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "डीडब्लु (शीर्षक)",
+     "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "बेरुतमा हिजबुल्लाहको र्‍यालीपछि गोली चल्यो, कम्तीमा एक जनाको मृत्यु",
+   "summary": "लेबनानको राजधानी बेरुतमा आइतबार सरकारविरोधी र्‍यालीबाट फर्किरहेका हिजबुल्लाह समर्थकतर्फ गोली चल्दा कम्तीमा एक जनाको मृत्यु भयो र केही घाइते भए। कोला क्षेत्रमा गोली चलाएको आरोपमा सेनाले एक जनालाई पक्राउ गरेको छ र सैन्य अदालतका अधिकारीले छानबिन थालेका छन्। र्‍यालीमा हिजबुल्लाह प्रमुख नइम कासिमले लक्ष्य पूरा नभएसम्म विरोध नरोकिने बताएका थिए।",
+   "sides": [
+    {
+     "who": "हिजबुल्लाह",
+     "says": "सरकारले अमेरिका र साउदी अरबको दबाबमा राजनीतिक निर्णय गरेको छ; अमेरिकी राजदूतलाई देशबाट निकाल्नुपर्छ।"
+    },
+    {
+     "who": "लेबनान सरकार",
+     "says": "प्रधानमन्त्री नवाफ सलामले हतियारले मतभेद मिलाउन नहुने र गोली चलाउनेलाई कडा सजाय हुने बताए; राष्ट्रपति कार्यालयले विदेशी आदेशमा काम गरेको आरोप अस्वीकार गर्‍यो।"
+    }
+   ],
+   "unverified": "मृतकको संख्या स्रोतअनुसार फरक छ (एक वा दुई)। गोली किन चलाइयो भन्ने खुलेको छैन।",
+   "sources": [
+    {
+     "name": "स्काई न्युज अरेबिया (अरबी)",
+     "url": "https://www.skynewsarabia.com/middle-east/1912497-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%81%D8%AA%D9%86%D8%A9-%D9%88%D9%8A%D8%B1%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87"
+    },
+    {
+     "name": "एलाफ (अरबी, रोयटर्ससहित)",
+     "url": "https://elaph.com/Web/News/2026/12/1613336.html"
+    },
+    {
+     "name": "फ्रान्स २४ (शीर्षक)",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "बंगलादेश झडपमा मृतक संख्या ८ पुग्यो, ११ जिल्लामा सीमा सुरक्षा बल परिचालन",
+   "summary": "बंगलादेशमा शनिबार पूर्वप्रधानमन्त्री शेख हसिनाका समर्थक र सुरक्षाकर्मीबीच भएको झडपमा मृतकको संख्या आठ पुगेको गृहमन्त्री सलाहुद्दिन अहमदले आइतबार बताए। प्रहरीको प्रारम्भिक विवरणअनुसार छ जना गोपालगञ्ज र दुई जना मदारीपुरका हुन्; १०० भन्दा बढी घाइते छन्। सरकारले ११ जिल्लामा सीमा सुरक्षा बल (बीजीबी) का १३२ टुकडी खटाएको छ। सन् २०२४ अगस्टदेखि भारतमा रहेकी हसिनाले डिसेम्बर ३१ भित्र देश फर्कने बताएपछि तनाव बढेको हो।",
+   "sides": [
+    {
+     "who": "शेख हसिना",
+     "says": "सरकारले 'नरसंहार' गर्‍यो र ११ जना मारिए; हरेक प्रहारको जवाफ दिइनेछ।"
+    },
+    {
+     "who": "बंगलादेश सरकार",
+     "says": "आक्रमणकारीसँग बन्दुक, धारिला हतियार र बम थिए, सुरक्षाकर्मीले आत्मरक्षामा काम गरे; कसको गोलीले मृत्यु भयो भन्ने शव परीक्षणपछि खुल्छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "राइजिङ बीडी (बंगाली)",
+     "url": "https://www.risingbd.com/national/news/676577"
+    },
+    {
+     "name": "पीटीआई (द ट्रिब्युनमा)",
+     "url": "https://www.tribuneindia.com/news/world/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/"
+    },
+    {
+     "name": "फ्रान्स २४ (शीर्षक)",
+     "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "भारतीय संसद्को हिउँदे अधिवेशन आजदेखि, सात दिनको बैठकमा ६ नयाँ विधेयक",
+   "summary": "भारतीय संसद्को हिउँदे अधिवेशन सोमबार सुरु भएर डिसेम्बर ३० सम्म चल्नेछ र जम्मा सात दिन बैठक बस्नेछ। सरकारले जीएसटी (वस्तु तथा सेवा कर) कानुन सुधार, सरकारी बैंकको सञ्चालन सुधार र खेलाडीलाई प्रतिबन्धित औषधि दिनेलाई कडा सजाय दिने लगायतका विधेयक ल्याउँदैछ। जीएसटी सुधारमा कर अधिकारीको पक्राउ गर्ने अधिकार हटाउने प्रस्ताव पनि छ। आइतबार रक्षामन्त्री राजनाथ सिंहको अध्यक्षतामा सर्वदलीय बैठक बसेको थियो।",
+   "sides": [
+    {
+     "who": "विपक्षी",
+     "says": "अधिवेशन निकै छोटो छ; मतदाता सूचीको विशेष पुनरीक्षण, आदिवासी अधिकार, महँगी र कोइला खानी दुर्घटनाबारे छलफल हुनुपर्छ।"
+    },
+    {
+     "who": "सरकार",
+     "says": "संसदीय मामिला मन्त्री किरेन रिजिजुले अधिवेशन राष्ट्रिय महत्त्वका विषयमा रचनात्मक बहस र निर्णय गर्ने अवसर भएको बताए।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "आजतक (हिन्दी)",
+     "url": "https://www.aajtak.in/india/news/story/parliament-winter-session-government-bills-congress-issues-gst-banking-ntc-aktw-rptc-2726532-2026-12-20"
+    },
+    {
+     "name": "आउटलुक इन्डिया",
+     "url": "https://www.outlookindia.com/national/all-party-meet-today-ahead-of-winter-session-opposition-flags-short-duration"
+    },
+    {
+     "name": "डेक्कन क्रोनिकल",
+     "url": "https://www.deccanchronicle.com/nation/all-party-meeting-begins-ahead-of-parliaments-winter-session-2015710"
+    },
+    {
+     "name": "द हिन्दु (शीर्षक)",
+     "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "भारतले ब्रिक्स समूहको अध्यक्षता चीनलाई हस्तान्तरण गर्‍यो",
+   "summary": "भारतले आइतबार जयपुरमा ब्रिक्स (BRICS) को सन् २०२७ को अध्यक्षता चीनलाई औपचारिक रूपमा हस्तान्तरण गर्‍यो। ब्रिक्स ब्राजिल, रुस, भारत, चीन र दक्षिण अफ्रिकाले सुरु गरेको र पछि अरू देश थपिएको समूह हो। सदस्य देशका प्रतिनिधिको दुई दिने बैठकको अन्त्यमा भारतका प्रतिनिधि रुद्रेन्द्र टन्डनले चीनका प्रतिनिधि वाङ गाङलाई अध्यक्षताको प्रतीक हातुडी दिए। चीनले आफ्ना प्राथमिकता र योजना बैठकमा राखेको छ, तर त्यसको विवरण सार्वजनिक भएको छैन।",
+   "sources": [
+    {
+     "name": "आकाशवाणी (भारत सरकार)",
+     "url": "https://newsonair.gov.in/india-formally-hands-over-brics-chairship-to-china-after-concluding-2026-tenure/"
+    },
+    {
+     "name": "डेक्कन हेराल्ड",
+     "url": "https://www.deccanherald.com/india/india-hands-brics-leadership-to-china-for-2027-4261440"
+    },
+    {
+     "name": "द हिन्दु (शीर्षक)",
+     "url": "https://www.thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "नेपालको सेयर कारोबार पाँच महिनामा ३२ प्रतिशत घट्यो",
+   "summary": "चालु आर्थिक वर्षको मंसिरसम्मका पाँच महिनामा नेप्सेमा ४ खर्ब ३५ अर्ब १७ करोड रुपैयाँको सेयर किनबेच भयो। गत वर्ष यही अवधिमा ६ खर्ब ४० अर्ब १६ करोडको कारोबार भएको थियो, अर्थात् ३२ प्रतिशतले घटेको हो। सबैभन्दा धेरै कारोबार हुने जलविद्युत् कम्पनीको सेयर किनबेच १९ प्रतिशतले घट्यो, तर वाणिज्य बैंकको २२ प्रतिशतले बढेर ७१ अर्ब ७२ करोड पुग्यो। शुक्रबार नेप्से परिसूचक २,५७१.३८ अंकमा बन्द भएको थियो।",
+   "sources": [
+    {
+     "name": "नेप्से ट्रेडिङ",
+     "url": "https://nepsetrading.com/news/stock-turnover-drops-32-to-rs-4-kharba-35-arba-in-5-months"
+    },
+    {
+     "name": "रिपब्लिका (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVFXREk5ajQ1bjVyN1l2MTBtTmw1YUJoUGZQMVg5U05XandYaG03bFZGQTJSZDc2NHVFQVk2azl6dU9nbTlqLVRfaVlLVmdXUjhFR0dlbDF1T1dyYW9lc0d3ck1rOWZ1TEpMUkYtVVpEX0ROM1pSOTBJTWxkb2NpREtyc1VmZzhwbTlJRC1CRjNaSU0ybEpqTTk1YUxxOENVMElTT0xyTlpJN2xuN0ZUX0lvUnM?oc=5"
+    },
+    {
+     "name": "समय पोस्ट",
+     "url": "https://www.samayapost.com/12/486424.html"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "अमेरिकी बजारको छोटो साता: बुधबार महँगीको तथ्यांक, शुक्रबार क्रिसमस बिदा",
+   "summary": "शुक्रबार लगातार तेस्रो दिन बढेर बन्द भएको अमेरिकी सेयर बजार यो साता क्रिसमसका कारण बिहीबार चाँडै बन्द हुनेछ र शुक्रबार खुल्ने छैन। बुधबार नोभेम्बरको महँगीको तथ्यांक (PCE) आउँदैछ, जुन अमेरिकी केन्द्रीय बैंक फेडले ब्याजदर तय गर्दा सबैभन्दा बढी हेर्छ। अर्थशास्त्रीहरूले खाना र इन्धनबाहेकको महँगी वार्षिक ३.३ प्रतिशत रहने अनुमान गरेका छन्। फेडले डिसेम्बर ९ मा ब्याजदर बढाएर ४ देखि ४.२५ प्रतिशत पुर्‍याएको थियो। AI कम्पनी एन्थ्रोपिक सोमबारदेखि ठूला कम्पनीको सूचक नास्डाक–१०० मा थपिँदैछ।",
+   "sources": [
+    {
+     "name": "रोयटर्स (द स्ट्यान्डर्डमा)",
+     "url": "https://www.thestandard.com.hk/finance/article/351808/Stocks-close-higher-for-third-day-but-Micron-weighs-on-chip-rally"
+    },
+    {
+     "name": "एन्टिगा न्युज",
+     "url": "https://antigua.news/2026/12/20/week-ahead-us-pce-inflation-treasury-yields-christmas-2026"
+    },
+    {
+     "name": "इन्भेस्टिङ डटकम",
+     "url": "https://uk.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5046035"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "AI चिप चीन पुग्न नदिन अमेरिकी सिनेटले तीन विधेयक पास गर्‍यो",
+   "summary": "अमेरिकी सिनेटले आइतबार कम्प्युटर चिप निर्यातमा कडाइ गर्ने तीन विधेयक पास गर्‍यो। AI बनाउन र चलाउन शक्तिशाली चिप चाहिने भएकाले अमेरिका ती चिप चीन पुग्न नदिन चाहन्छ। विधेयकअनुसार निर्यात हुने चिप कहाँ छ भनी पत्ता लगाउने व्यवस्था हुनेछ, संसद्ले निर्यात निर्णयको निगरानी गर्नेछ र सहयोगी देशले पनि यस्तै रोक लगाउनुपर्नेछ। चिप कम्पनी एनभिडियाका चिप चीन पुगेको आशंकापछि यो कदम चालिएको हो। कानुन बन्न तल्लो सदनले पनि पास गर्नुपर्छ; त्यहाँ सोमबार मतदान हुन सक्छ।",
+   "sides": [
+    {
+     "who": "विधेयकका समर्थक",
+     "says": "प्रस्तावक सिनेटर टम कटनका अनुसार चीनले अमेरिकी प्रविधि किन्ने, तस्करी गर्ने र चोर्ने प्रयास राष्ट्रिय सुरक्षाका लागि खतरा हो।"
+    },
+    {
+     "who": "विधेयकमा असहमत",
+     "says": "राष्ट्रपति ट्रम्प कडा रोकको पक्षमा छैनन्; युरोपेली संघ र नेदरल्यान्ड्स सहयोगी देशमाथि सर्त लगाउने विधेयकको विरोधमा छन्।"
+    },
+    {
+     "who": "चीन",
+     "says": "यो मतदानबारे प्रतिक्रिया भेटिएन; डिसेम्बर ३ मा विदेश मन्त्रालयकी प्रवक्ता माओ निङले अमेरिकी चिप नियन्त्रणबारे चीनको अडान पहिलेदेखि एउटै रहेको बताएकी थिइन्।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "युरोन्युज",
+     "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+    },
+    {
+     "name": "एएफपी (याहु फाइनान्समा)",
+     "url": "https://uk.finance.yahoo.com/news/us-senate-passes-chip-export-162807162.html"
+    },
+    {
+     "name": "टेन्सेन्ट न्युज (चिनियाँ)",
+     "url": "https://news.qq.com/rain/a/20261203A0BKMY00"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "गणितको दशकौं पुरानो कठिन प्रश्न AI ले हल गरेको ओपनएआईको दाबी, जाँच बाँकी",
+   "summary": "ओपनएआईले आफ्नो AI ले 'बर्च र स्विनर्टन–डायर' भनिने गणितको प्रश्नको मुख्य भाग प्रमाणित गरेको दाबी गरेको छ र डिसेम्बर १९ मा करिब ९०० पृष्ठको प्रमाण सार्वजनिक गर्‍यो। सन् १९६० को दशकमा राखिएको यो प्रश्न एक खालका समीकरणका कति समाधान हुन्छन् भन्नेसँग जोडिएको छ। यो क्ले गणित संस्थाले प्रत्येकका लागि १० लाख डलर पुरस्कार राखेका सात प्रश्नमध्ये एक हो। पुरस्कार पाउन प्रमाण प्रकाशित भएर कम्तीमा दुई वर्षको जाँचमा टिक्नुपर्छ र गणितज्ञहरूले स्वीकार गर्नुपर्छ।",
+   "unverified": "कम्पनीबाहिरका गणितज्ञले यो प्रमाण जाँचेर सही ठहर्‍याएको जानकारी छैन।",
+   "sources": [
+    {
+     "name": "द नेक्स्ट वेब",
+     "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof"
+    },
+    {
+     "name": "द डिकोडर",
+     "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+    },
+    {
+     "name": "द भर्ज (शीर्षक)",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    }
+   ]
+  }
+ ]
+}
