@@ -1,0 +1,418 @@
+{
+ "id": "2026-12-21-pm",
+ "generated_at": "2026-12-21T18:16:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार: शुक्रबार, डिसेम्बर १८ को बन्द · NEPSE: सोमबार, पुस ६ को बन्द · डलर: नेपाल राष्ट्र बैंकको सोमबार, पुस ६ को खरिद दर · ब्रेन्ट: सोमबार, डिसेम्बर २१ दिउँसो करिब साढे ३ बजे (नेपाली समय) को कारोबार मूल्य",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7301.33,
+    "change_pct": 1.5,
+    "source": "एपी (केआरएमजीमा)",
+    "url": "https://krmg.com/2026/12/18/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 24888.18,
+    "change_pct": 1.9,
+    "source": "एपी (केआरएमजीमा)",
+    "url": "https://krmg.com/2026/12/18/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 49574.63,
+    "change_pct": 1.2,
+    "source": "एपी (केआरएमजीमा)",
+    "url": "https://krmg.com/2026/12/18/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2561.23,
+    "change_pct": -0.39,
+    "source": "बिजमाण्डू",
+    "url": "https://bizmandu.com/content/20261221151906.html"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 147.4,
+    "unit": "रु",
+    "change_pct": null,
+    "source": "नेपाल राष्ट्र बैंक (कान्तिपुरमा)",
+    "url": "https://ekantipur.com/business/2026/12/21/december-21-2026-whats-the-exchange-rate.html"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 89.76,
+    "unit": "$",
+    "change_pct": -0.29,
+    "source": "इन्भेज",
+    "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "विशेष अधिवेशनको कार्यसूची टुंगिएन, कार्यव्यवस्था समितिको बैठक मंगलबार फेरि बस्ने",
+   "summary": "पुस ८ (बुधबार) दिउँसो २ बजे सुरु हुने संसद्को विशेष अधिवेशनमा के–के विषय राख्ने भन्ने सोमबार टुंगो लागेन। सभामुख डोलप्रसाद अर्यालले बोलाएको कार्यव्यवस्था परामर्श समितिको बैठक मंगलबार ३ बजेसम्मका लागि स्थगित भयो। यसबीच कांग्रेस संसदीय दलका नेता भीष्मराज आङ्देम्बेले आफ्ना सबै सांसदलाई अधिवेशनमा अनिवार्य उपस्थित हुन मौखिक ह्विप (पार्टीको निर्देशन) दिएका छन्। विपक्षी दलहरू चार प्रस्ताव लैजाने तयारीमा छन्।",
+   "sides": [
+    {
+     "who": "विपक्षी दल",
+     "says": "अध्यादेशबाट शासन चलाउने काम, बाढीपीडितको राहत, सुकुम्बासी र राज्यशक्तिको दुरुपयोगबारे छलफल हुनुपर्छ। सरकारले नियमित अधिवेशन बोलाएको भए विशेष अधिवेशन माग्नु पर्ने थिएन।"
+    },
+    {
+     "who": "सभामुख अर्याल",
+     "says": "कार्यसूचीबारे थप छलफल आवश्यक भएकाले बैठक मंगलबारलाई सारौं भन्ने प्रस्ताव गरेको नेकपाका प्रमुख सचेतक युवराज दुलालले बताएका छन्।"
+    }
+   ],
+   "unverified": "चार प्रस्तावको अन्तिम सूची र सत्तारूढ रास्वपाको धारणा आजका समाचारमा खुलेको छैन।",
+   "sources": [
+    {
+     "name": "लोकान्तर (समिति बैठक)",
+     "url": "https://lokaantar.com/story/335959/2026/12/21/current-affairs/steering-committee-meeting"
+    },
+    {
+     "name": "लोकान्तर (कांग्रेसको ह्विप)",
+     "url": "https://lokaantar.com/story/335975/2026/12/21/main-news/parliament-special-session-335975"
+    },
+    {
+     "name": "संकल्प खबर",
+     "url": "https://www.sankalpakhabar.com/ribbon/2026/12/21/665223/"
+    },
+    {
+     "name": "रातोपाटी",
+     "url": "https://ratopati.com/story/613173/opposition-parties-to-bring-four-agenda-items-to-the-agenda-for-the-special-session"
+    },
+    {
+     "name": "अनलाइनखबर अंग्रेजी (शीर्षक र सार)",
+     "url": "https://english.onlinekhabar.com/opposition-parties-seek-ruling-support.html"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "मधेशमा कांग्रेस, एमाले र नेकपाबीच नयाँ सरकारका लागि छलफल, मुख्यमन्त्रीमा सहमति बाँकी",
+   "summary": "मधेश प्रदेशमा सरोजकुमार यादवको सरकार ढलेपछि कांग्रेस, एमाले र नेकपा पुरानै गठबन्धन ब्युँताउने छलफलमा छन्। कांग्रेस संसदीय दलका नेता कृष्णप्रसाद यादवलाई मुख्यमन्त्री बनाउने कुरा चलेको छ, तर अन्तिम सहमति भएको छैन। १०३ सदस्यको प्रदेश सभामा बहुमतका लागि ५२ जना चाहिन्छ; यी तीन दलसँग जम्मा ६१ सिट छ। दाबी पेस गर्ने म्याद बिहीबार, पुस ९ को दिउँसो ४ बजेसम्म छ।",
+   "sides": [
+    {
+     "who": "कांग्रेस, एमाले र नेकपा",
+     "says": "मिलेर सरकार बनाउने छलफल भइरहेको छ, तर मुख्यमन्त्री पद आफूले पाउनुपर्ने तीनै दलको दाबी छ।"
+    },
+    {
+     "who": "जनमत पार्टी",
+     "says": "नेता चन्दन सिंहका अनुसार १२ सिट भएको यो दलले पनि मुख्यमन्त्री पदमा दाबी गर्नेछ।"
+    }
+   ],
+   "impact": "म्यादभित्र कसैले बहुमत जुटाउन नसके प्रदेश सभा भंग हुने र छ महिनाभित्र चुनाव गर्नुपर्ने पूर्वमुख्य न्यायाधिवक्ता सुरेन्द्र महतोले बताएका छन्।",
+   "sources": [
+    {
+     "name": "लोकान्तर",
+     "url": "https://lokaantar.com/story/335970/2026/12/21/politics/madhesh-new-government"
+    },
+    {
+     "name": "ई–कृपा",
+     "url": "https://ekripa.com/2026/12/51244"
+    },
+    {
+     "name": "रिपब्लिका (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZzktSXk2eXFadVlPQzdRSHVsUC03YTFjTzdtN3lWRDJQd18tNkVraWlZWEtmaUVVM2lJcjhrX3FNUFBGMFhZQVY0SFVJNnFDZ3RuUFdFNm5vaW1sUFZsOE5LTjM2UFhBeWJHSUhKLXJSZ1lrb3FrZDA5emU2YTgzOTdTMjNCbEFzZEt0dXhtckJ2blNydVEzUFZXaFVjWFNuXy1LZy02RmxCTksyME5TcWgtU0tKellTb1Nzd0lXM09NWEtPSXB5cG5B?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "सिरियामा मारिएका चार शान्ति सैनिकको शव केही दिनभित्र नेपाल ल्याइने",
+   "summary": "सिरियामा राष्ट्रसंघीय शान्ति मिसनमा खटिएका बेला मारिएका चार नेपाली सैनिकको शव केही दिनभित्र नेपाल ल्याइने नेपाली सेनाले जनाएको छ। पुस १ मा इजरायली सेनाले हानेको गोला मिसनको चौकीमा परेर अमल्दारहरू विक्रमसिंह कार्की, धनबहादुर क्षेत्री, सीताराम थापा र रञ्जु आले मगरको मृत्यु भएको थियो। ११ जना घाइते भएका थिए।",
+   "sides": [
+    {
+     "who": "नेपाल",
+     "says": "परराष्ट्रमन्त्री शिशिर खनालले राष्ट्रसंघको नेतृत्वमा स्वतन्त्र छानबिन र इजरायलसहित सबैको जवाफदेहिता मागेका छन्।"
+    },
+    {
+     "who": "इजरायल",
+     "says": "गोला निसानाभन्दा करिब १.३ किलोमिटर टाढा खसेको र नियतपूर्वक नहानिएको सेनाको भनाइ छ; प्रधानमन्त्री आइजनकोटले दुःख व्यक्त गर्दै छानबिनको आदेश दिएका छन्।"
+    }
+   ],
+   "unverified": "शव नेपाल आइपुग्ने निश्चित मिति खुलाइएको छैन।",
+   "sources": [
+    {
+     "name": "रातोपाटी (हाम्रो पात्रोमा)",
+     "url": "https://hamropatro.com/en/news/detail/1797850058071372642-siriyama-mrityu-bhaeka-char-nepali-shanti-sainikako-shav-kehi-dinabhitr"
+    },
+    {
+     "name": "रातोपाटी (सेनाको विज्ञप्ति)",
+     "url": "https://www.ratopati.com/story/612596/necessary-procedures-underway-to-bring-bodies-of-4-deceased-peacekeepers-to-nepal-army"
+    },
+    {
+     "name": "संकल्प खबर",
+     "url": "https://www.sankalpakhabar.com/ribbon/2026/12/20/664881/"
+    },
+    {
+     "name": "टाइम्स अफ इजरायल",
+     "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+    },
+    {
+     "name": "अनलाइनखबर अंग्रेजी (शीर्षक र सार)",
+     "url": "https://english.onlinekhabar.com/foreign-minister-site-of-attack-syria.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "मलेसिया: उपप्रधानमन्त्री जाहिदको राजीनामा स्वीकृत, उनकै दलका खालेद नोर्दिनलाई नियुक्त गर्ने घोषणा",
+   "summary": "मलेसियाका प्रधानमन्त्री अनवर इब्राहिमले सोमबार साँझ रक्षामन्त्री खालेद नोर्दिनलाई नयाँ उपप्रधानमन्त्री बनाउन राजाले स्वीकृति दिएको घोषणा गरे। उनले अहमद जाहिद हमिदीको ठाउँ लिनेछन्, जसको गठबन्धन बारिसान नेसनलले बिहान मात्रै सरकार छाडेको थियो। बारिसानका अन्य मन्त्री पदमै रहने अनवरको भनाइ छ, तर जाहिदले सबैले राजीनामा दिने बताएका थिए। साराबाक र साबाहका दुई गठबन्धनले अनवरलाई समर्थन दोहोर्‍याएका छन्; उनीहरूसँग जम्मा ३० सांसद छन्।",
+   "sides": [
+    {
+     "who": "बारिसान नेसनल",
+     "says": "अनवरले नेतृत्वसँग नसोधी दलकै अर्का नेतालाई उपप्रधानमन्त्री बनाउन खोजेर सम्झौता तोडे, त्यसैले उनीमाथि विश्वास रहेन।"
+    },
+    {
+     "who": "प्रधानमन्त्री अनवर",
+     "says": "बारिसानको मुख्य दल अम्नोका केही नेताले सरकार ढाल्न खोजेका थिए, तर सांसद नपुगेर त्यो योजना असफल भयो।"
+    }
+   ],
+   "unverified": "खालेदले पद स्वीकार गर्छन् कि गर्दैनन् भन्ने स्पष्ट छैन। यसअघि उनले पार्टीको निर्णय मान्ने बताएका थिए।",
+   "sources": [
+    {
+     "name": "बर्नामा (मलाय)",
+     "url": "https://www.bernama.com/bm/am/news.php?id=2650515"
+    },
+    {
+     "name": "मलेसियाकिनी (मलाय)",
+     "url": "https://www.malaysiakini.com/news/916947-agong-perkenan-peletakan-jawatan-zahid-khaled-nordin-tpm-baru"
+    },
+    {
+     "name": "बुलेटिन टीभी३ (मलाय)",
+     "url": "https://www.buletintv3.my/politik/kemelut-politik-khaled-akur-keputusan-parti/"
+    },
+    {
+     "name": "मलेसिया नाउ (मलाय)",
+     "url": "https://www.malaysianow.com/my/news/2026/12/21/bn-umum-keluar-kerajaan-anwar-kekal-berkuasa-dengan-sokongan-gps-grs"
+    },
+    {
+     "name": "फ्री मलेसिया टुडे",
+     "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/unity-govt-must-serve-out-full-term-says-grs"
+    },
+    {
+     "name": "अल जजिरा (शीर्षक र सार)",
+     "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "कंगोमा इबोलाबाट करिब ६,८०० को मृत्यु, उपचारका लागि लडाइँ रोक्न डब्लूएचओको आग्रह",
+   "summary": "अफ्रिकी देश प्रजातान्त्रिक गणतन्त्र कंगोमा इबोला रोगबाट डिसेम्बर १८ सम्म करिब ६,८०० जनाको मृत्यु भएको विश्व स्वास्थ्य संगठन (डब्लूएचओ) को तथ्यांक छ। मे महिनायता १३,५०० भन्दा बढीमा संक्रमण पुष्टि भएको छ। संगठनका प्रमुख टेड्रोसले सातान्तमा प्रभावित पूर्वी क्षेत्र पुगेर स्वास्थ्यकर्मी काम गर्न सकून् भनी लडाइँ रोक्न आग्रह गरे। स्वास्थ्य सेवामाथि १३८ वटा आक्रमण भइसकेका छन्। यो बुन्डिबुग्यो नामको प्रजातिको इबोला हो, जसको स्वीकृत खोप वा औषधि छैन; खोपको परीक्षण भइरहेको छ।",
+   "sources": [
+    {
+     "name": "संयुक्त राष्ट्रसंघ समाचार (फ्रेन्च)",
+     "url": "https://news.un.org/fr/story/2026/12/1160046"
+    },
+    {
+     "name": "अफ्रिक",
+     "url": "https://afreeque.com/en/news/ebola-in-dr-congo-who-calls-for-truce-as-death-toll-reaches-6-800"
+    },
+    {
+     "name": "एपी (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW4wanZDU0k1N3E4bVFOd0NtWmFoX0ZuTWN4amktaWQ0d0N4ZWxrcmJCOU1GcmxfVU1fTFlYQTNMaEZWY0Z4cndMQzhZYzFIcV9MenRnUzNVOHZDZVNTdDlONWNnT2NUNHZyTk5TREE3ZlBKRjlkNzUyRk50cnhyM09zb1JDd085TDRtempNbTZHYkhqWGwwUHVfNGg4Vm1YdkFSZFNNcWxKRy1IcGc?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "बंगलादेशमा सीमा सुरक्षा बलमा खटिएका सेनाका अधिकृतलाई छ महिनाका लागि पक्राउ गर्ने अधिकार",
+   "summary": "बंगलादेश सरकारले सीमा सुरक्षा बल बीजीबीमा खटिएका क्याप्टेन र त्यसभन्दा माथिका सेनाका अधिकृतलाई विशेष कार्यकारी म्याजिस्ट्रेटको अधिकार दिएको छ। अब उनीहरूले मानिस पक्राउ गर्न, खानतलासी लिन र भीड नियन्त्रणको आदेश दिन सक्नेछन्। यो अधिकार डिसेम्बर २० देखि सन् २०२७ जुन १९ सम्म देशभर लागू हुन्छ। पूर्वप्रधानमन्त्री शेख हसिनाका समर्थक र सुरक्षाकर्मीबीचको झडपमा आठ जनाको मृत्यु भएपछि यो निर्णय आएको हो।",
+   "sides": [
+    {
+     "who": "बंगलादेश सरकार",
+     "says": "देशका विभिन्न ठाउँमा भएको तोडफोड र विशेष राजनीतिक अवस्थाका कारण यो अधिकार दिइएको हो।"
+    },
+    {
+     "who": "शेख हसिना",
+     "says": "सरकारले 'नरसंहार' गरेको छ, अब हरेक प्रहारको जवाफ दिइनेछ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "बीडीन्युज२४ (बंगाली)",
+     "url": "https://bangla.bdnews24.com/bangladesh/291i7r8hhs"
+    },
+    {
+     "name": "मानव जमिन (बंगाली)",
+     "url": "https://www.mzamin.com/article/72327"
+    },
+    {
+     "name": "द हिन्दु (शीर्षक र सार)",
+     "url": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece"
+    },
+    {
+     "name": "द हिन्दु (हसिनाको भनाइ, शीर्षक र सार)",
+     "url": "https://www.thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece"
+    },
+    {
+     "name": "फ्रान्स २४ (शीर्षक र सार)",
+     "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "हंगामाबीच भारतीय संसद्को पहिलो दिन सकियो, तीन विधेयक पेस, दुवै सदन मंगलबारसम्म स्थगित",
+   "summary": "भारतीय संसद्को हिउँदे अधिवेशनको पहिलो दिन सोमबार आदिवासी अधिकारबारे विपक्षीको विरोधपछि लोकसभा र राज्यसभा दुवै मंगलबार बिहान ११ बजेसम्म स्थगित भए। विरोधकै बीच सरकारले जीएसटी, दिल्लीसम्बन्धी कानुन र खेलकुदमा डोपिङ नियन्त्रणका तीन संशोधन विधेयक पेस गर्‍यो। अर्थमन्त्री निर्मला सीतारमणले थप करिब १५ खर्ब ७७ अर्ब भारतीय रुपैयाँ (१ लाख ५७ हजार ७ सय करोड) खर्चको माग पनि राखिन्। अधिवेशन डिसेम्बर ३० सम्म चल्नेछ।",
+   "sides": [
+    {
+     "who": "विपक्षी",
+     "says": "राहुल गान्धीका अनुसार आदिवासीको जग्गा र वनको अधिकार कमजोर पारिँदै छ, त्यसैले संसद्मा तुरुन्त छलफल हुनुपर्छ।"
+    },
+    {
+     "who": "सरकार",
+     "says": "संसदीय मामिला मन्त्री किरेन रिजिजुका अनुसार कांग्रेसले ६० वर्ष आदिवासीलाई अधिकार दिएन र अहिले गोहीको आँसु झारिरहेको छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "स्टार समाचार (हिन्दी)",
+     "url": "https://starsamachar.com/parliament-winter-session-tribal-rights-protest-nadda-kharge-bills-tabled"
+    },
+    {
+     "name": "देशबन्धु (हिन्दी)",
+     "url": "https://deshbandhu.co.in/featured-news/parliament-winter-session-2026-lok-sabha-uproar-adivasi-rights-337382"
+    },
+    {
+     "name": "भास्कर डिजिटल (हिन्दी)",
+     "url": "https://bhaskardigital.com/lok-sabha-proceedings-adjourned-until-toy-the-ondeg-the-winter-session/"
+    },
+    {
+     "name": "द हिन्दु (शीर्षक र सार)",
+     "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "चीनले अर्को वर्ष पेन्सन बढाउने, कम पाउनेलाई प्राथमिकता",
+   "summary": "चीनले सन् २०२७ मा सेवानिवृत्त कर्मचारी र अन्य सहरी तथा ग्रामीण बासिन्दाको पेन्सन बढाउने भएको छ। केन्द्रीय वित्त तथा आर्थिक मामिला आयोग कार्यालयका उपनिर्देशक हान वेनसिउले बेइजिङको एक आर्थिक सम्मेलनमा यो जानकारी दिएका हुन्। कम पेन्सन पाउनेलाई बढी ध्यान दिइनेछ। अवकाश लिने मानिसको संख्या बढ्दै जाने बेला यो घोषणा आएको साउथ चाइना मर्निङ पोस्टले लेखेको छ।",
+   "unverified": "पेन्सन कति प्रतिशतले बढ्छ भन्ने खुलाइएको छैन।",
+   "sources": [
+    {
+     "name": "वर्कर्स डेली, सीसीटीभीको समाचार (चिनियाँ)",
+     "url": "https://news.qq.com/rain/a/20261220A08ZBX00"
+    },
+    {
+     "name": "साउथ चाइना मर्निङ पोस्ट (शीर्षक र सार)",
+     "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "नेप्से १० अंकले घटेर साढे तीन महिनाकै तल्लो विन्दुमा",
+   "summary": "नेपालको सेयर बजार सोमबार १०.१४ अंकले घटेर २,५६१.२३ मा बन्द भयो। यो करिब साढे तीन महिनायताकै सबैभन्दा कम हो; भदौ २६ मा नेप्से २,५५९ अंकमा थियो। १३ वटै समूहका कम्पनीको सूचक घट्यो, सबैभन्दा बढी लघुवित्तको १.१४ प्रतिशत। दिनभर करिब ३ अर्ब १४ करोड रुपैयाँको कारोबार भयो। १९२ कम्पनीको मूल्य घट्यो भने ७४ को बढ्यो।",
+   "sources": [
+    {
+     "name": "बिजमाण्डू",
+     "url": "https://bizmandu.com/content/20261221151906.html"
+    },
+    {
+     "name": "बीमा दर्पण",
+     "url": "https://beemadarpan.com/news/93660"
+    },
+    {
+     "name": "पर्दाफास (शीर्षक)",
+     "url": "https://www.pardafas.com/2026/12/21/199057/"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "बिहान बढेको ब्रेन्ट तेल दिउँसो ९० डलरभन्दा तल झर्‍यो",
+   "summary": "सोमबार बिहान ९०.८४ डलरसम्म पुगेको ब्रेन्ट तेलको मूल्य युरोपको बजार खुलेपछि प्रतिब्यारल ८९.७६ डलरमा झर्‍यो। यो शुक्रबारको बन्द मूल्यभन्दा ०.२९ प्रतिशत कम हो। होर्मुज जलसन्धिमा दुई जहाजमा प्रहार भएको खबरले बिहान मूल्य बढाएको थियो। गत साता तेल ६.२ प्रतिशतले महँगिएको थियो। अन्तर्राष्ट्रिय ऊर्जा एजेन्सीका अनुसार नोभेम्बरमा खाडीबाट तेल निर्यात युद्धअघिको भन्दा २८ प्रतिशत कम थियो।",
+   "unverified": "यो दिउँसोको कारोबार मूल्य हो, दिनको अन्त्यसम्म फेरिन सक्छ।",
+   "sources": [
+    {
+     "name": "इन्भेज",
+     "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+    },
+    {
+     "name": "रोयटर्स (जहाजमाथि प्रहार, शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "चीनको नेतृत्वमा बनेको विश्व AI सहयोग संगठनले सांघाईबाट काम सुरु गर्‍यो",
+   "summary": "चीनको नेतृत्वमा बनेको 'विश्व AI सहयोग संगठन' ले डिसेम्बर १९ मा सांघाईमा पहिलो परिषद् बैठक गरेर औपचारिक रूपमा काम सुरु गरेको छ। जुलाईमा २९ देशले यसको स्थापना गरेका थिए; तीमध्ये रुस, ब्राजिल, पाकिस्तान र इन्डोनेसिया छन्, पश्चिमी देश छैनन्। चीनका चेन जिए पहिलो महासचिव भएका छन्। चीनले सदस्य देशलाई AI बनाउन पैसा, तालिम र मौसमको पूर्वसूचना दिने प्रणाली दिने बताएको छ। AI का नियम बनाउने काममा पश्चिमी देशको प्रभावलाई सन्तुलन गर्ने प्रयासका रूपमा यसलाई हेरिएको द डिकोडरले लेखेको छ।",
+   "sides": [
+    {
+     "who": "चीन",
+     "says": "थप देश संगठनमा आउन्। AI चिपको निर्यातमा कडाइ गर्ने अमेरिकी विधेयकको चीन विरोध गर्छ, यसले व्यापारलाई राजनीतिक बनाउँछ।"
+    },
+    {
+     "who": "विधेयक ल्याउने अमेरिकी सांसद",
+     "says": "एनभिडिया प्रकरणपछि उन्नत अमेरिकी चिपमा चीनको पहुँच रोक्न कडा नियम चाहिएको हो।"
+    }
+   ],
+   "unverified": "सबै २९ सदस्यको सूची भेटिएन, त्यसैले नेपाल यसमा छ कि छैन भन्ने पुष्टि भएन।",
+   "sources": [
+    {
+     "name": "चाइना न्युज सर्भिस (चिनियाँ)",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752391.shtml"
+    },
+    {
+     "name": "चीनको विदेश मन्त्रालय (चिनियाँ)",
+     "url": "https://un.china-mission.gov.cn/fyrth/202612/t20261221_12083587.htm"
+    },
+    {
+     "name": "द डिकोडर",
+     "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/"
+    },
+    {
+     "name": "एनएचके (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84d3ZjeVE1OHdPUVhnMUUyOTFnTjIyODVCODdyc3I4V1NXYlkwSTNCNmlpZXYza0l2UWNsTzRpU1ZIQ21oSmJzV1hfZktYSXNfb3JMd2szQTBNVVVpWXdwV1Nhbw?oc=5"
+    },
+    {
+     "name": "द गार्डियन (शीर्षक र सार)",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "एन्थ्रोपिकले आफ्नो AI 'क्लड' लाई नयाँ AI बनाउने अनुसन्धानमा प्रयोग गर्न रोक लगाउने",
+   "summary": "अमेरिकी कम्पनी एन्थ्रोपिकले आफ्नो AI क्लडको अर्को ठूलो संस्करणदेखि, भाषा बुझ्ने AI लाई सुरुमा तालिम दिने विधिबारेको अनुसन्धानमा मद्दत रोक्ने जनाएको छ। यस्तो तालिमलाई 'प्रिट्रेनिङ' भनिन्छ, जहाँ AI ले धेरै लेख पढेर भाषा सिक्छ। सामान्य प्रोग्रामिङ र अन्य प्रयोगमा भने रोक लाग्दैन। कम्पनीको आफ्नै अनुसन्धानमा यो नियम लागू हुँदैन, त्यसैले यसको आलोचना भएको छ।",
+   "sides": [
+    {
+     "who": "एन्थ्रोपिक",
+     "says": "सुरक्षा उपाय नभएका खतरनाक AI बनाउन क्लडले मद्दत नगरोस् र चीन जस्ता सरकारले लोकतान्त्रिक देशलाई भेट्टाउन नपाऊन् भनेर यो कदम चालिएको हो; केही जायज काम पनि रोकिन सक्छ।"
+    },
+    {
+     "who": "आलोचक",
+     "says": "अनुसन्धानकर्ता नेथन ल्याम्बर्टका अनुसार कम्पनीले आफूलाई मात्र भरपर्दो र अरूलाई अयोग्य ठानेको छ, जुन विज्ञानको चलनविपरीत हो।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "द डिकोडर",
+     "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+    },
+    {
+     "name": "गिजमोडो",
+     "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556"
+    },
+    {
+     "name": "सीएनबीसी (शीर्षक)",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+     "name": "टेकक्रन्च (शीर्षक)",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    }
+   ]
+  }
+ ]
+}
