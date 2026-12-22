@@ -1,0 +1,371 @@
+{
+ "id": "2026-12-22-am",
+ "generated_at": "2026-12-22T06:26:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: सोमबार, डिसेम्बर २१ को बन्द · NEPSE: सोमबार, पुस ६ को बन्द · डलर: नेपाल राष्ट्र बैंकको मंगलबार, पुस ७ को खरिद दर",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7349.16,
+    "change_pct": 0.7,
+    "source": "एपी (डब्लूआरएएलमा)",
+    "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 25017.28,
+    "change_pct": 0.5,
+    "source": "एपी (डब्लूआरएएलमा)",
+    "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 49799.83,
+    "change_pct": 0.5,
+    "source": "एपी (डब्लूआरएएलमा)",
+    "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2561.23,
+    "change_pct": -0.39,
+    "source": "बिजमाण्डू",
+    "url": "https://bizmandu.com/content/20261221151906.html"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 147.5,
+    "unit": "रु",
+    "change_pct": null,
+    "source": "नेपाल राष्ट्र बैंक (रासस, रातोपाटीमा)",
+    "url": "https://www.ratopati.com/story/613332/this-is-the-foreign-currency-exchange-rate-for-today"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 90.61,
+    "unit": "$",
+    "change_pct": 0.7,
+    "source": "एपी (बीएनएन ब्लुमबर्गमा)",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "सबै अध्यादेश बुधबार प्रतिनिधिसभामा पेस गर्ने सरकारको भनाइ, कार्यसूची टुंग्याउने बैठक आज",
+   "summary": "राष्ट्रपतिबाट जारी भएका सबै अध्यादेश बुधबार, पुस ८ मा बस्ने प्रतिनिधिसभाको पहिलो बैठकमा पेस गर्ने कानुनमन्त्री सोविता गौतमले बताएकी छन्। उनले सोमबार सिंहदरबारमा बसेको कार्यव्यवस्था परामर्श समितिको बैठकमा यो जानकारी दिएकी हुन्। विशेष अधिवेशन कति दिन चल्ने र के–के छलफल हुने भन्ने टुंगो लागेको छैन। त्यसका लागि समितिको बैठक आज दिउँसो ३ बजे फेरि बस्दैछ। यो अधिवेशन ७६ विपक्षी सांसदको मागमा बोलाइएको हो।",
+   "sides": [
+    {
+     "who": "सरकार",
+     "says": "कानुनमन्त्री गौतमका अनुसार संविधानको व्यवस्थाअनुसार नै अध्यादेश सदनमा पेस गरिनेछ।"
+    },
+    {
+     "who": "विपक्षी दल",
+     "says": "सरकारले संसद् नबोलाई अध्यादेशबाट शासन चलायो। बाढीपीडितको राहत र राज्यशक्तिको दुरुपयोगबारे पनि सदनमा छलफल हुनुपर्छ।"
+    }
+   ],
+   "unverified": "कार्यसूची सकिएपछि सरकारले अधिवेशन अन्त्य नगरे के हुन्छ भन्नेमा संविधानमा स्पष्ट व्यवस्था नभएको अनलाइनखबरले विज्ञलाई उद्धृत गर्दै लेखेको छ।",
+   "sources": [
+    {
+     "name": "उज्यालो",
+     "url": "https://www.ujyaalonepal.com/2026/375862/"
+    },
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2081456/what-happens-if-the-government-does-not-end-the-special-session-of-parliament-after-the-agenda-is-completed"
+    },
+    {
+     "name": "रातोपाटी",
+     "url": "https://www.ratopati.com/story/613202/the-business-meeting-has-been-postponed-until-3-pm-tomorrow-due-to-insufficient-discussion"
+    },
+    {
+     "name": "रातोपाटी अंग्रेजी (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvTDVNX2RPX1pGRUtpb3NqRURkSTVldGtFd0hUMjhPalNIdEdBbTROTnJaZG84QzNROHlyTElBa3RtVnU5WUU1a3NNQU9XU2x1VHhsN1Iyc3dYNUR2S3VoMQ?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "गण्डकीका मुख्यमन्त्री पाण्डेलाई ३० दिनभित्र विश्वासको मत लिन सर्वोच्चको आदेश",
+   "summary": "सर्वोच्च अदालतले गण्डकी प्रदेशका मुख्यमन्त्री सुरेन्द्रराज पाण्डेलाई ३० दिनभित्र प्रदेश सभामा विश्वासको मत लिन सोमबार आदेश दिएको छ। न्यायाधीश नहकुल सुवेदी र रत्नबहादुर बागचन्दको इजलासले एमाले नेता लीलबहादुर थापाको रिटमा यो आदेश दिएको हो। एमालेले भदौ १० मा सरकार छाडेर समर्थन फिर्ता लिएको थियो। प्रदेश सभामा अहिले ५९ सदस्य छन्। कांग्रेसका २७ सदस्य छन् भने उसलाई राप्रपाका २ र नेपाल समाजवादी पार्टी (नयाँ शक्ति) का १ सदस्यको साथ छ।",
+   "sides": [
+    {
+     "who": "एमालेका थापा",
+     "says": "समर्थन फिर्ता भएपछि सरकार अल्पमतमा पर्‍यो। संविधानको धारा १८८(२) अनुसार ३० दिनभित्र विश्वासको मत लिनुपर्थ्यो, तर लिइएन।"
+    },
+    {
+     "who": "मुख्यमन्त्री पाण्डे",
+     "says": "२०८१ जेठ २८ मै विश्वासको मत लिइसकेको छु। त्यतिबेला पनि एमाले विपक्षमा थियो र अन्य दलको साथले बहुमत कायमै छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/news/2026/12/21/supreme-court-orders-gandaki-chief-minister-surendra-pandey-to-seek-vote-of-confidence-within-30-days-29-45.html"
+    },
+    {
+     "name": "हिमाल प्रेस",
+     "url": "https://himalpress.com/2026/12/21/supreme-court-orders-gandaki-chief-minister-pandey/"
+    },
+    {
+     "name": "अनलाइनखबर (शीर्षक)",
+     "url": "https://www.onlinekhabar.com/2026/12/2081809/supreme-court-orders-gandaki-cm-to-seek-confidence-vote-within-30-days"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "शान्ति सैनिक मारिएको घटना 'हाम्रोतर्फबाट ठूलो भूल': इजरायली राष्ट्रपति हर्जोग",
+   "summary": "सिरियामा चार नेपाली शान्ति सैनिक मारिएको घटना आफ्नोतर्फबाट भएको ठूलो भूल भएको इजरायलका राष्ट्रपति आइज्याक हर्जोगले बताएका छन्। उनले जेरुसेलममा परराष्ट्रमन्त्री शिशिर खनालसँग भेटमा यस्तो भनेको परराष्ट्रमन्त्रीको सचिवालयले जनाएको छ। रक्षामन्त्री एभिग्दोर लिबरम्यानले पनि खनालसँग छुट्टै भेटमा गल्ती स्वीकारे र छानबिन सकिएपछि सबै जानकारी नेपाललाई दिने बताए। खनालले आज इजरायली विदेशमन्त्री याइर लापिडलाई भेट्ने कार्यक्रम छ।",
+   "sides": [
+    {
+     "who": "नेपाल",
+     "says": "इजरायल आफैँले गर्ने छानबिन पर्याप्त छैन। राष्ट्रसंघको नेतृत्वमा स्वतन्त्र छानबिन होस् र दोषीलाई कारबाही गरियोस्।"
+    },
+    {
+     "who": "इजरायल",
+     "says": "सेनाको गोला गल्तीले परेको हो र विस्तृत छानबिन भइरहेको छ। यस्तो घटना फेरि हुन दिइने छैन।"
+    }
+   ],
+   "unverified": "हर्जोगसँगको भेट आइतबार भएको कान्तिपुरले र सोमबार भएको अनलाइनखबरले लेखेको छ। क्षतिपूर्तिबारे यी समाचारमा केही उल्लेख छैन।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2081934/israel-admits-big-mistake-in-attack-on-nepali-peacekeepers"
+    },
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/news/2026/12/21/president-herzog-says-israel-is-investigating-the-killing-of-nepali-peacekeepers-42-11.html"
+    },
+    {
+     "name": "टाइम्स अफ इजरायल (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3pMdlpjZ1lhYnhPVGEwVU80TTFLMVo3NktEaDZLbzJVdlB2bDVCUnlTX1hQaERDODVpYXpqSEtnaG1ZSHdMdmM3UUNjRnJfUTNHUzVxUkdWY2dQYXg2a2RFOTNWQVdkLXJGeG95Si1VN1Y1LXlycFRhemRKVlh4LWdmY25Oajk2Sk5HRldtUHVmX0tpb3c3NTFpbDhsYzc1Tk1XdWRMbkJxSVA2ZUxMdHhybXBNSlFQdmgyUHY2c1Z3LVRGLTMtNUMzNHJzSHBYXzA2cW1FSktkRFNxSzI4NkVB?oc=5"
+    },
+    {
+     "name": "वाईनेट (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTZXNLUVBxVHBBLVpEWmd1S0NDbVNMRnFLM0lPSkFwUnh3YUhXcjN3WTlNc0liWUEyNllxMW90RzZoT0I4VVlUQWZpUnBndXFRd0QxNg?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "राष्ट्रसंघको कार्यवाहक महासचिवमा क्याथरिन पोलार्डलाई सुरक्षा परिषद्को सिफारिस",
+   "summary": "संयुक्त राष्ट्रसंघको सुरक्षा परिषद्ले सोमबार गुयानाकी क्याथरिन पोलार्डलाई दुई महिनाका लागि कार्यवाहक महासचिव बनाउन सर्वसम्मत सिफारिस गरेको छ। ११ पटक अनौपचारिक मतदान गर्दा पनि नयाँ महासचिवमा सहमति नजुटेपछि यो बाटो रोजिएको हो। ६६ वर्षकी पोलार्ड ३७ वर्षदेखि राष्ट्रसंघमा काम गर्दै आएकी छन्। महासभाले अनुमोदन गरेपछि उनी जनवरी १ देखि फेब्रुअरी २८ सम्म पदमा रहनेछिन्। उनी राष्ट्रसंघको नेतृत्व गर्ने पहिलो महिला हुनेछिन्। अहिलेका महासचिव एन्टोनियो गुटेरेसको कार्यकाल डिसेम्बर ३१ मा सकिँदैछ।",
+   "unverified": "नयाँ स्थायी महासचिव कहिले छानिन्छ भन्ने टुंगो छैन। भिटो अधिकार भएका देशबीचको मतभेदले कोस्टारिकाकी रेबेका ग्रिनस्पान र यूएईकी लाना नुसैबेह रोकिएको द नेसनलले लेखेको छ। पोलार्ड आफैँ भने स्थायी महासचिवको उम्मेदवार बन्न पाउने छैनन्।",
+   "sources": [
+    {
+     "name": "एबीसी न्युज (अस्ट्रेलिया)",
+     "url": "https://www.abc.net.au/news/2026-12-22/un-secretary-general-interim-catherine-pollard/107526688"
+    },
+    {
+     "name": "द नेसनल",
+     "url": "https://www.thenationalnews.com/news/2026/12/21/catherine-pollard-un-secretary-general-interim/"
+    },
+    {
+     "name": "द हिन्दु (शीर्षक)",
+     "url": "https://www.thehindu.com/news/international/security-council-picks-top-official-catherine-pollard-as-interim-un-chief/article71842843.ece"
+    },
+    {
+     "name": "द गार्डियन (शीर्षक)",
+     "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "इजरायलका नयाँ प्रधानमन्त्री आइजनकोट र ट्रम्पबीच आज फ्लोरिडामा पहिलो भेट",
+   "summary": "इजरायलका प्रधानमन्त्री गादी आइजनकोटले मंगलबार फ्लोरिडामा अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पलाई भेट्दैछन्। भेट नेपाली समयअनुसार बुधबार बिहान पौने ४ बजे सुरु हुने तय छ। डिसेम्बर १० मा पद सम्हालेपछि आइजनकोटको यो ट्रम्पसँग पहिलो भेट हो। इरान, गाजाको युद्धविराम योजना, लेबनान र सिरियामा रहेका इजरायली सेना र साउदी अरबसँगको सम्बन्ध छलफलका विषय हुन्। उनी अमेरिकासँग बिग्रिएको सम्बन्ध सुधार्न चाहन्छन्।",
+   "sides": [
+    {
+     "who": "आइजनकोट",
+     "says": "इरानसँग आणविक हतियार हुनु हुँदैन। १८ महिनाभित्र हमासको सैनिक र शासन गर्ने क्षमता अन्त्य गर्ने लक्ष्य छ, त्यतिन्जेल गाजामा सेना रहन्छ।"
+    },
+    {
+     "who": "अमेरिका",
+     "says": "ट्रम्पले आफू र आइजनकोटको सोच मिल्ने बताएका छन्। विदेशमन्त्री मार्को रुबियोले भेट सकारात्मक हुने अपेक्षा गरेका छन्।"
+    },
+    {
+     "who": "गाजाका स्वास्थ्य अधिकारी",
+     "says": "इजरायली आक्रमणमा थप सात जनाको मृत्यु भएको उनीहरूको भनाइ बीबीसीले उल्लेख गरेको छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "एपी (पीबीएसमा)",
+     "url": "https://www.pbs.org/newshour/world/israels-eisenkot-heads-to-florida-to-rebuild-u-s-support-at-high-stakes-meeting-with-trump"
+    },
+    {
+     "name": "जेटीए",
+     "url": "https://www.jta.org/2026/12/21/israel/eisenkot-heads-to-mar-a-lago-for-first-meeting-with-trump-with-iran-topping-a-crowded-agenda"
+    },
+    {
+     "name": "बीबीसी (शीर्षक)",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "इरान युद्ध अन्त्य नजिक नपुगेको रुबियोको भनाइ, होर्मुजमा जहाजमाथि प्रहार जारी",
+   "summary": "इरानसँगको युद्ध अन्त्य हुने अवस्था नजिक आएको छैन भनी अमेरिकी विदेशमन्त्री मार्को रुबियोले बताएका छन्। फक्स न्युजको अन्तर्वार्तामा उनले होर्मुज जलसन्धिमा जहाजको आवागमन सामान्यको करिब ८० प्रतिशतमा फर्किएको दाबी गरे। बेलायती समुद्री निगरानी संस्था यूकेएमटीओको तथ्यांकमा भने ७२ घण्टामा सय बढी जहाज ओहोरदोहोर गरेका छन्। यो दिनको करिब ३३ हो, जबकि पहिले दिनमा करिब १३८ जहाज चल्थे। डिसेम्बर १ यता यहाँ १२ जहाजमा प्रहार भएको अर्को निगरानी संस्थाले जनाएको छ।",
+   "sides": [
+    {
+     "who": "अमेरिका",
+     "says": "रुबियोका अनुसार इरानले हरेक रात वा एक–दुई रात बिराएर जहाजमाथि प्रहार गर्छ, तर संसार यो अवस्थामा अभ्यस्त भइसकेको छ।"
+    },
+    {
+     "who": "इरान",
+     "says": "क्रान्तिकारी गार्डको नौसेनाका अनुसार अनुमति नभएको बाटो प्रयोग गर्दा दुई ट्यांकर समुद्री माइनमा परेका हुन्।"
+    }
+   ],
+   "unverified": "पछिल्ला दुई जहाजमा कसले प्रहार गर्‍यो भन्ने पुष्टि भएको छैन। इरानको माइनसम्बन्धी दाबी पनि स्वतन्त्र रूपमा पुष्टि भएको छैन।",
+   "sources": [
+    {
+     "name": "मिलिटरी डटकम",
+     "url": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue"
+    },
+    {
+     "name": "आउटलुक इन्डिया",
+     "url": "https://www.outlookindia.com/international/strait-of-hormuz-ships-hit-rubio-iran-war-deadlock"
+    },
+    {
+     "name": "सीएनबीसी (शीर्षक)",
+     "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "AI चिप चीन जान रोक्ने विधेयक अमेरिकी संसद्बाट पास, चीनले 'दृढ कदम' चाल्ने बतायो",
+   "summary": "AI चलाउन चाहिने उन्नत कम्प्युटर चिप चीन पुग्न नदिने विधेयक अमेरिकी प्रतिनिधिसभाले सोमबार ३३१–० मतले पास गरेको छ। सिनेटले आइतबारै पास गरिसकेकाले अब यो राष्ट्रपति ट्रम्पको हस्ताक्षरका लागि पठाइएको छ। विदेश पठाइने चिप कहाँ छ भनी पत्ता लगाउने प्रविधि राख्नुपर्ने र नियम तोड्नेलाई सजाय बढाउने व्यवस्था यसमा छ। एनभिडियाका चिप चोरबाटो चीन पुगेको खुलासापछि यो विधेयक आएको हो।",
+   "sides": [
+    {
+     "who": "अमेरिकी सांसद",
+     "says": "रिपब्लिकन ब्रायन मास्टले यसलाई निर्यात नियन्त्रणको अहिलेसम्मकै व्यापक कानुन भने। डेमोक्र्याट ग्रेगोरी मिक्सले ट्रम्प प्रशासनले पुराना नियम कमजोर पारेको आरोप लगाए।"
+    },
+    {
+     "who": "चीन",
+     "says": "विदेश मन्त्रालयका प्रवक्ता क्वो च्याखुनका अनुसार चीनले आफ्नो सार्वभौमिकता र कम्पनीको हित जोगाउन दृढ कदम चाल्नेछ। अमेरिकाले व्यापारलाई राजनीतिक हतियार बनाउन छाड्नुपर्छ।"
+    }
+   ],
+   "unverified": "ट्रम्पले हस्ताक्षर गर्छन् कि गर्दैनन् भन्ने स्पष्ट छैन। उनले पहिले यस्ता रोकको विरोध गरेका थिए।",
+   "sources": [
+    {
+     "name": "एपी (पीबीएसमा)",
+     "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate"
+    },
+    {
+     "name": "एएफपी (ओरिएन्टल डेली, चिनियाँ)",
+     "url": "https://www.orientaldaily.com.my/news/international/2026/12/22/872072"
+    },
+    {
+     "name": "द पेपर (चिनियाँ)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34753335"
+    },
+    {
+     "name": "एबीसी न्युज (अमेरिका)",
+     "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+     "name": "बीबीसी (शीर्षक)",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "दुग्धजन्य सामानमा चीनको भन्सारविरुद्ध युरोपेली संघ विश्व व्यापार संगठनमा",
+   "summary": "युरोपका चिज, क्रिम र केही दूधमा चीनले लगाएको थप भन्सारविरुद्ध युरोपेली संघ (ईयू) ले सोमबार विश्व व्यापार संगठन (डब्लूटीओ) मा उजुरी दिएको छ। चीनले फेब्रुअरीमा ७.४ देखि ११.७ प्रतिशतसम्म भन्सार लगाएको थियो। दुई पक्षसँग कुराकानीबाट मिलाउन दुई महिना समय छ। सहमति नभए विवाद डब्लूटीओको निर्णय समितिमा जानेछ। विद्युतीय गाडीदेखि मदिरासम्मका सामानमा दुई पक्षबीच भन्सार विवाद चल्दै आएको छ।",
+   "sides": [
+    {
+     "who": "युरोपेली संघ",
+     "says": "चीनको भन्सार आधारहीन छ र बदला लिन लगाइएको हो।"
+    },
+    {
+     "who": "चीन",
+     "says": "छानबिनमा अनुदान पाएका युरोपेली सामानले चीनको दुग्ध उद्योगलाई ठूलो घाटा पारेको देखिएको थियो।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "एएफपी (फ्री मलेसिया टुडेमा)",
+     "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/eu-launches-wto-challenge-against-china-s-dairy-duties"
+    },
+    {
+     "name": "साउथ चाइना मर्निङ पोस्ट (शीर्षक र सार)",
+     "url": "https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "अमेरिकी सेयर बजार लगातार चौथो दिन बढ्यो, ब्रेन्ट तेल ९० डलरमाथि बन्द",
+   "summary": "अमेरिकी सेयर बजारको मुख्य सूचक S&P 500 सोमबार ०.७ प्रतिशत बढेर ७,३४९.१६ मा बन्द भयो। यो लगातार चौथो दिनको वृद्धि हो, जुन अक्टोबरयताकै सबैभन्दा लामो हो। Nasdaq र Dow Jones दुवै ०.५ प्रतिशत बढे। AI सँग जोडिएका केही कम्पनीको सेयर बढ्नुले बजारलाई साथ दियो। अमेरिकी सरकारले १० वर्षे ऋणमा तिर्ने ब्याजदर ४.९८ बाट ५.०१ प्रतिशत पुग्यो। ब्रेन्ट तेल ०.७ प्रतिशत बढेर प्रतिब्यारल ९०.६१ डलर पुग्यो।",
+   "sources": [
+    {
+     "name": "एपी (बीएनएन ब्लुमबर्गमा)",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/"
+    },
+    {
+     "name": "एपी (डब्लूआरएएलमा)",
+     "url": "https://www.wral.com/news/ap/716b4-how-major-us-stock-indexes-fared-monday-12-21-2026/"
+    },
+    {
+     "name": "सीएनबीसी (ब्याजदर, शीर्षक)",
+     "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "साइबर सुरक्षाको खर्च संसारका लागि 'स्थायी कर' बन्दैछ: माइक्रोसफ्ट प्रमुख नडेला",
+   "summary": "माइक्रोसफ्टका प्रमुख सत्य नडेलाले AI कम्पनीले साइबर सुरक्षा सेवाको मूल्य लिने तरिका फेर्नुपर्ने बताएका छन्। आइतबार प्रकाशित लेखमा उनले भनेका छन्– जति पटक शक्तिशाली AI आउँछ, सुरक्षित रहन कम्पनीहरूले त्यति नै थप खर्च गर्नुपर्छ। पहिले देशले मात्र गर्न सक्ने खालको लामो साइबर आक्रमण अब AI को मद्दतले एक जनाले पनि गर्न सक्छ। यो लेख माइक्रोसफ्टकै सफ्टवेयरको कमजोरी प्रयोग गरेर अमेरिकी सरकारी निकायमा आक्रमण भएको केही दिनपछि आएको हो।",
+   "sides": [
+    {
+     "who": "सत्य नडेला",
+     "says": "सुरक्षा गर्नेले नयाँ AI पहिले चलाउन पाउनुपर्छ र मूल्य कम्प्युटर प्रयोगको वास्तविक लागतअनुसार हुनुपर्छ।"
+    },
+    {
+     "who": "एपिक गेम्सका प्रमुख टिम स्विनी",
+     "says": "यो प्रस्ताव AI माथि सरकारी नियन्त्रण बढाउने घुमाउरो माग हुन सक्छ, जसले नयाँ कम्पनीलाई अप्ठ्यारो पार्छ।"
+    }
+   ],
+   "unverified": "नडेलाले कुनै AI कम्पनीको नाम लिएका छैनन्। माइक्रोसफ्टको ओपनएआई र एन्थ्रोपिक दुवैमा लगानी छ।",
+   "sources": [
+    {
+     "name": "एपी (पीबीएसमा)",
+     "url": "https://www.pbs.org/newshour/nation/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense"
+    },
+    {
+     "name": "युरोन्युज",
+     "url": "https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence"
+    },
+    {
+     "name": "सीएनबीसी (शीर्षक र सार)",
+     "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "एन्थ्रोपिकले क्लडका दुई नयाँ AI मोडल ल्यायो, जोखिमपूर्ण विषयमा कडा रोक",
+   "summary": "अमेरिकी कम्पनी एन्थ्रोपिकले सोमबार Opus ५.६ र Sonnet ५.६ नामका दुई नयाँ AI मोडल सार्वजनिक गरेको छ। कम्पनीका अनुसार यी कम्प्युटर चलाउने, तस्बिर बुझ्ने र लामो कागजातमा गल्ती खोज्ने काममा पहिलेका भन्दा राम्रा छन्। निःशुल्क चलाउनेले अब Sonnet ५.६ पाउनेछन्। साइबर सुरक्षा, जीवविज्ञान र नयाँ AI बनाउने अनुसन्धानजस्ता संवेदनशील प्रश्न आए पुरानो मोडलले जवाफ दिनेछ।",
+   "unverified": "राम्रो भएको भन्ने केही नतिजा कम्पनीले आफैँ गरेको परीक्षणका हुन्। कार्यालयको काम जाँच्ने एउटा परीक्षणमा दुवै मोडलले अघिल्लो संस्करणभन्दा कम अंक ल्याएको द डिकोडरले लेखेको छ। रोकले केही जायज काम पनि अड्किन सक्ने कम्पनीले मानेको छ।",
+   "sources": [
+    {
+     "name": "द डिकोडर",
+     "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+    },
+    {
+     "name": "नाइनटुफाइभम्याक",
+     "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5"
+    }
+   ]
+  }
+ ]
+}
