@@ -1,0 +1,304 @@
+{
+  "id": "2026-12-28-pm",
+  "generated_at": "2026-12-28T18:17:00+05:45",
+  "markets": {
+    "as_of": "NEPSE र डलर: सोमबार, पुस १३ · अमेरिकी बजार र ब्रेन्ट: बिहीबार, डिसेम्बर २४ को बन्द (अमेरिकी बजारको आजको कारोबार अझै सुरु भएको छैन)",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": 7430.93,
+        "change_pct": 0.71,
+        "source": "सीईओ इकोनोमी (स्टकटाइटनमा पनि +०.७१%)",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 25187.15,
+        "change_pct": 0.63,
+        "source": "सीईओ इकोनोमी (स्टकटाइटनमा पनि +०.६३%)",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+      },
+      {
+        "name": "Dow Jones",
+        "value": 50539.15,
+        "change_pct": 0.86,
+        "source": "सीईओ इकोनोमी (स्टकटाइटनमा पनि +०.८६%)",
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+      },
+      {
+        "name": "NEPSE",
+        "value": 2576.29,
+        "change_pct": 0.11,
+        "source": "संकल्प खबर",
+        "url": "https://www.sankalpakhabar.com/business/2026/12/28/666377/"
+      },
+      {
+        "name": "डलर (USD→NPR)",
+        "value": 148.4,
+        "unit": "रु",
+        "change_pct": 0,
+        "source": "नेपाल राष्ट्र बैंक (कान्तिपुर; बिक्री दर रु १४९.००)",
+        "url": "https://ekantipur.com/business/2026/12/28/december-28-2026-whats-the-exchange-rate.html"
+      },
+      {
+        "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+        "value": 90.8,
+        "unit": "$",
+        "change_pct": 0.17,
+        "source": "एचडीएफसी स्काई",
+        "url": "https://hdfcsky.com/news/brent-settles-at-90-80-as-trumps-iran-reversal-erases-3-6percent-war-premium-mcx-crude-ends-week-0-87percent-higher"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "section": "nepal",
+      "title": "महँगीबारे प्रतिनिधिसभामा बहस: विपक्षीले सरकारको आलोचना गरे, मन्त्रीहरूले कारण र उपाय बताए",
+      "summary": "सोमबार, पुस १३ मा प्रतिनिधिसभामा महँगीबारे जरुरी सार्वजनिक महत्त्वको प्रस्तावमाथि छलफल भयो। प्रस्ताव राख्ने राप्रपाकी प्रमुख सचेतक खुश्बु ओलीका अनुसार मूल्यवृद्धि ३.६ प्रतिशतबाट बढेर ६.०८ प्रतिशत पुगेको छ। उद्योग तथा आपूर्तिमन्त्री दीपककुमार साहका अनुसार खाद्य वस्तुको मूल्यवृद्धि ७.०७ प्रतिशत छ।",
+      "sides": [
+        {
+          "who": "विपक्षी",
+          "says": "राप्रपा, कांग्रेस, एमाले र श्रम संस्कृति पार्टीका सांसदहरूले चामल, चिनी, दूधजस्ता सामान महँगिँदा कम आय भएका परिवार मारमा परेको भन्दै राहत, बजार अनुगमन र बिचौलिया नियन्त्रण मागे।"
+        },
+        {
+          "who": "सरकार",
+          "says": "अर्थमन्त्री स्वर्णिम वाग्लेले आयातमा निर्भरता, रुपैयाँ कमजोर हुनु, इन्धन महँगिनु र कमजोर आपूर्ति प्रणाली कारण भएको बताए। मन्त्री साहले इन्धनको भार घटाउन स्थिरीकरण कोषबाट २३ अर्ब रुपैयाँ परिचालन गरिएको र भन्सारमा ५० प्रतिशत छुट दिइएको बताए।"
+        }
+      ],
+      "sources": [
+        {
+          "name": "कारोबार दैनिक",
+          "url": "https://www.karobardaily.com/news/451339"
+        },
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2086204/government-says-23-billion-has-been-mobilized-to-control-inflation"
+        }
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "उखुको मूल्यबारे सिंहदरबारमा वार्ता, दिउँसोसम्म सहमति भएको थिएन",
+      "summary": "कृषिमन्त्री गीता चौधरीको अध्यक्षतामा सोमबार सिंहदरबारमा सरकार, किसान र उद्योगीबीच उखुको मूल्यबारे वार्ता भयो। सरकारले सामान्य उखुको प्रतिक्विन्टल ६५० रुपैयाँ तोकेको छ; ७० रुपैयाँ अनुदान जोड्दा किसानले ७२० रुपैयाँ पाउँछन्। किसानले भने १ हजार २५ रुपैयाँ माग गरेका छन्।",
+      "sides": [
+        {
+          "who": "किसान",
+          "says": "लागत र बजार भाउअनुसार मूल्य १ हजार २५ रुपैयाँ हुनुपर्छ; न्यायोचित मूल्य नआएसम्म आन्दोलन रोकिँदैन।"
+        },
+        {
+          "who": "उद्योगी",
+          "says": "उखुको मूल्य थप बढाए चिनी पनि महँगिन्छ र भार उपभोक्तामाथि पर्छ।"
+        }
+      ],
+      "unverified": "साँझसम्मको वार्ताको अन्तिम नतिजा भेटिएन।",
+      "sources": [
+        {
+          "name": "कान्तिपुर",
+          "url": "https://ekantipur.com/business/2026/12/28/agriculture-ministry-holds-talks-with-farmers-over-sugarcane-prices-39-34.html"
+        },
+        {
+          "name": "नेपालखबर",
+          "url": "https://nepalkhabar.com/economy/294948-2026-12-28-7-40-15"
+        },
+        {
+          "name": "रातोपाटी",
+          "url": "https://www.ratopati.com/story/614633/talks-continue-between-the-ministry-of-agriculture-and-sugarcane-farmers-at-singha-durbar"
+        }
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "ओलीले राष्ट्रपति संविधानको संरक्षक नरहेको आरोप लगाए, रायमाझीको बचाउ गरे",
+      "summary": "एमाले अध्यक्ष केपी शर्मा ओलीले सोमबार हेटौंडामा पत्रकार सम्मेलन गरी राष्ट्रपति रामचन्द्र पौडेलले अघिल्लो प्रतिनिधिसभा असंवैधानिक ढंगले विघटन गरेको आरोप लगाए। उनले भुटानी शरणार्थी प्रकरणमा सजाय भुक्तान गरेर छुटेका टोपबहादुर रायमाझीलाई एमाले स्थायी कमिटीमा मनोनीत गर्ने निर्णयको बचाउ गर्दै अदालतको निष्पक्षतामाथि पनि प्रश्न उठाए। उनको भनाइमा विघटन गरेदेखि राष्ट्रपति संविधानको पालक र संरक्षक रहेनन्; सुशीला कार्कीको अन्तरिम सरकार दबाबमा बनाइएको थियो। अदालतमा निर्दोष फस्ने र दोषी उम्कने गरेको उनको आरोप छ।",
+      "unverified": "राष्ट्रपति कार्यालय, अदालत वा अन्य दलको प्रतिक्रिया भेटिएन।",
+      "sources": [
+        {
+          "name": "कान्तिपुर",
+          "url": "https://ekantipur.com/politics/2026/12/28/president-no-longer-serves-as-guardian-and-protector-of-the-constitution-oli-12-34.html"
+        },
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2086113/olis-accusation-the-president-has-stopped-being-the-protector-of-the-constitution"
+        },
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2086205/in-defense-of-top-bahadur-rayamajhi-oli-said-here-the-guilty-escape-the-innocent-are-trapped"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "अमेरिकाले क्युबाको राजधानी हवानामा हवाई आक्रमण गर्‍यो",
+      "summary": "अमेरिकाले सोमबार नेपाली समयअनुसार दिउँसो करिब पौने एक बजे (अमेरिकी पूर्वी समय राति २ बजे) हवाना बन्दरगाह क्षेत्रमा एफ–३५ विमानबाट आक्रमण गरेको छ। राष्ट्रपति ट्रम्पले सैनिक संरचना र नौसैनिक कारखाना ध्वस्त पारिएको बताएका छन्। क्युबाका राष्ट्रपति मिगेल डियाज–कानेलका अनुसार एक जना घाइते भएका छन् र सेनासँग सम्बन्धित एउटा संरचनामा क्षति पुगेको छ।",
+      "sides": [
+        {
+          "who": "अमेरिका",
+          "says": "ट्रम्पका अनुसार क्युबाको आक्रामक ड्रोन र मिसाइल कार्यक्रम नष्ट गर्न यो कारबाही गरिएको हो; क्युबाले कुनै आक्रामक कदम चाले अझ कडा आक्रमण हुनेछ।"
+        },
+        {
+          "who": "क्युबा",
+          "says": "डियाज–कानेलले आक्रमणलाई पूर्ण रूपमा अनुचित र अमेरिकी तर्कलाई झुटो भनेका छन्, आत्मरक्षाको अधिकार प्रयोग गर्ने बताएका छन् र संयुक्त राष्ट्रसंघलाई पहल गर्न आग्रह गरेका छन्।"
+        },
+        {
+          "who": "अन्य देश र अमेरिकी विपक्षी",
+          "says": "रुस, चीन, इरान, ब्राजिल र दक्षिण अफ्रिकाले आक्रमणको निन्दा गरेका छन्; मेक्सिको र फ्रान्सले संवाद र संयमको आग्रह गरेका छन्। अमेरिकी डेमोक्रेटिक सांसद प्रमिला जयपालले यसलाई गैरकानुनी र खतरनाक कदम भनेकी छन्। नेपालमा एमालेले विज्ञप्ति निकालेर विरोध जनाएको छ।"
+        }
+      ],
+      "unverified": "क्युबामा आक्रामक ड्रोन बनाइएको भन्ने अमेरिकी दाबीको प्रमाण सार्वजनिक गरिएको छैन।",
+      "sources": [
+        {
+          "name": "अल जजिरा",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "name": "इन्फोबाए (स्पेनी, एजेन्सी)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/28/diaz-canel-confirma-un-herido-y-danos-por-el-ataque-de-eeuu-contra-cuba-y-habla-de-golpe-limitado/"
+        },
+        {
+          "name": "अरब न्युज",
+          "url": "https://www.arabnews.com/world/us-aggression-on-cuba-met-with-widespread-condemnation-3018008"
+        },
+        {
+          "name": "द पेपर (चिनियाँ विदेश मन्त्रालयको भनाइ)",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34803677"
+        },
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2086210/uml-opposes-us-intervention-and-threats-against-cuba-expresses-solidarity-with-the-cuban-people"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "अमेरिकाको प्रत्यक्ष वार्ताको सन्देशलाई इरानले 'प्रचारबाजी' भन्यो",
+      "summary": "इरानका विदेश मन्त्रालय प्रवक्ता इस्माइल बकाईले सोमबार प्रत्यक्ष वार्ताबारे करिब तीन साताअघि अमेरिकी सन्देश पाएको पुष्टि गरेका छन्। उनका अनुसार इरानले मध्यस्थमार्फत जवाफ दिइसकेको छ। बकाईले सन्देशलाई प्रचारबाजी र मनोवैज्ञानिक युद्धको हिस्सा भने; प्रतिबन्धको टुंगो नलागी प्रत्यक्ष वार्ताको अर्थ नहुने बताए।",
+      "unverified": "यो विषयमा अमेरिकी पक्षको पछिल्लो प्रतिक्रिया भेटिएन।",
+      "sources": [
+        {
+          "name": "द हिन्दू",
+          "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece"
+        },
+        {
+          "name": "रोयटर्स (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5"
+        },
+        {
+          "name": "इरानवायर (फारसी)",
+          "url": "https://iranwire.com/fa/news-1/162131-%D8%A8%D9%82%D8%A7%DB%8C%DB%8C-%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AA%D8%A8%D9%84%DB%8C%D8%BA%D8%A7%D8%AA%DB%8C-%D8%A8%D9%88%D8%AF-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%DA%A9%D9%88%D8%A8%D8%A7-%D8%B1%D8%A7-%D9%85%D8%AD%DA%A9%D9%88%D9%85-%D9%85%DB%8C%DA%A9%D9%86%DB%8C%D9%85/"
+        }
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "शेख हसिनालाई बंगलादेश प्रवेश गर्न दिइएन, झडपमा कम्तीमा ५ जनाको मृत्यु",
+      "summary": "भारतमा निर्वासित पूर्वप्रधानमन्त्री शेख हसिना सोमबार पेट्रापोल–बेनापोल नाकाबाट स्वदेश फर्कन खोज्दा सीमाबाटै फर्किन बाध्य भइन्। बेनापोल सडकमा ट्रक र लरीका अवरोध राखिएका थिए र बीएनपी तथा जमातका कार्यकर्ता सडकमा थिए। देशका विभिन्न ठाउँमा झडप भए; मृतकको संख्या स्रोतअनुसार ५ देखि ७ छ।",
+      "sides": [
+        {
+          "who": "हसिना",
+          "says": "गेटमा साङ्ला लगाइएको र कन्टेनर तथा ट्रक राखेर रोकिएको उनको आरोप छ; अर्को महिना फेरि प्रयास गर्ने बताएकी छन्।"
+        },
+        {
+          "who": "बंगलादेश र भारत",
+          "says": "बंगलादेशको सीमा सुरक्षा बलले कडा सतर्कताका कारण घुसपैठ नभएको बताएको छ। भारतीय अधिकारीका अनुसार हसिना बंगलादेश सरकारकै अनुरोधमा कानुनी रूपमा भारत आएकी थिइन् र आफ्नै इच्छाले फर्कन चाहेकी हुन्।"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ढाका ट्रिब्युन (बंगाली)",
+          "url": "https://bangla.dhakatribune.com/bangladesh/115761/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AF%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B"
+        },
+        {
+          "name": "रोयटर्स (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
+        },
+        {
+          "name": "द हिन्दू",
+          "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece"
+        }
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "हिमालयमा भारी हिमपात: कश्मीरको गुरेजमा हिमपहिरोमा ४ जनाको मृत्यु, ६ बेपत्ता",
+      "summary": "भारत प्रशासित कश्मीरमा भारी हिमपातले हिमपहिरो गएको, घर भत्किएको र हजारौं बिजुलीविहीन भएका छन्। आजतकका अनुसार बाँदीपोरा जिल्लाको गुरेजमा हिमपहिरोमा ४ जनाको मृत्यु भएको छ र ६ जना बेपत्ता छन्। बीबीसीले आइतबार राति यस क्षेत्रमा ४८ घण्टामा कम्तीमा १२ जनाको मृत्यु भएको जनाएको थियो।",
+      "sources": [
+        {
+          "name": "आजतक (हिन्दी)",
+          "url": "https://www.aajtak.in/science/story/gurez-avalanche-four-dead-six-missing-army-airforce-relief-operation-rpti-2733199-2026-12-28"
+        },
+        {
+          "name": "बीबीसी",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "द हिन्दू",
+          "url": "https://www.thehindu.com/videos/kashmir-snow-havoc-avalanches-houses-collapse-tourists-stranded/article71864560.ece"
+        }
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "क्युबा आक्रमणपछि एसियाका धेरै सेयर बजार घटे, डलर बलियो भयो",
+      "summary": "सोमबार जापानको निक्केई ०.५, हङकङको ह्याङसेङ १.४ र दक्षिण कोरियाको कोस्पी २.१ प्रतिशत घट्यो; युरोपका बजार भने सामान्य बढेर खुले। अमेरिकी बजार खुल्नुअघिको कारोबारमा S&P 500 फ्युचर्स ०.६ प्रतिशत तल थियो। रोयटर्सले बजारमा चिप कम्पनीबारे चिन्ता पनि रहेको जनाएको छ। तेल आक्रमणपछि केही उकालो लागेर फेरि पुरानै स्तर आसपास फर्कियो।",
+      "sources": [
+        {
+          "name": "एपी (सीपी२४)",
+          "url": "https://www.cp24.com/news/money/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/"
+        },
+        {
+          "name": "रोयटर्स (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+        },
+        {
+          "name": "रोयटर्स (एनर्जी नाउ)",
+          "url": "https://energynow.com/2026/12/oil-prices-stabilize-after-u-s-strikes-on-cuba-as-prospects-for-iran-talks-offset-middle-east-supply-risks/"
+        }
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "नेप्से २.७१ अंक बढ्यो, बैंक समूह अगस्ट २०२४ यताकै उच्च",
+      "summary": "सोमबार नेप्से २.७१ अंक बढेर २५७६.२९ मा बन्द भयो र करिब ४ अर्ब ९८ करोड रुपैयाँको कारोबार भयो। बैंक समूह २.२० प्रतिशत बढ्यो; अनलाइनखबरका अनुसार यो २२ अगस्ट २०२४ यताकै उच्च स्तर हो। १३ मध्ये ३ समूह मात्र बढे।",
+      "sources": [
+        {
+          "name": "संकल्प खबर",
+          "url": "https://www.sankalpakhabar.com/business/2026/12/28/666377/"
+        },
+        {
+          "name": "अनलाइनखबर (अंग्रेजी)",
+          "url": "https://english.onlinekhabar.com/nepse-edges-up-as-banking.html"
+        }
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "चीनको संसद्मा पहिलो व्यापक AI कानुनको मस्यौदा पेस",
+      "summary": "चीनको राष्ट्रिय जनकांग्रेसको स्थायी समितिले सोमबारदेखि कृत्रिम बुद्धिमत्ता (AI) सम्बन्धी कानुनको मस्यौदामाथि पहिलो छलफल थालेको छ। ६ परिच्छेद र ८१ धाराको मस्यौदामा AI को विकास, जोखिमअनुसार वर्गीकरण गरी निगरानी, नैतिक नियम, अन्तर्राष्ट्रिय सहकार्य र सुरक्षा दायित्व पूरा नगर्नेको कानुनी जिम्मेवारीबारे व्यवस्था छ। यो अझै कानुन बनिसकेको छैन।",
+      "sources": [
+        {
+          "name": "सिन्ह्वा (चिनियाँ)",
+          "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
+        },
+        {
+          "name": "साउथ चाइना मर्निङ पोस्ट",
+          "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+        }
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "दक्षिण कोरियाको सरकारी सहयोगको निःशुल्क AI सेवामा गलत जवाफ, सुधार गरिँदै",
+      "summary": "दक्षिण कोरियामा यही महिना सुरु भएको 'सबैका लागि AI' सेवाले सजिला प्रश्नमा पनि गलत जवाफ दिएको प्रयोगकर्ताले बताएका छन्; जस्तै ९.११ लाई ९.९ भन्दा ठूलो भन्यो। सरकारले सुधारका लागि पूरै प्रयास गरिरहेको जनाएको छ। काकाओ, एसके टेलिकम र केटी कम्पनीले प्रश्न–जवाफ थप सिकाएर सेवा सुधार गर्दैछन्।",
+      "sources": [
+        {
+          "name": "रोयटर्स (याहु)",
+          "url": "https://www.yahoo.com/news/articles/south-korea-mounts-efforts-fix-071613176.html"
+        },
+        {
+          "name": "टोकनपोस्ट (कोरियाली)",
+          "url": "https://tokenpost.kr/news/ai/461240"
+        }
+      ]
+    }
+  ]
+}
