@@ -1,0 +1,323 @@
+{
+ "id": "2026-12-29-md",
+ "generated_at": "2026-12-29T12:30:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: सोमबार, डिसेम्बर २८ को बन्द · NEPSE: सोमबार, पुस १३ को बन्द · डलर: नेपाल राष्ट्र बैंकको आज, पुस १४ को खरिद दर",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7418.97,
+    "change_pct": -0.16,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 25090.63,
+    "change_pct": -0.38,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 50481.92,
+    "change_pct": -0.11,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2576.29,
+    "change_pct": 0.11,
+    "source": "नेपाल न्युज",
+    "url": "https://english.nepalnews.com/s/business/nepse-rises-by-2-71-points-on-monday/"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 149.3,
+    "change_pct": 0.61,
+    "source": "कान्तिपुर (नेपाल राष्ट्र बैंकको दर)",
+    "url": "https://ekantipur.com/business/2026/12/29/december-29-2026-todays-foreign-exchange-rates.html",
+    "unit": "रु"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 90.15,
+    "change_pct": -0.72,
+    "source": "रोयटर्स (बिजनेस रेकर्डर)",
+    "url": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
+    "unit": "$"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "१३ अध्यादेश अस्वीकार गर्न विपक्षीको सूचना; विशेष अधिवेशन अन्त्य गर्ने तयारी",
+   "summary": "सरकारले पुस ८ गते प्रतिनिधिसभामा पेस गरेका १५ मध्ये १३ अध्यादेश अस्वीकार गर्न विपक्षी दलहरूले सूचना दर्ता गरेका छन्। कांग्रेस, एमाले, नेकपा र श्रम संस्कृति पार्टीका सांसदले यस्तो सूचना दिएका हुन्। आज, पुस १४ मा सत्तारुढ दल रास्वपा र सरकार विशेष अधिवेशन अन्त्य गरी नियमित अधिवेशन बोलाउनेबारे छलफलमा छन्। यो समाचार तयार गर्दासम्म निर्णय आएको जानकारी पाइएको थिएन।",
+   "sides": [
+    {
+     "who": "विपक्षीको भनाइ",
+     "says": "केही अध्यादेश संविधान र संघीयताविपरीत छन्; यिनले संसद्को कानुन बनाउने अधिकार मिच्ने र सरकारलाई बढी तजबिजी अधिकार दिने काम गर्छन्।"
+    },
+    {
+     "who": "सरकार पक्षको तयारी",
+     "says": "एक मन्त्रीका अनुसार विशेष अधिवेशन अन्त्य गरी नियमित अधिवेशन बोलाउने योजना छ र मन्त्रिपरिषद् बैठकपछि निर्णय थाहा हुनेछ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2086618/preparations-to-end-special-session-of-house-of-representatives"
+    },
+    {
+     "name": "सेतोपाटी",
+     "url": "https://www.setopati.com/politics/405676"
+    },
+    {
+     "name": "अनलाइनखबर (अध्यादेश, शीर्षक र सार)",
+     "url": "https://www.onlinekhabar.com/2026/12/2086622/opposition-takes-notice-of-rejection-of-13-ordinances-to-parliament"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "प्रधानमन्त्रीका सल्लाहकार कुमार बेनमाथि संसदीय छानबिनको माग",
+   "summary": "सोमबार प्रतिनिधिसभाको विशेष अधिवेशनमा विपक्षी नेताहरूले प्रधानमन्त्री बालेन शाहका मुख्य सल्लाहकार कुमार ब्यञ्जनकार (कुमार बेन) माथि प्रश्न उठाएका छन्। नेकपा र कांग्रेसले संसदीय छानबिन समिति बनाउन माग गरेका छन्। सत्तारुढ रास्वपाले आज, पुस १४ सम्म आधिकारिक धारणा बनाइसकेको छैन।",
+   "sides": [
+    {
+     "who": "विपक्षीको आरोप",
+     "says": "बेनले अधिकार नभई मन्त्रालय र प्रशासन चलाउन निर्देशन दिने गरेका छन्। प्रचण्डले छानबिन नसकिँदासम्म उनलाई जिम्मेवारीबाट हटाउन माग गरेका छन्।"
+    },
+    {
+     "who": "रास्वपाको भनाइ",
+     "says": "प्रवक्ता जगदीश खरेलका अनुसार सरकार संसद्मा जवाफ दिँदैछ; जवाफ पर्याप्त नभए मात्र पार्टीले आफ्नो धारणा बनाउनेछ।"
+    }
+   ],
+   "unverified": "आरोपहरू पुष्टि भएका छैनन्। हामीले पढेका समाचारमा कुमार बेनको प्रत्यक्ष प्रतिक्रिया भेटिएन।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2086445/kumar-ben-is-the-target-of-the-opposition"
+    },
+    {
+     "name": "बिजमाण्डू",
+     "url": "https://bizmandu.com/content/20261228154705.html"
+    },
+    {
+     "name": "अनलाइनखबर (रास्वपा)",
+     "url": "https://www.onlinekhabar.com/2026/12/2086631/discussion-in-the-rsp-what-to-do-about-the-questions-raised-by-the-opposition-on-kumar-ben"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "उपकुलपति नियुक्तिमा ५ करोडको 'डिल' आरोप: आरोप लगाउने प्राध्यापकसँग प्रहरीको सोधपुछ",
+   "summary": "पूर्वउपकुलपति प्रा.डा. नन्दबहादुर सिंहले त्रिभुवन विश्वविद्यालयको उपकुलपति बनाइदिन ५ करोड रुपैयाँ मागिएको आरोप लगाएका छन्। आरोप सार्वजनिक भएपछि सोमबार साँझ प्रहरीले उनलाई करिब पाँच घण्टा सोधपुछ गर्‍यो र आज बिहान फेरि आउन भन्यो। उनले आफ्नो घरमा पैसाको कुरा गर्न आउने व्यक्तिका रूपमा प्रणय सिंहको नाम लिएका छन्।",
+   "sides": [
+    {
+     "who": "प्रा. सिंहको भनाइ",
+     "says": "अदालतको पक्राउ पुर्जीबिना प्रहरीले लिएर गयो; तर सोधपुछका क्रममा व्यवहार राम्रो थियो।"
+    },
+    {
+     "who": "शिक्षामन्त्री सस्मित पोखरेलको भनाइ",
+     "says": "आरोप लगाउनेले प्रमाण सार्वजनिक गरून् र मन्त्रालय आएर सँगै प्रहरीमा उजुरी दिऊन्।"
+    }
+   ],
+   "unverified": "घुस मागिएको आरोप पुष्टि भएको छैन। पक्राउ पुर्जीबारे प्रहरीको भनाइ हामीले पढेका समाचारमा छैन।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2086587/prof-dr-nanda-bahadur-singh-under-police-custody-for-5-hours-questioned-about-rs-50-million-deal"
+    },
+    {
+     "name": "बिजमाण्डू",
+     "url": "https://bizmandu.com/content/20261229093918.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "क्युबा आक्रमणप्रति नेपाल सरकारको गम्भीर चिन्ता; ट्रम्पको थप हमलाको चेतावनी",
+   "summary": "नेपालको परराष्ट्र मन्त्रालयले आज, पुस १४ मा विज्ञप्ति निकालेर क्युबामाथिको अमेरिकी सैन्य आक्रमणप्रति गम्भीर चिन्ता जनाएको छ। नेपालले सबै देशको सार्वभौमसत्ता र भौगोलिक अखण्डताको सम्मान गर्न र विवाद संवादबाट सुल्झाउन आग्रह गरेको छ। क्युबाले अमेरिकासँग कूटनीतिक सम्बन्ध तोडेको छ। संयुक्त राष्ट्रसंघ सुरक्षा परिषद्को आपत्कालीन बैठक आज नेपाली समयअनुसार राति करिब पौने ९ बजे बस्ने तालिका छ।",
+   "sides": [
+    {
+     "who": "अमेरिकाको भनाइ",
+     "says": "ट्रम्पका अनुसार क्युबा अमेरिकाका लागि प्रत्यक्ष खतरा थियो; क्युबाले जवाफी हमला गरे अझ विनाशकारी आक्रमण हुनेछ।"
+    },
+    {
+     "who": "क्युबाको भनाइ",
+     "says": "राष्ट्रपति डियाज–कानेलले खतराको आरोपलाई निराधार भनेका छन् र दबाबमा वार्ता नगर्ने बताएका छन्। क्युबाले आफूसँग आक्रामक हतियार नभएको भनेको छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "अन्नपूर्ण पोस्ट",
+     "url": "https://annapurnapost.com/story/514214/"
+    },
+    {
+     "name": "बिजनेस स्ट्यान्डर्ड",
+     "url": "https://www.business-standard.com/world-news/cuba-warns-of-war-world-leaders-condemn-us-strikes-all-you-need-to-know-126122900140_1.html"
+    },
+    {
+     "name": "द हिन्दू",
+     "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece"
+    },
+    {
+     "name": "आईओएल",
+     "url": "https://iol.co.za/mercury/news/2026-12-29-we-may-go-all-the-way-trump-escalates-military-threats-against-cuba/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "सर्बियाको राष्ट्रपति निर्वाचनमा विद्यार्थी आन्दोलनका उम्मेदवार भारी मतले विजयी",
+   "summary": "युरोपेली देश सर्बियामा आइतबार भएको राष्ट्रपति निर्वाचनमा विद्यार्थी आन्दोलन समर्थित उम्मेदवार रादोमिर साइचिचले करिब ८५ प्रतिशत मत पाएका छन्। रसायनशास्त्रका प्राध्यापक साइचिच राजनीतिमा नयाँ अनुहार हुन्। सोसलिस्ट पार्टीका इभिका दाचिचले करिब ८.५ प्रतिशत मत पाए। मतदान भने करिब ३३ प्रतिशत मात्र भयो। अक्टोबरको संसदीय निर्वाचन पनि विद्यार्थीको सूचीले जितेको थियो।",
+   "sides": [
+    {
+     "who": "विद्यार्थी पक्ष",
+     "says": "लोकतन्त्र र कानुनी शासन पुनर्स्थापना गर्ने लक्ष्य छ; विदेश नीति भने अहिलेकै कायम राखिनेछ।"
+    },
+    {
+     "who": "अघिल्लो सत्तारुढ दल",
+     "says": "पूर्वराष्ट्रपति अलेक्जान्डर भुचिचको सर्बियन प्रोग्रेसिभ पार्टीले अघिल्लो सरकारका मानिसमाथिको थुनछेक र भ्रष्टाचार अनुसन्धानको कारण देखाउँदै निर्वाचन बहिष्कार गर्‍यो।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "आरटीएस (सर्बियाको सार्वजनिक प्रसारक)",
+     "url": "https://rts.rs/vesti/predsednicki-izbori-2026/6116047/akademik-radomir-saicic-pobednik-predsednickih-izbora-osvojio-oko-85-odsto-glasova-stizu-cestitke-iz-regiona-i-evrope.html"
+    },
+    {
+     "name": "एपी",
+     "url": "https://www.nvdaily.com/associated_press_national/early-official-tally-confirms-students-list-candidate-saicic-won-serbia-presidency/article_82ba6bce-fcbb-5d2e-b42c-48a4ae081c97.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "होर्मुज जलमार्गमा दुई तेलवाहक जहाजमा प्रहार; इरान–अमेरिका वार्तामा अड्चन",
+   "summary": "खाडीको तेल ढुवानीको मुख्य जलमार्ग होर्मुजमा सोमबार ओमान नजिक दुई तेलवाहक जहाजमा प्रहार भएको बेलायती समुद्री निकायलाई उद्धृत गर्दै रोयटर्सले जनाएको छ। यसले तेल आपूर्तिबारे चिन्ता बढाएको छ। आज बिहान ब्रेन्ट तेल ०.५ प्रतिशत बढेर प्रतिब्यारल ९०.५६ डलर पुगेको थियो। इरान युद्ध र रूसी ऊर्जा संरचनामाथि युक्रेनी आक्रमणका कारण ब्रेन्ट यस वर्ष ४८ प्रतिशतभन्दा बढी महँगिएको छ।",
+   "sides": [
+    {
+     "who": "अमेरिकाको भनाइ",
+     "says": "ट्रम्पले होर्मुजमा अमेरिकाको 'पूर्ण नियन्त्रण' रहेको बताएका छन्। अमेरिकाले प्रतिबन्ध र नाकाबन्दीका विषय बाहेक राखेर प्रत्यक्ष वार्ताको प्रस्ताव गरेको छ।"
+    },
+    {
+     "who": "इरानको भनाइ",
+     "says": "अमेरिकी प्रतिबन्ध नहटेसम्म र नौसैनिक नाकाबन्दी अन्त्य नभएसम्म वार्ता गर्दैन।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "रोयटर्स (बिजनेस रेकर्डर)",
+     "url": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern"
+    },
+    {
+     "name": "CNBC (शीर्षक र सार)",
+     "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "अमेरिकासँगको सम्बन्धमा यो वर्ष महत्त्वपूर्ण रह्यो: चीनका विदेशमन्त्री",
+   "summary": "चीनका विदेशमन्त्री वाङ यीले आज बेइजिङको एक गोष्ठीमा अमेरिकासँगको सम्बन्धबारे बोल्दै पूर्वाग्रह र अवरोध हटाए दुवै देश सहकार्यबाट फाइदा लिन र मतभेद मिलाउन सक्ने बताएका छन्। उनले दुई देशका राष्ट्रप्रमुखबीचको कूटनीति, पारस्परिक सम्मान र ठोस कामलाई सम्बन्धका आधार भने। अर्कोतर्फ अमेरिकी रक्षा विभागले चीनको मेमोरी चिप कम्पनी CXMT लाई चिनियाँ सेनालाई सघाउने आरोप लागेका कम्पनीको सूचीबाट हटाएको छ।",
+   "sources": [
+    {
+     "name": "चाइना टाइम्स (ताइवान, चिनियाँ भाषा)",
+     "url": "https://www.chinatimes.com/realtimenews/20261229002136-260409"
+    },
+    {
+     "name": "द हिन्दू",
+     "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece"
+    },
+    {
+     "name": "एससीएमपी (CXMT)",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows"
+    },
+    {
+     "name": "CNBC (शीर्षक र सार)",
+     "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "भारतको मणिपुरमा घात लगाएर गोली प्रहार, नगा समुदायका ७ जनाको मृत्यु",
+   "summary": "भारतको मणिपुर राज्यको कामजोङ जिल्लामा सोमबार साँझ सशस्त्र समूहले दुई गाडीमाथि गोली चलाउँदा नगा समुदायका सात जनाको मृत्यु भएको छ। घाइतेको संख्या स्रोतअनुसार एक वा दुई छ। मारिनेमा नागरिक संस्थाका नेता र एक विद्यार्थी नेता पनि छन्।",
+   "sides": [
+    {
+     "who": "नगा संगठन तांखुल नगा लङ",
+     "says": "संदिग्ध कुकी लडाकुले आक्रमण गरेका हुन्; नजिकै शिविर भएको सुरक्षा बल असम राइफल्सको पनि मिलेमतो थियो।"
+    },
+    {
+     "who": "सुरक्षा निकायको अवस्था",
+     "says": "घटना भएको पुष्टि गरेका छन्, तर विवरण र मृतक संख्या जाँच्न बाँकी रहेको बताएका छन्।"
+    }
+   ],
+   "unverified": "कसैले जिम्मेवारी लिएको छैन। कुकी समूहको प्रतिक्रिया हामीले पढेका समाचारमा भेटिएन।",
+   "sources": [
+    {
+     "name": "प्रभात खबर (हिन्दी)",
+     "url": "https://prabhatkhabar.com/national/manipur-violence-naga-community-members-killed-in-ambush-firing"
+    },
+    {
+     "name": "अनलाइनखबर (शीर्षक र सार)",
+     "url": "https://www.onlinekhabar.com/2026/12/2086567/armed-group-attacks-in-manipur-india-killing-7-people"
+    },
+    {
+     "name": "द डेली स्टार",
+     "url": "https://thedailystar.net/news/world/news/seven-naga-civilians-killed-suspected-kuki-militant-ambush-indias-manipur-4372416"
+    },
+    {
+     "name": "इन्डियन एक्सप्रेस (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR043RmVKbFhHZFJFRVc2RUhBZi1NelhWVGpScTZaLVRZUElDZTk2VGFMWVozMlNodXMycWlnSlEzS2pkX1NQYmFPWTFPa0I4cGlQR3FiRnhISHVaRnF5aFd6NkVEVVdNbG95elJURU9YWEszWjZUNHk3QzZiejk3anpwb2ZybGFhTGZ0VlpYR3NTNTB5R2FHTWJPRlJ5UENGTjdJMjQ2WWhlQWpyX3RWRWprdF9DYjY0dEJKU2Rn0gHEAUFVX3lxTE5sbTZfRXRNMkM0X1JTbUZUTUlHZEdTd1JxRFdacnJGR3FfNmFmdXg3ZXFUcnlILTRoS0JRUkU2aG9WUk5XeG05cnplQ0MwM0ZZaElaQktYdWl1R284NWd5YWpWcnhwbXhVWkxJYXBHUXJsMGV1MTI3VTZJMVI1Qm9vNEJNcWVUU2dpR3lwUDhyMEFkbUhTdGRqY01CaE11XzRabDBuTlJnMVlkdzBnWjd3WkVGbHV1Mmh4ajJ5LWM1YWpfams?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "अमेरिकी डलर महँगियो, खरिद दर १४९ रुपैयाँ ३० पैसा",
+   "summary": "नेपाल राष्ट्र बैंकले आज, पुस १४ का लागि अमेरिकी डलरको खरिद दर १४९.३० र बिक्री दर १४९.९० रुपैयाँ तोकेको छ। सोमबार खरिद दर १४८.४० रुपैयाँ थियो। सेयर बजारतर्फ नेप्से सोमबार २.७१ अंक बढेर २५७६.२९ मा बन्द भएको थियो र करिब ४ अर्ब ९८ करोड रुपैयाँको कारोबार भयो। अमेरिकाका तीनवटै मुख्य सेयर सूचक सोमबार सामान्य घटेका थिए।",
+   "impact": "डलर महँगो हुँदा विदेशबाट पठाइएको डलरको बदलामा धेरै रुपैयाँ आउँछ, तर डलरमा किनिने आयातित सामान महँगो पर्न सक्छ।",
+   "sources": [
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/business/2026/12/29/december-29-2026-todays-foreign-exchange-rates.html"
+    },
+    {
+     "name": "अनलाइनखबर (शीर्षक र सार)",
+     "url": "https://www.onlinekhabar.com/2026/12/2086495/the-dollar-euro-pound-and-swiss-franc-rose-in-value-6"
+    },
+    {
+     "name": "नेपाल न्युज (नेप्से)",
+     "url": "https://english.nepalnews.com/s/business/nepse-rises-by-2-71-points-on-monday/"
+    },
+    {
+     "name": "एपी (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "AI एजेन्टलाई बैंकको पासवर्ड नदिन बेलायती नियामकको चेतावनी",
+   "summary": "बेलायतको वित्तीय नियामक FCA ले उपभोक्तालाई आफ्नो बैंकको पासवर्ड वा लगइन विवरण AI एजेन्टलाई नदिन भनेको छ। AI एजेन्ट भनेको प्रयोगकर्ताका तर्फबाट आफैं काम गरिदिने AI प्रोग्राम हो। पासवर्ड दिँदा अनुमतिबिना खातामा पहुँच वा नचाहेको कारोबार हुने जोखिम रहेको नियामकले बताएको छ। एचएसबीसी बैंकले ग्राहकलाई खाता चलाउन AI एजेन्ट प्रयोग गर्न रोक लगाइसकेको छ।",
+   "sources": [
+    {
+     "name": "रोयटर्स (ग्लोबल बैंकिङ एन्ड फाइनान्स)",
+     "url": "https://www.globalbankingandfinance.com/uk-watchdog-tells-consumers-share-bank-details-ai-agents/"
+    },
+    {
+     "name": "अल जजिरा (शीर्षक र सार)",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
+    }
+   ]
+  }
+ ]
+}
