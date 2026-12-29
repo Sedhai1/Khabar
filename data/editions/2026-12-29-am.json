@@ -1,0 +1,298 @@
+{
+ "id": "2026-12-29-am",
+ "generated_at": "2026-12-29T06:15:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: सोमबार, डिसेम्बर २८ को बन्द · NEPSE: सोमबार, पुस १३ को बन्द · डलर: नेपाल राष्ट्र बैंकको सोमबार, पुस १३ को खरिद दर",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7418.97,
+    "change_pct": -0.16,
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 25090.63,
+    "change_pct": -0.38,
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 50481.92,
+    "change_pct": -0.11,
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2576.29,
+    "change_pct": 0.11,
+    "source": "एभरेस्ट पोस्ट",
+    "url": "https://www.theeverestpost.com/2026/12/28/543566/"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 148.4,
+    "change_pct": null,
+    "source": "रातोपाटी (नेपाल राष्ट्र बैंकको दर)",
+    "url": "https://ratopati.com/story/614587/how-much-has-the-dollar-value-reached",
+    "unit": "रु"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 90.15,
+    "change_pct": -0.72,
+    "source": "CNBC (द बोस्टन रिपोर्ट)",
+    "url": "https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike",
+    "unit": "$"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "पूर्वप्रधानन्यायाधीश चोलेन्द्र राणा र अन्यविरुद्ध अदालतमा अभियोगपत्र",
+   "summary": "सोमबार, पुस १३ मा सरकारी वकिल कार्यालयले काठमाडौं जिल्ला अदालतमा पूर्वप्रधानन्यायाधीश चोलेन्द्र शमशेर राणा, बिचौलिया भनिएका इनम सापकोटा र अन्यविरुद्ध मुद्दा दायर गरेको छ। रातोपाटीका अनुसार प्रतिवादीमा १० व्यक्ति र एउटा कम्पनी छन्; सम्पत्ति शुद्धीकरण, संगठित अपराध, ठगी र विदेशी विनिमय दुरुपयोगका आरोप लगाइएको छ। पैसा लिएर अदालतका मुद्दा मिलाएको आरोप छ। स्रोत नखुलेको करिब ८ करोड १२ लाख रुपैयाँको सम्पत्ति जफत गर्न पनि माग गरिएको छ।",
+   "sides": [
+    {
+     "who": "चोलेन्द्र राणाको बयान",
+     "says": "इनम सापकोटालाई चिन्दिनँ, कहिल्यै भेट वा सम्पर्क भएको छैन; कुनै गैरकानुनी काम वा पदको दुरुपयोग गरेको छैन।"
+    },
+    {
+     "who": "इनम सापकोटाको बयान",
+     "says": "चोलेन्द्रलाई करिब एक वर्षदेखि चिनेको र धेरै निकट भएको बताएका छन्; तर उनीसँग कुनै कारोबार नगरेको र अदालतको काममा हस्तक्षेप नगरेको भनाइ छ।"
+    }
+   ],
+   "unverified": "आरोप अदालतमा प्रमाणित भएका छैनन्।",
+   "sources": [
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/news/2026/12/28/i-know-cholendra-but-i-have-not-done-business-with-him-inam-sapkota-47-45.html"
+    },
+    {
+     "name": "रातोपाटी (अभियोग)",
+     "url": "https://www.ratopati.com/story/614771/what-are-the-charges-against-inam-sapkota-and-former-chief-justice-cholendra-jabra"
+    },
+    {
+     "name": "रातोपाटी (राणाको बयान)",
+     "url": "https://www.ratopati.com/story/614767/cholendras-statement-never-met-or-had-contact-with-inam-sapkota"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "उखुको न्यूनतम मूल्य बढाउने सहमति, किसानले आन्दोलन फिर्ता लिए",
+   "summary": "सोमबार, पुस १३ मा कृषि मन्त्रालयमा भएको बैठकपछि उखुको मूल्यमा सहमति भएको छ। चिनी मिलले उन्नत जातको उखुको प्रतिक्विन्टल ६९५ रुपैयाँ (१५ रुपैयाँ थप) र सामान्य जातको ६५५ रुपैयाँ (५ रुपैयाँ थप) तिर्नेछन्। सरकारको ७० रुपैयाँ अनुदान जोड्दा किसानले क्रमशः ७६५ र ७२५ रुपैयाँ पाउनेछन्। आगामी वर्षदेखि उखुबाट निस्कने चिनीको मात्राका आधारमा मूल्य तोक्नेबारे सुझाव दिन कार्यदल बनाइएको छ, जसले एक महिनाभित्र प्रतिवेदन दिनेछ। उखु उत्पादक महासंघले सोही दिन आन्दोलन फिर्ता लियो।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2086472/government-increases-minimum-sugarcane-price-after-farmers-protest"
+    },
+    {
+     "name": "रातोपाटी",
+     "url": "https://www.ratopati.com/story/614781/agreement-reached-on-sugarcane-price-fixing-and-task-force-formation-protest-withdrawn"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "रसुवा–भोटेकोशी बाढीपीडित ऋणीलाई राष्ट्र बैंकको थप सहुलियत",
+   "summary": "नेपाल राष्ट्र बैंकले सोमबार, पुस १३ मा रसुवा–भोटेकोशी बाढीबाट प्रभावित ऋणीका लागि सहुलियत घोषणा गरेको छ। क्षतिअनुसार ऋणीलाई तीन वर्गमा छुट्याएर कर्जाको भाका सार्न र पुनर्संरचना गर्न सकिनेछ; प्रभावित कर्जाको तिर्ने भाका २०८४ असार मसान्तसम्म सार्न सकिनेछ। सम्पर्कविहीन भएका जस्ता अवस्थामा कर्जालाई खराब वर्गमा राख्नुपर्ने केही नियम २०८५ असार मसान्तसम्म लागू हुने छैनन्। गाडी पूरै नष्ट भएका वा बगेका ऋणीले नयाँ गाडीका लागि मूल्यको ८० प्रतिशतसम्म कर्जा पाउन सक्नेछन्।",
+   "impact": "रसुवा–भोटेकोशी बाढीबाट क्षति भएका परिवार र व्यवसायले आफ्नो बैंक वा वित्तीय संस्थामा यी सुविधाबारे सोध्न सक्छन्।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2086435/loans-of-borrowers-affected-by-rasuwa-bhotekoshi-floods-will-not-fall-into-the-bad-category-until-asad-2085"
+    },
+    {
+     "name": "नेपाल खबर",
+     "url": "https://nepalkhabar.com/economy/294990-2026-12-28-13-51-0"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "क्युबा आक्रमणको व्यापक विरोध; सुरक्षा परिषद्को आपत्कालीन बैठक आज",
+   "summary": "अमेरिकाको हवाना आक्रमणबारे रूस र चीनको मागमा संयुक्त राष्ट्रसंघ सुरक्षा परिषद्को बैठक डिसेम्बर २९ (नेपाली समयअनुसार मंगलबार राति पौने ९ बजे) बस्दै छ। क्युबाले अमेरिकासँग कूटनीतिक सम्बन्ध तोडेको छ। रूस, चीन, मेक्सिको र फ्रान्सले आक्रमणको निन्दा गरेका छन् भने कोलम्बियाले समर्थन गरेको छ। भारत र युरोपेली संघले चिन्ता जनाउँदै संयमको आग्रह गरेका छन्। नेपालमा नेकपाले आक्रमणको भर्त्सना गरेको छ।",
+   "sides": [
+    {
+     "who": "अमेरिकाको भनाइ",
+     "says": "राष्ट्रपति ट्रम्पका अनुसार क्युबाको ड्रोन र मिसाइल कार्यक्रम अमेरिकाका लागि प्रत्यक्ष खतरा थियो; उनले कारबाही 'अझै सकिएको छैन' भनेका छन्।"
+    },
+    {
+     "who": "क्युबाको भनाइ",
+     "says": "राष्ट्रपति डियाज–कानेलका अनुसार क्युबासँग अमेरिकी भूमिमा हमला गर्ने कुनै हतियार छैन। वार्ता तय भएको भन्ने अमेरिकी दाबी पनि क्युबाले अस्वीकार गरेको छ।"
+    },
+    {
+     "who": "चीनको भनाइ",
+     "says": "चिनियाँ विदेश मन्त्रालयले यसलाई अन्तर्राष्ट्रिय कानुन र संयुक्त राष्ट्रसंघको बडापत्रको गम्भीर उल्लंघन भन्दै कडा निन्दा गरेको छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "रोयटर्स (द कोरिया टाइम्स)",
+     "url": "https://www.koreatimes.co.kr/world/20261229/what-we-know-so-far-about-us-strikes-on-cuba"
+    },
+    {
+     "name": "सीएनए (ताइवान)",
+     "url": "https://www.cna.com.tw/news/aopl/202612290017.aspx"
+    },
+    {
+     "name": "चाइना डेली / सीसीटीभी",
+     "url": "https://cn.chinadaily.com.cn/a/202612/28/WS6b324591e4b0e14252fd3be8.html"
+    },
+    {
+     "name": "द हिन्दू",
+     "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece"
+    },
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2086492/ncp-condemns-us-attack-on-cuba"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "पुटिनले रूसी मिसाइल फिनल्यान्ड पसेको स्वीकारे; युक्रेनमा आक्रमण जारी",
+   "summary": "रूसी राष्ट्रपति पुटिनले सोमबार फिनल्यान्डका राष्ट्रपति अलेक्जान्डर स्टबलाई फोन गरी डिसेम्बर २३ मा रूसी क्रुज मिसाइल प्राविधिक खराबीले फिनल्यान्ड पसेको बताएका छन्। फिनल्यान्डको वायुसेनाले त्यो मिसाइल खसालेको थियो। यसैबीच युक्रेनमा रूसी आक्रमणमा परी मृत्यु हुनेको संख्या सोमबार स्रोतअनुसार ४ देखि ८ छ र राजधानी किएभमा बिजुली कटौती भएको छ। तीनमध्ये दोस्रो चाडपर्व युद्धविराम डिसेम्बर ३० को राति (किएभ समय) देखि सुरु हुने तालिका छ।",
+   "sides": [
+    {
+     "who": "रूसको भनाइ",
+     "says": "पुटिनका अनुसार मिसाइल जानाजान पठाइएको होइन; रूसले घटनाको छानबिन गरी फेरि नदोहोरिने उपाय गर्नेछ।"
+    },
+    {
+     "who": "फिनल्यान्डको भनाइ",
+     "says": "राष्ट्रपति स्टबले घटना खतरनाक भएको र यसको जिम्मेवारी रूसको रहेको भन्दै स्पष्टीकरण र अनुसन्धानमा सहयोग मागेका छन्।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "मेडुजा",
+     "url": "https://meduza.io/news/2026/12/28/putin-pozvonil-stubbu-iz-za-rossiyskoy-rakety-sbitoy-v-finlyandii-on-ob-yasnil-intsident-tehnicheskoy-neispravnostyu-utverzhdayut-v-helsinki"
+    },
+    {
+     "name": "रिया नोभोस्ती (रूस)",
+     "url": "https://ria.ru/20261228/putin-2142006464.html"
+    },
+    {
+     "name": "एपी",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
+    },
+    {
+     "name": "अल जजिरा",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+    },
+    {
+     "name": "एनभी (युक्रेन)",
+     "url": "https://nv.ua/ukr/ukraine/events/v-ukrajini-ogolosili-zagrozu-balistiki-raketa-v-napryamku-kiyeva-50671016.html"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "चीनलाई AI चिप पठाउन कडाइ गर्ने अमेरिकी विधेयक कानुन बन्ने; चीनको विरोध",
+   "summary": "अमेरिकी राष्ट्रपति ट्रम्पले प्रविधि निर्यात नियन्त्रण कडा बनाउने विधेयकमा हस्ताक्षर नगर्ने तर कानुन बन्न दिने बताएका छन्; जनवरीको सुरुमा यो आफैं कानुन बन्ने अपेक्षा छ। यसअनुसार निश्चित चिपमा ती गलत ठाउँमा पुगे–नपुगेको जाँच्न मिल्ने सुरक्षा व्यवस्था हुनुपर्नेछ र नियम तोड्नेको जरिवाना बढ्नेछ। संसद्को तल्लो सदनले यसलाई ३३१–० मतले पारित गरेको थियो।",
+   "sides": [
+    {
+     "who": "ट्रम्पको भनाइ",
+     "says": "विधेयक गलत र देशका लागि हानिकारक छ; यसले चीनसँगको सम्बन्ध बिगार्छ र चीनले आफ्नै चिप बनाउनेछ।"
+    },
+    {
+     "who": "चीनको भनाइ",
+     "says": "विदेश मन्त्रालय प्रवक्ता गुओ जियाखुनले व्यापार र प्रविधिलाई राजनीतिक हतियार नबनाउन र कानुन लागू नगर्न आग्रह गरेका छन्; चीनले जवाफी कदम चाल्ने चेतावनी दिएको छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "अल जजिरा",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "हसिनाको फिर्ती विफल भएपछि भारतको भूमिकाबारे विवाद",
+   "summary": "सोमबार सीमाबाट फर्किएकी बंगलादेशकी पूर्वप्रधानमन्त्री शेख हसिनाले अर्को महिना फेरि प्रयास गर्ने बताएकी छन्। उनका छोरा सजिब वाजेद जोयले भने चाँडै अर्को प्रयास हुने अपेक्षा नरहेको बताएका छन्। भारत सरकारले सार्वजनिक रूपमा औपचारिक वक्तव्य दिएको छैन।",
+   "sides": [
+    {
+     "who": "बीएनपीसहित ४४ दल",
+     "says": "हसिना र अवामी लिगको पुनरागमनको विरोध गर्दै उनको सुपुर्दगी मागेका छन् र भारतको भूमिकाको निन्दा गरेका छन्।"
+    },
+    {
+     "who": "भारतका सरकारी स्रोत",
+     "says": "हसिना आफ्नै इच्छाले फर्कन खोजेकी हुन्; भारतीय भूमिमा उनको सुरक्षाका लागि उचित सावधानी अपनाइएको हो।"
+    },
+    {
+     "who": "हसिनाको भनाइ",
+     "says": "कन्टेनर र साङ्लोले ढोका बन्द गरेर प्रवेश रोकियो; म बारम्बार प्रयास गर्नेछु।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "बीबीसी",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "बीडीन्युज२४",
+     "url": "https://bdnews24.com/politics/wvweq58ypj"
+    },
+    {
+     "name": "द वायर",
+     "url": "https://m.thewire.in/article/south-asia/india-says-hasina-chose-to-return-of-her-own-free-will-dhaka-calls-it-a-sinister-drama"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "क्युबा आक्रमणपछि अमेरिकी सेयर बजार सामान्य घट्यो",
+   "summary": "सोमबार, डिसेम्बर २८ मा S&P 500 ०.१६, Nasdaq ०.३८ र Dow Jones ०.११ प्रतिशत घटेर बन्द भए। क्युबा आक्रमणपछि हवाई कम्पनी र क्रुज (पर्यटक जहाज) कम्पनीका सेयर घटे। एनभिडिया, माइक्रोन र एएमडीजस्ता चिप तथा ठूला प्रविधि कम्पनीका सेयरमा पनि दबाब देखियो। ब्रेन्ट तेल ६५ सेन्ट घटेर प्रतिब्यारल ९०.१५ डलरमा बन्द भएको CNBC को तथ्यांक छ।",
+   "unverified": "ब्रेन्ट तेलको मूल्य स्रोतअनुसार फरक छ; एपीले ८७.८८ डलर उल्लेख गरेको छ।",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "name": "एपी (WNEM)",
+     "url": "https://www.wnem.com/2026/12/28/us-stocks-lower-following-us-strikes-cuba-pullback-big-tech-stocks/"
+    },
+    {
+     "name": "द बोस्टन रिपोर्ट",
+     "url": "https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "AI कम्पनीले सुरक्षा कमजोर पारेको पूर्व अनुसन्धानकर्ताको आरोप",
+   "summary": "अमेरिकाका चार राज्य (रोड आइल्यान्ड, केन्टकी, न्यू ह्याम्पसायर र न्यू मेक्सिको) ले यसै महिना OpenAI, Anthropic लगायत AI कम्पनीविरुद्ध मुद्दा हालेका थिए। रोयटर्सका अनुसार उक्त मुद्दामा सात जना वर्तमान वा पूर्व AI अनुसन्धानकर्ताले शपथपत्र दिएका छन्। कम्पनीहरूले सुरक्षा जाँच छलेको र आफ्ना वाचाबाट पछि हटेको आरोप छ। राज्यहरूले स्वतन्त्र निकायले सुरक्षा जाँच नगरेसम्म अझ शक्तिशाली AI मोडेल बनाउन र जारी गर्न रोक लगाउन माग गरेका छन्।",
+   "sides": [
+    {
+     "who": "अनुसन्धानकर्ताहरूको आरोप",
+     "says": "नयाँ मोडेल हतारमा जारी गर्न सुरक्षा नियम खुकुलो पारियो र आन्तरिक चिन्तालाई पर्याप्त महत्त्व दिइएन।"
+    },
+    {
+     "who": "कम्पनीहरूको भनाइ",
+     "says": "Anthropic ले हतारमा विकास र सुरक्षा कमजोरीका आरोप अस्वीकार गरेको छ। OpenAI ले पनि हतारमा मोडेल जारी गरेको वा उचित आन्तरिक आलोचना बेवास्ता गरेको भन्ने आरोप अस्वीकार गरेको छ।"
+    }
+   ],
+   "unverified": "रोयटर्सले यी आरोप आफैं पुष्टि गर्न नसकेको जनाएको छ; अदालतमा पनि प्रमाणित भएका छैनन्।",
+   "sources": [
+    {
+     "name": "रोयटर्स (Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-5104903"
+    },
+    {
+     "name": "एपी (PBS)",
+     "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+    }
+   ]
+  }
+ ]
+}
