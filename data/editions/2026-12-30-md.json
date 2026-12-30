@@ -1,0 +1,298 @@
+{
+ "id": "2026-12-30-md",
+ "generated_at": "2026-12-30T12:12:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: मंगलबार, डिसेम्बर २९ को बन्द · NEPSE: मंगलबार, पुस १४ को बन्द · डलर: नेपाल राष्ट्र बैंकको बुधबार, पुस १५ को खरिद दर",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7393.4,
+    "change_pct": -0.34,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 24936.33,
+    "change_pct": -0.61,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 50455.94,
+    "change_pct": -0.05,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2556.31,
+    "change_pct": -0.77,
+    "source": "कान्तिपुर",
+    "url": "https://ekantipur.com/business/2026/12/29/nepse-falls-20-points-turnover-above-rs-4-billion.html"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 149.42,
+    "unit": "रु",
+    "change_pct": 0.08,
+    "source": "सेतोपाटी (नेपाल राष्ट्र बैंकको दर)",
+    "url": "https://www.setopati.com/kinmel/banking/405978"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 89.37,
+    "unit": "$",
+    "change_pct": -0.87,
+    "source": "ओक्लाहोमा इनर्जी टुडे",
+    "url": "https://okenergytoday.com/2026/12/oil-prices-fall-below-90-despite-more-iranian-attacks-on-tankers/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "एसईई परीक्षा फागुन २७ गतेदेखि; तालिका सार्वजनिक",
+   "summary": "राष्ट्रिय परीक्षा बोर्डका अनुसार २०८३ सालको एसईई फागुन २७ देखि चैत ६ गतेसम्म हुनेछ। पहिलो दिन अनिवार्य अंग्रेजी, फागुन २८ मा नेपाली र फागुन ३० मा गणित विषयको परीक्षा छ। वैशाखमा हुने स्थानीय तह निर्वाचनको तयारीका कारण परीक्षा फागुनको अन्त्यमा राखिएको हो।",
+   "impact": "एसईई दिने विद्यार्थी र अभिभावकका लागि तयारीको समय अब तय भएको छ।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2087312/this-years-see-will-be-conducted-from-falgun-27-with-schedule"
+    },
+    {
+     "name": "ग्यालेक्सी खबर",
+     "url": "https://www.galaxykhabar.com/detail/5014"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "डा. केसीसँगको सहमतिप्रति असन्तुष्टि जनाउँदै गेटा विश्वविद्यालयका उपकुलपतिको राजीनामा",
+   "summary": "शहीद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय (गेटा) का उपकुलपति डा. सुनील कुमार जोशीले बुधबार, पुस १५ मा राजीनामाको घोषणा गरेका छन्। चिकित्सा शिक्षा सुधारका अभियन्ता डा. गोविन्द केसी र सरकारबीच भएको सातबुँदे सहमतिमा उपकुलपति र रजिस्ट्रारलाई विश्वविद्यालयको नियमित काममा संलग्न नगराउने व्यवस्था छ।",
+   "sides": [
+    {
+     "who": "डा. जोशीको भनाइ",
+     "says": "सहमतिले उपकुलपतिको जिम्मेवारी, विश्वविद्यालयको स्वायत्तता र प्राज्ञिक स्वतन्त्रतामा प्रश्न उठाएको छ। डा. केसीका पछिल्ला माग स्वीकार गर्न सकिँदैन। तनावका कारण वृद्ध बुबाआमाको स्वास्थ्यमा पनि असर परेको छ।"
+    },
+    {
+     "who": "सरकारको कदम",
+     "says": "सरकारले डा. केसीसँग सहमति गरी उपकुलपति र रजिस्ट्रारलाई नियमित कामबाट अलग राख्ने निर्णय अघि बढाएको छ। कान्तिपुरका अनुसार शिक्षा मन्त्रालयले दुवैलाई राजीनामा दिन भनेको थियो।"
+    }
+   ],
+   "unverified": "राजीनामाबारे सरकार वा डा. केसीको प्रतिक्रिया हामीले पढेका समाचारमा आएको छैन।",
+   "sources": [
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/sudurpaschim-pradesh/2026/12/30/joshi-resigns-as-vice-chancellor-of-shaheed-dasharath-chand-university-of-health-sciences-05-41.html"
+    },
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2087301/geta-vice-chancellor-dr-joshi-resigns"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "इनम प्रकरणको अभियोगपत्रका थप विवरण बाहिरिए",
+   "summary": "पूर्वप्रधानन्यायाधीश चोलेन्द्र शमशेर राणासमेत प्रतिवादी रहेको मुद्दाको अभियोगपत्रमा 'बिचौलिया' भनिएका इनम सापकोटा र पूर्वमन्त्री दीपक खड्काबीच ११९ पटक तथा सापकोटा र राणाबीच ८ पटक फोन सम्पर्क भएको उल्लेख छ। काठमाडौं पोस्टका अनुसार सन् २०२४ जुनदेखि २०२६ सेप्टेम्बरसम्म सापकोटाको बैंक खातामा ६ करोड ८१ लाख २० हजार रुपैयाँ जम्मा भएको थियो, जबकि उनले वार्षिक आम्दानी साढे ८ लाख रुपैयाँ घोषणा गरेका थिए।",
+   "sides": [
+    {
+     "who": "अभियोजन पक्षको दाबी",
+     "says": "सापकोटाले अदालतमा विचाराधीन मुद्दा मिलाइदिने बिचौलियाका रूपमा काम गर्थे। ठगी, संगठित अपराध, सम्पत्ति शुद्धीकरण र नेपाल राष्ट्र बैंक ऐन उल्लंघनको आरोप लगाइएको छ।"
+    },
+    {
+     "who": "राणाको बयान",
+     "says": "सापकोटालाई चिन्दिनँ र सम्पर्क गरेको छैन; पदको दुरुपयोग कहिल्यै गरेको छैन।"
+    }
+   ],
+   "unverified": "आरोप अदालतमा प्रमाणित भएका छैनन्।",
+   "sources": [
+    {
+     "name": "काठमाडौं पोस्ट",
+     "url": "https://kathmandupost.com/national/2026/12/29/sapkota-rana-chargesheet-details-calls-court-cases-and-money-transfers"
+    },
+    {
+     "name": "रातोपाटी",
+     "url": "https://www.ratopati.com/story/614759/case-filed-against-11-people-including-former-chief-justice-cholendra-and-inam"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "क्युबासँग वार्ता भइरहेको ट्रम्पको दाबी; क्युबाले भन्यो, आक्रमणपछि कुनै वार्ता भएको छैन",
+   "summary": "अमेरिकी राष्ट्रपति ट्रम्पले मंगलबार विदेशमन्त्री मार्को रुबियोमार्फत क्युबासँग 'निकै राम्रो' कुराकानी भइरहेको र अमेरिकी सर्त पुर्‍याइएको बताएका छन्। उनले क्युबाले सम्भवतः इरानी प्रविधिको सहयोगमा शक्तिशाली हतियार बनाइरहेको दाबी पनि गरेका छन्। उत्तर कोरियाका नेता किम जोङ उनले आक्रमणलाई 'बर्बर' भनेका छन्।",
+   "sides": [
+    {
+     "who": "अमेरिकाको भनाइ",
+     "says": "ट्रम्पका अनुसार रुबियोले क्युबाली पक्षसँग दिनहुँ कुरा गरिरहेका छन्।"
+    },
+    {
+     "who": "क्युबाको भनाइ",
+     "says": "राष्ट्रसंघका लागि क्युबाली दूत एर्नेस्टो सोबेरोन गुजमानका अनुसार आक्रमणयता अमेरिकासँग वार्ता भएको छैन र आक्रामक हतियार बनाएको आरोप झूटो हो।"
+    }
+   ],
+   "impact": "काठमाडौंस्थित अमेरिकी दूतावासले यो तनावलाई लिएर राजधानीमा प्रदर्शन हुन सक्ने भन्दै आफ्ना नागरिकलाई सतर्क रहन भनेको छ; प्रदर्शनले ट्राफिकमा असर पार्न सक्ने उसको भनाइ छ।",
+   "unverified": "क्युबाका हतियारमा इरानी प्रविधि प्रयोग भएको ट्रम्पको दाबीको स्वतन्त्र पुष्टि भएको छैन।",
+   "sources": [
+    {
+     "name": "कोरिया टाइम्स (एएफपी)",
+     "url": "https://www.koreatimes.co.kr/world/20261230/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+    },
+    {
+     "name": "अल जजिरा",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5"
+    },
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2087165/us-embassy-warns-of-possible-protests-in-kathmandu-over-tensions-with-cuba"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "नयाँ वर्षको युद्धविरामअघि किभमा रूसी मिसाइल हमला",
+   "summary": "रूसले बुधबार राति युक्रेनको राजधानी किभमा ब्यालिस्टिक मिसाइल प्रहार गर्दा कम्तीमा तीन जना घाइते भएका छन्। एउटा सामाजिक सेवा संस्थाको भवन र पार्किङ संरचनामा क्षति पुगेको छ। अमेरिकाको मध्यस्थतामा तय ४८ घण्टे युद्धविराम नेपाली समयअनुसार बिहीबार बिहान करिब पौने ३ बजेबाट सुरु हुने तालिका छ।",
+   "unverified": "हताहती र क्षतिको विवरण युक्रेनी अधिकारीका प्रारम्भिक जानकारीमा आधारित हो। यो हमलाबारे रूसको भनाइ हामीले पढेको छैन।",
+   "sources": [
+    {
+     "name": "स्लोभो इ दिलो (युक्रेन, रुसी भाषा)",
+     "url": "https://ru.slovoidilo.ua/2026/12/30/novost/obshhestvo/rossiyane-nanesli-raketnyj-udar-kievu-est-postradavshie"
+    },
+    {
+     "name": "एनभी (युक्रेन, रुसी भाषा)",
+     "url": "https://nv.ua/kyiv/ataka-na-kiev-rf-udarila-po-gorodu-ballistikoy-popadaniya-zafiksirovany-v-dvuh-rayonah-50671874.html"
+    },
+    {
+     "name": "द हिन्दू",
+     "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece"
+    },
+    {
+     "name": "फ्रान्स २४ (शीर्षक र सारांश)",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "साउदीको जाजान रिफाइनरीमा तेल ट्याङ्करमाथि प्रहार",
+   "summary": "साउदी अरबको जाजान रिफाइनरीमा एउटा तेल ट्याङ्करमा प्रहार भएको बेलायती समुद्री सुरक्षा निकाय (UKMTO) ले जनाएको छ। साउदीको नागरिक सुरक्षा निकायले जाजान क्षेत्रमा खतराको सूचना जारी गरेर केही बेरमै हटाएको थियो। यसअघि यमनका हुथीहरूले साउदीका ऊर्जा संरचनामाथि आक्रमण गरेको दाबी गर्दै लाल सागरका सात साउदी बन्दरगाह खाली गर्न चेतावनी दिएका थिए।",
+   "unverified": "ट्याङ्करमा भएको क्षति र हताहतीको विवरण खुलेको छैन। हुथीका आक्रमण दाबीलाई साउदीले पुष्टि गरेको हामीले पढेका समाचारमा छैन।",
+   "sources": [
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
+    },
+    {
+     "name": "द हिन्दू (शीर्षक र सारांश)",
+     "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece"
+    },
+    {
+     "name": "अल कुद्स (अरबी)",
+     "url": "https://alquds.com/ar/posts/534238-saudi-civil-defense-lifts-jazan-threat"
+    },
+    {
+     "name": "मसरावी (अरबी)",
+     "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/30/3101331/%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D9%86%D8%A7-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%B7%D8%A7%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "चीनको सैन्य विस्तारले टकरावको जोखिम बढाएको पेन्टागनको रिपोर्ट",
+   "summary": "अमेरिकी रक्षा विभागले मंगलबार संसद्‌मा बुझाएको चीनको सैन्य शक्तिसम्बन्धी वार्षिक रिपोर्टमा चीनले ताइवानविरुद्ध बल प्रयोगका विकल्प तयार गरिरहेको उल्लेख छ। रिपोर्टका अनुसार चीनले सन् २०२५ मा सीमामा सेना घटाउने र सिधा उडान खोल्ने जस्ता कदमबाट भारतसँग सम्बन्ध सुधार्न खोजेको थियो। तर यार्लुङ साङ्पो (ब्रह्मपुत्र) नदीको विवादित बाँध र भारतको 'अपरेसन सिन्दूर' का बेला पाकिस्तानलाई गरेको सहयोगले त्यो प्रयास कमजोर बनायो।",
+   "unverified": "यी अमेरिकी रक्षा विभागका आकलन हुन्। यस रिपोर्टबारे चीनको प्रतिक्रिया हामीले अहिलेसम्म भेटेका छैनौं।",
+   "sources": [
+    {
+     "name": "वेबइन्डिया१२३ (एएनआई)",
+     "url": "https://news.webindia123.com/news/Articles/World/20261230/4538360.html"
+    },
+    {
+     "name": "ताइवान न्युज",
+     "url": "https://www.taiwannews.com.tw/news/6494450"
+    },
+    {
+     "name": "एससीएमपी (शीर्षक र सारांश)",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "सुनको भाउ एकै दिन तोलामा ३ हजार ८ सय रुपैयाँ घट्यो",
+   "summary": "नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार बुधबार, पुस १५ मा छापावाल सुनको भाउ तोलाको २ लाख ४४ हजार ९ सय रुपैयाँ कायम भएको छ। मंगलबार यो २ लाख ४८ हजार ७ सय रुपैयाँ थियो। चाँदी पनि तोलामा ९० रुपैयाँ घटेर ३ हजार ६५ रुपैयाँ भएको छ।",
+   "impact": "सुनचाँदी किन्ने वा बेच्ने योजनामा रहेका नेपालीलाई यसले सीधा असर पार्छ।",
+   "sources": [
+    {
+     "name": "रेडियो नेपाल",
+     "url": "https://radionepalonline.com/2026/12/30/760312.html"
+    },
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2087310/gold-price-drops-by-rs-3800-per-tola-2"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "एसियाका धेरै सेयर बजार घटे, तेलको भाउ पनि ओरालो",
+   "summary": "बुधबार बिहानको कारोबारमा जापानबाहेकको एसिया-प्रशान्त सेयर सूचक ०.४ प्रतिशत र दक्षिण कोरियाको कोस्पी १.५ प्रतिशत घट्यो, तर जापानको निक्केई ०.४ प्रतिशत बढ्यो। आर्टिफिसियल इन्टेलिजेन्स (AI) क्षेत्रको तेजी टिक्ला कि नटिक्ला भन्ने चिन्ताले प्रविधि कम्पनीका सेयर दबाबमा छन्। अमेरिकामा तेलको भण्डार बढेको खबरपछि ब्रेन्ट कच्चा तेल करिब ०.९ प्रतिशत घटेर प्रतिब्यारल ८८.५ डलरको आसपास पुग्यो।",
+   "unverified": "यी कारोबार चल्दाका बिहानका आँकडा हुन्; दिनको अन्त्यमा फरक हुन सक्छन्।",
+   "sources": [
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5"
+    },
+    {
+     "name": "एचडीएफसी स्काई",
+     "url": "https://hdfcsky.com/news/global-markets-today-december-30-2026-asia-mostly-declines-as-ai-jitters-weigh-oil-prices-ease-sensex-nifty-may-open-higher"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "सिंगापुरमा मेबैंकको अनलाइन बैंकिङमा साइबर हमला",
+   "summary": "मलेसियाली मेबैंकको सिंगापुरस्थित वेब बैंकिङ सेवामा डिसेम्बर २४ मा असामान्य गतिविधि देखियो। बैंकका अनुसार १,१६० ग्राहक प्रभावित भए, जसमध्ये १३८ जनाको खाताबाट अनुमति बिना कुल २ लाख २७ हजार सिंगापुर डलर (करिब १ लाख ७५ हजार अमेरिकी डलर) सारियो। बैंकले यो रकम फिर्ता दिने बताएको छ। सीएनबीसीका अनुसार एसियाका चार बैंक हमलाबाट करिब २ करोड डलर अनधिकृत रूपमा सारिएको छ।",
+   "unverified": "मेबैंक हमलामा AI प्रयोग भएको पुष्टि भएको छैन। सिंगापुरका अधिकारीले पछिल्ला केही डेटा चोरीमा AI औजार प्रयोग भएको बताएका छन्।",
+   "sources": [
+    {
+     "name": "इन्स्योरेन्स जर्नल (ब्लुमबर्ग)",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/28/897139.htm"
+    },
+    {
+     "name": "सीएनबीसी (शीर्षक र सारांश)",
+     "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "उत्तर कोरियाले यस वर्ष ७ अर्ब डलरको क्रिप्टो चोरेको दक्षिण कोरियाको आरोप",
+   "summary": "दक्षिण कोरियाको गुप्तचर निकायका अनुसार उत्तर कोरियाली ह्याकरले सन् २०२६ मा विदेशी क्रिप्टो कम्पनीहरूबाट करिब ७ अर्ब डलर (७ सय करोड डलर) बराबरको क्रिप्टो मुद्रा (इन्टरनेटमा चल्ने डिजिटल पैसा) चोरे। यसमा अक्टोबरको बाइनान्स कम्पनीमाथिको चोरी पनि पर्छ। निकायले अर्को वर्ष साइबर हमलामा AI को प्रयोग बढेर ठूलो क्षति हुने जोखिम रहेको चेतावनी दिएको छ।",
+   "unverified": "ब्लकचेन विश्लेषण कम्पनी Chainalysis ले रकम करिब ८ अर्ब डलर बताएको छ। उत्तर कोरियाले बाइनान्स चोरीको आरोप अस्वीकार गरेको छ।",
+   "sources": [
+    {
+     "name": "द स्टार (एएफपी)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/seoul-north-korea-stole-record-us7bil-in-cryptocurrency-in-2026"
+    },
+    {
+     "name": "द हिन्दू (शीर्षक र सारांश)",
+     "url": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece"
+    },
+    {
+     "name": "अल जजिरा (शीर्षक र सारांश)",
+     "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,12 @@
 {
  "editions": [
   {
+   "id": "2026-12-30-md",
+   "file": "data/editions/2026-12-30-md.json",
+   "generated_at": "2026-12-30T12:12:00+05:45",
+   "count": 11
+  },
+  {
    "id": "2026-12-30-am",
    "file": "data/editions/2026-12-30-am.json",
    "generated_at": "2026-12-30T06:15:00+05:45",
@@ -118,12 +124,6 @@
    "id": "2026-12-23-md",
    "file": "data/editions/2026-12-23-md.json",
    "generated_at": "2026-12-23T12:20:00+05:45",
-   "count": 11
-  },
-  {
-   "id": "2026-12-23-am",
-   "file": "data/editions/2026-12-23-am.json",
-   "generated_at": "2026-12-23T06:20:00+05:45",
    "count": 11
   }
  ]
