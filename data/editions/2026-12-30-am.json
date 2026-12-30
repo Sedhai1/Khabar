@@ -1,0 +1,302 @@
+{
+ "id": "2026-12-30-am",
+ "generated_at": "2026-12-30T06:15:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: मंगलबार, डिसेम्बर २९ को बन्द · NEPSE: मंगलबार, पुस १४ को बन्द · डलर: नेपाल राष्ट्र बैंकको पुस १४ को खरिद दर",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7393.4,
+    "change_pct": -0.34,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 24936.33,
+    "change_pct": -0.61,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 50455.94,
+    "change_pct": -0.05,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2556.31,
+    "change_pct": -0.77,
+    "source": "कान्तिपुर",
+    "url": "https://ekantipur.com/business/2026/12/29/nepse-falls-20-points-turnover-above-rs-4-billion.html"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 149.3,
+    "unit": "रु",
+    "change_pct": 0.61,
+    "source": "रातोपाटी (नेपाल राष्ट्र बैंकको दर)",
+    "url": "https://www.ratopati.com/story/614822/this-is-the-foreign-currency-exchange-rate-for-today"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 89.37,
+    "unit": "$",
+    "change_pct": -0.87,
+    "source": "ओक्लाहोमा इनर्जी टुडे",
+    "url": "https://okenergytoday.com/2026/12/oil-prices-fall-below-90-despite-more-iranian-attacks-on-tankers/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "विशेष अधिवेशन सकियो; अध्यादेशबारे सरकार र विपक्षीको विवाद कायम",
+   "summary": "कांग्रेस, एमाले, नेकपा र श्रम संस्कृति पार्टीका ७६ सांसदको मागमा बोलाइएको प्रतिनिधिसभाको तीन दिने विशेष अधिवेशन मंगलबार, पुस १४ को मध्यरातदेखि अन्त्य भएको छ। बाढीपछिको पुनःस्थापनाबारे विपक्षीको संकल्प प्रस्तावमा छलफल नै भएन। सरकारले ल्याएका अध्यादेश (संसद् नचलेका बेला जारी हुने अस्थायी कानुन) माथि मंगलबार सदनमा विपक्षीले प्रश्न उठाए। नियमित अधिवेशन पुस २० गतेबाट सुरु हुनेछ।",
+   "sides": [
+    {
+     "who": "सरकारको भनाइ",
+     "says": "कानुन मन्त्री सोबिता गौतम र पूर्वाधार मन्त्री सुनिल लम्सालका अनुसार पूर्वाधार निर्माण र लगानी सहज बनाउन अध्यादेश ल्याइएको हो, नियत खराब होइन। शिक्षामन्त्री तथा सरकारका प्रवक्ता सस्मित पोखरेलका अनुसार बाँकी विषय नियमित अधिवेशनमा उठाउन सकिन्छ।"
+    },
+    {
+     "who": "विपक्षीको भनाइ",
+     "says": "सरकारसँग ठूलो बहुमत भएकाले विधेयकमार्फत कानुन बनाउन सकिन्थ्यो; अध्यादेशले संसद् कमजोर बनाउँछ। विशेष अधिवेशन चाँडै टुंग्याएर सरकारले विपक्षीको एजेन्डा रोकेको पनि आरोप छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2087085/governments-attempt-to-appease-angry-opposition-with-ordinance"
+    },
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/politics/2026/12/29/ruling-partys-interference-in-the-parliamentary-process-29-15.html"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "युरोपमा नेपाली वायुसेवामाथिको प्रतिबन्ध १३ औं वर्ष पनि कायम",
+   "summary": "युरोपेली संघले डिसेम्बर १० मा अद्यावधिक गरेको हवाई सुरक्षा सूचीमा सबै नेपाली वायुसेवालाई प्रतिबन्धित सूचीमै राखेको छ। यो प्रतिबन्ध सन् २०१३ देखि लागू छ। अन्तर्राष्ट्रिय निकायले नागरिक उड्डयन प्राधिकरणले नियमन र सेवा सञ्चालन दुवै गर्नु ठीक नभएको भन्दै यसलाई दुई निकायमा छुट्याउन भन्दै आएका छन्। जनवरी मध्यसम्म प्राधिकरण फुटाउने सरकारको घोषणा पूरा हुने देखिएको छैन।",
+   "sides": [
+    {
+     "who": "सरकारको भनाइ",
+     "says": "उड्डयन मन्त्री खड्कप्रसाद (गणेश) पौडेलका अनुसार सुधार योजना युरोपेली संघलाई बुझाइएको छ, नोभेम्बरमा ब्रसेल्समा भएको बैठकमा सकारात्मक प्रतिक्रिया आयो र संसद् बसेपछि सम्बन्धित विधेयक छिटो पारित गरिनेछ।"
+    },
+    {
+     "who": "उड्डयन विज्ञको भनाइ",
+     "says": "उड्डयन विज्ञ घनश्याम आचार्यका अनुसार मुख्य समस्या राजनीतिक इच्छाशक्तिको कमी हो।"
+    }
+   ],
+   "impact": "प्रतिबन्धका कारण नेपाली वायुसेवा युरोप उड्न पाउँदैनन्।",
+   "sources": [
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/news/2026/12/29/eu-ban-on-nepali-airlines-still-not-lifted-40-25.html"
+    },
+    {
+     "name": "काठमाडौं पोस्ट",
+     "url": "https://kathmandupost.com/money/2026/12/29/eu-extends-ban-on-nepali-airlines-for-13th-consecutive-year"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "दुग्ध विकास संस्थानको साढे २४ करोड हिनामिना आरोपमा ५० जनाविरुद्ध मुद्दा",
+   "summary": "सरकारी दुग्ध विकास संस्थानको करिब २४ करोड ६२ लाख रुपैयाँ हिनामिना गरेको आरोपमा ५० जनाविरुद्ध काठमाडौं जिल्ला अदालतमा मुद्दा दायर भएको छ। प्रतिवादीमा संस्थानका पूर्वमहाप्रबन्धक सञ्जीव झासहित कर्मचारी, सुजल डेरीका प्रबन्धक र विभिन्न फार्मका सञ्चालक छन्। प्रहरीको केन्द्रीय अनुसन्धान ब्युरो (CIB) को अनुसन्धानका आधारमा मुद्दा चलाइएको हो; २८ जना फरार छन्।",
+   "unverified": "आरोप अदालतमा प्रमाणित भएको छैन। प्रतिवादीको भनाइ हामीले पढेको समाचारमा आएको छैन।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2087082/dairy-development-corporation-embezzlement-case-case-filed-against-50-people"
+    },
+    {
+     "name": "काठमाडौं पोस्ट (शीर्षक)",
+     "url": "https://kathmandupost.com/national/2026/12/29/50-charged-over-rs246-million-fraud-at-state-owned-dairy-development-corporation"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "क्युबा आक्रमणबारे सुरक्षा परिषद्मा अमेरिकाको चर्को आलोचना",
+   "summary": "क्युबाको अनुरोधमा मंगलबार बसेको संयुक्त राष्ट्रसंघ सुरक्षा परिषद्को आपत्कालीन बैठकमा चीन र रुसले अमेरिकी आक्रमणको कडा निन्दा गरे। महासचिव एन्टोनियो गुटेरेसले आक्रमण अन्तर्राष्ट्रिय कानुनको उल्लंघन भएको बताउँदै कूटनीतिक बाटो अपनाउन आग्रह गरे। अमेरिकाको निकट सहयोगी बेलायतले पनि सैन्य कारबाहीलाई पुष्टि गर्ने प्रमाण नदेखेको बतायो।",
+   "sides": [
+    {
+     "who": "अमेरिकाको भनाइ",
+     "says": "राजदूत माइक वाल्जका अनुसार क्युबाको ड्रोन र मिसाइल कार्यक्रम बढ्दो सैन्य खतरा थियो र देश जोगाउन राष्ट्रपति ट्रम्पले गरेको सटीक आक्रमण सही थियो।"
+    },
+    {
+     "who": "क्युबाको भनाइ",
+     "says": "राजदूत एर्नेस्टो सोबेरोन गुजमानका अनुसार यो पूर्णतः गैरकानुनी र बिना उक्साहटको सैन्य आक्रमण हो; क्युबाले अमेरिकालाई कुनै खतरा पुर्‍याउँदैन र आक्रामक हतियार पनि बनाएको छैन।"
+    }
+   ],
+   "unverified": "हामीले पढेका समाचारमा बैठकबाट कुनै प्रस्ताव पारित भएको उल्लेख छैन।",
+   "sources": [
+    {
+     "name": "जीपीबी (एनपीआर, अमेरिकी सार्वजनिक प्रसारक)",
+     "url": "https://www.gpb.org/news/2026/12/29/un-security-council-hold-emergency-meeting-on-trumps-cuba-attack"
+    },
+    {
+     "name": "द पेपर (चीनको विदेश मन्त्रालयको भनाइ, चिनियाँ)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34809378"
+    },
+    {
+     "name": "एपी (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "रुस–युक्रेनले आजदेखि बन्दी साट्ने; युद्धविरामअघि ठूलो हमलाको चेतावनी",
+   "summary": "रुस र युक्रेनले डिसेम्बर ३० र ३१ मा ७००–७०० बन्दी साट्ने तयारी गरेका छन्। नयाँ वर्षको ४८ घण्टे युद्धविराम नेपाली समयअनुसार बिहीबार बिहान करिब पौने ३ बजेबाट सुरु हुने तालिका छ। युक्रेनका राष्ट्रपति जेलेन्स्कीले त्यसअघि रुसले करिब ७० मिसाइलसहित ठूलो हमला गर्न सक्ने चेतावनी दिएका छन्। क्रिसमसको युद्धविराममा दुवै पक्षले एकअर्कालाई सयौं पटक उल्लंघन गरेको बताएका थिए।",
+   "unverified": "ठूलो हमलाको तयारीबारे जेलेन्स्कीले आफ्नो गुप्तचर सूचना भनेका छन्; यसको स्वतन्त्र पुष्टि भएको छैन।",
+   "sources": [
+    {
+     "name": "युरोन्युज (रुसी भाषा)",
+     "url": "https://ru.euronews.com/2026/12/29/zelensky-warns-of-attack-before-nye"
+    },
+    {
+     "name": "वेदोमोस्ती (रुसी भाषा)",
+     "url": "https://www.vedomosti.ru/politics/news/2026/12/29/1424822-obmen-plennimi"
+    },
+    {
+     "name": "नोभाया गाजेता युरोप (रुसी भाषा)",
+     "url": "https://novayagazeta.eu/articles/2026/12/28/rossiia-i-ukraina-provedut-novyi-obmen-plennymi-30-dekabria-news"
+    },
+    {
+     "name": "एपी (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "यमनको मोखा बन्दरगाह सहरमा हवाई हमला, २८ को मृत्यु भएको दाबी",
+   "summary": "यमनको लाल सागर किनारको मोखा सहरमा भएको हमलामा २८ जना मारिएका र १२ घाइते भएका हुथी नियन्त्रित स्वास्थ्य मन्त्रालयले मंगलबार बताएको छ। हुथीहरूले यसका लागि साउदी अरबलाई आरोप लगाएका छन्। बेपत्ता मानिसको खोजी जारी रहेकाले मृतक बढ्न सक्ने मन्त्रालयको भनाइ छ।",
+   "sides": [
+    {
+     "who": "हुथी पक्षको भनाइ",
+     "says": "हमला पहिले तटमा काम गरिरहेका मजदुरमाथि र त्यसपछि उनीहरूलाई बचाउन गएको टोलीमाथि भयो।"
+    },
+    {
+     "who": "साउदी समर्थित यमन सरकारको भनाइ",
+     "says": "एक अधिकारीका अनुसार हुथीका सशस्त्र जमघटलाई मात्र निशाना बनाइन्छ, सर्वसाधारणलाई होइन; मोखा दुई महिनाभन्दा पहिले नै बन्द सैन्य क्षेत्र घोषित थियो।"
+    }
+   ],
+   "unverified": "रोयटर्सले हमलाको विवरण र मृतक संख्या स्वतन्त्र रूपमा पुष्टि गर्न नसकेको जनाएको छ।",
+   "sources": [
+    {
+     "name": "अल रोया (रोयटर्स उद्धृत, अरबी)",
+     "url": "https://alroya.om/post/400966/%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%85%D9%82%D8%AA%D9%84-28-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AE%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%86"
+    },
+    {
+     "name": "अल वसत (रोयटर्स उद्धृत, अरबी)",
+     "url": "https://alwasat.ly/news/490073"
+    },
+    {
+     "name": "द हिन्दू (शीर्षक)",
+     "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "हसिना प्रकरणमा बंगलादेशका आरोप भारतले अस्वीकार गर्‍यो",
+   "summary": "पूर्वप्रधानमन्त्री शेख हसिनाको सोमबारको स्वदेश फिर्ती प्रयासमा भारतले सघाएको बंगलादेशको आरोपलाई भारतीय विदेश मन्त्रालयले मंगलबार राति औपचारिक रूपमा अस्वीकार गरेको छ। यसअघि बंगलादेशले भारतीय उच्चायुक्तलाई बोलाएर विरोध जनाएको थियो।",
+   "sides": [
+    {
+     "who": "भारतको भनाइ",
+     "says": "हसिनाको योजनाबारे ढाकालाई चार दिनअघि नै जानकारी थियो। नाकाको ढोका बन्द भएकाले र ढुंगा हानिएकाले उनी फर्किइन्। भारतले आफ्नो भूमि बंगलादेशविरुद्ध प्रयोग हुन दिएको छैन; सुपुर्दगीबारे कानुनी प्रक्रियासहित विचार गर्नुपर्छ।"
+    },
+    {
+     "who": "बंगलादेशको भनाइ",
+     "says": "सीमामा भारतीय सहयोग गम्भीर चिन्ताको विषय हो। अवामी लिग समर्थकको हिंसामा एक प्रहरीसहित मानिस मारिए र देश अस्थिर बनाउन खोजियो। भारतले सुपुर्दगीको अनुरोधमा छिटो कदम चालोस्।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ढाका ट्रिब्युन",
+     "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/429036/india-rejects-dhaka%E2%80%99s-allegations-over-hasina%E2%80%99s"
+    },
+    {
+     "name": "द हिन्दू (शीर्षक)",
+     "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "तातोपानी नाकाबाट चार दिनमा १३५ कन्टेनर भित्रिए, नाका फेरि बन्द",
+   "summary": "चीनसँगको तातोपानी नाका पुस ९ देखि १३ सम्मको अवधिमा चार दिन खुल्दा करिब १३५ कन्टेनर सामान नेपाल आएको छ। स्याउ, ओखर, तयारी कपडा, विद्युतीय सामान र मेसिनरीलगायत भित्रिए। नाका मंगलबार, पुस १४ देखि फेरि बन्द भएको छ। पछिल्लो समय चिनियाँ पक्षले नाका हप्तामा केही दिन मात्र खोल्दै आएको छ।",
+   "impact": "नाका कहिले र कति समय खुल्ने निश्चित नहुँदा चीनबाट सामान मगाउने व्यापारीलाई असर पर्छ।",
+   "unverified": "नाका अर्को पटक कहिले खुल्ने भन्ने निश्चित छैन।",
+   "sources": [
+    {
+     "name": "बिजमाण्डू",
+     "url": "https://bizmandu.com/content/20261229131052.html"
+    },
+    {
+     "name": "रिपब्लिका (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZjlCQkxaa3VkTjE5MG0zR1VzRUJ6QlBTcGo1RURuWjhITTBISy1ndkVyWFVTWUIydG05VzMwbzdmdDhEVVJsaHhjVVVhcjN3NFIyTThid1JUdjdoUU5ob3FDQzFiWmQyVlZjX1JJc1JEY1R5T2tMaDIyRkFpWkI3U2ZzTTNmbEszaWVFQ1B3NE1WTmI5bzcwYVg4bHhKTElLZksxOHRVZWpzWmQ5VEg0V0hsck5ja1lUdEc0a1lqZmZPUmJmaVJsTUpn?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "ठूला प्रविधि कम्पनीका सेयर घट्दा अमेरिकी बजार तल",
+   "summary": "मंगलबार, डिसेम्बर २९ मा S&P 500 ०.३४, Nasdaq ०.६१ र Dow Jones ०.०५ प्रतिशत घटेर बन्द भए। ठूला प्रविधि कम्पनीका सेयर फेरि घट्नु मुख्य कारण रह्यो। कोड चोरीको खबरपछि गुगलको मूल कम्पनी Alphabet को सेयर कारोबारका बेला करिब २ प्रतिशतसम्म घटेर पछि केही सम्हालियो। कच्चा तेल ब्रेन्ट ०.८७ प्रतिशत घटेर प्रतिब्यारल ८९.३७ डलरमा बन्द भयो।",
+   "sources": [
+    {
+     "name": "एपी (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+    },
+    {
+     "name": "एपी (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5"
+    },
+    {
+     "name": "डन (रोयटर्स)",
+     "url": "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
+    },
+    {
+     "name": "बेन्जिङ्गा",
+     "url": "https://benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "गुगलको AI मोडेल 'जेमिनाइ' को कोड चोरी",
+   "summary": "गुगलले मंगलबार आफ्ना जेमिनाइ ४ का दुई AI मोडेल (हाइड्रोजन र कार्बन) को कोड एक ह्याकरले चोरेको बताएको छ। यो घटना डिसेम्बर २४ र २५ मा परीक्षणका लागि छुट्टै राखिएको क्लाउड प्रणालीमा कर्मचारीको लगइन विवरणसँग जोडिएको कमजोरीमार्फत भएको हो। कम्पनीका अनुसार प्रयोगकर्ता वा ग्राहकको डेटामा पहुँच पुगेको प्रमाण छैन। गुगलले कानुन कार्यान्वयन निकायसँग मिलेर अनुसन्धान गरिरहेको जनाएको छ।",
+   "unverified": "कति कोड चोरियो र कसले चोर्‍यो भन्ने खुलेको छैन।",
+   "sources": [
+    {
+     "name": "डन (रोयटर्स)",
+     "url": "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
+    },
+    {
+     "name": "साइबरसेक्युरिटी न्युज",
+     "url": "https://cybersecuritynews.com/google-gemini-hacked/"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "AI कम्पनीका प्रमुखहरू अमेरिकी संसद्मा बयान दिन जाने",
+   "summary": "OpenAI का साम अल्टम्यान, Anthropic का डारियो अमोदेई, गुगलका सुन्दर पिचाई, मेटाका मार्क जकरबर्ग र इलन मस्क फेब्रुअरी ९ मा अमेरिकी प्रतिनिधिसभाको ऊर्जा तथा वाणिज्य समितिमा उपस्थित हुने भएका छन्। समितिका आगामी अध्यक्ष, डेमोक्र्याट सांसद फ्र्याङ्क पालोनले अमेरिकी जनता संसद्ले AI का लागि नियम बनाओस् भन्ने चाहन्छन् भनेका छन्। AI प्रयोग गरिएका साइबर हमला र यो प्रविधिको तीव्र विकासले सुरक्षा चिन्ता बढेको छ।",
+   "sources": [
+    {
+     "name": "पीबीएस (एपी)",
+     "url": "https://www.pbs.org/newshour/nation/top-ai-leaders-are-set-to-testify-before-congress-as-security-fears-grow"
+    },
+    {
+     "name": "सीएनबीसी (शीर्षक)",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    }
+   ]
+  }
+ ]
+}
