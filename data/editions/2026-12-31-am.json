@@ -1,0 +1,261 @@
+{
+  "id": "2026-12-31-am",
+  "generated_at": "2026-12-31T06:15:00+05:45",
+  "markets": {
+    "as_of": "अमेरिकी बजार र ब्रेन्ट: बुधबार, डिसेम्बर ३० को बन्द · NEPSE: मंगलबार, पुस १४ को बन्द · डलर: नेपाल राष्ट्र बैंकको बुधबार, पुस १५ को खरिद दर",
+    "items": [
+      {
+        "name": "S&P 500",
+        "value": 7331.17,
+        "change_pct": -0.84,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": 24729.82,
+        "change_pct": -0.83,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      },
+      {
+        "name": "Dow Jones",
+        "value": 49961.35,
+        "change_pct": -0.98,
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+      },
+      {
+        "name": "NEPSE",
+        "value": 2556.31,
+        "change_pct": -0.77,
+        "source": "कान्तिपुर",
+        "url": "https://ekantipur.com/business/2026/12/29/nepse-falls-20-points-turnover-above-rs-4-billion.html"
+      },
+      {
+        "name": "डलर (USD→NPR)",
+        "value": 149.42,
+        "unit": "रु",
+        "change_pct": 0.08,
+        "source": "सेतोपाटी (नेपाल राष्ट्र बैंकको दर)",
+        "url": "https://www.setopati.com/kinmel/banking/405978"
+      },
+      {
+        "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+        "value": 87.03,
+        "change_pct": -2.62,
+        "source": "इन्भेस्टमेन्ट एक्जिक्युटिभ (द क्यानेडियन प्रेस/एपी)",
+        "url": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/",
+        "unit": "$"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "section": "nepal",
+      "title": "इनम प्रकरणमा कांग्रेसको आरोप: प्रधानमन्त्री कार्यालयले हस्तक्षेप गर्ने अधिकारी जोगायो",
+      "summary": "प्रमुख विपक्षी नेपाली कांग्रेसले पुस १५ मा पत्रकार सम्मेलन गरी 'बिचौलिया' भनिएका इनम सापकोटासम्बन्धी अनुसन्धानमा हस्तक्षेप गर्ने अधिकारीलाई प्रधानमन्त्री कार्यालयले संरक्षण गरेको आरोप लगाएको छ। पार्टीले ती अधिकारी, प्रधानमन्त्रीका सल्लाहकार र गृहमन्त्रीमाथि छानबिन माग गरेको छ। यसअघि पुस १४ मा प्रतिनिधिसभामा पनि उच्चस्तरीय संसदीय छानबिन समिति माग गरिएको थियो।",
+      "sides": [
+        {
+          "who": "कांग्रेस",
+          "says": "अनुसन्धानमा हस्तक्षेप भएको छ र त्यसमा संलग्न भनिएकाहरू जोगाइएका छन्; संसदीय छानबिन हुनुपर्छ।"
+        },
+        {
+          "who": "गृहमन्त्री सुधन गुरुङ",
+          "says": "प्रहरीले अनुसन्धान गरेर मुद्दा अदालतमा पुगिसकेकाले अब संसद्मा छलफल गर्नु पर्दैन।"
+        }
+      ],
+      "unverified": "कांग्रेसका आरोपहरू स्वतन्त्र रूपमा पुष्टि भएका छैनन्। गृहमन्त्रीको भनाइ पुस १४ को हो; पुस १५ को आरोपमाथि सरकारको नयाँ जवाफ भेटिएन।",
+      "sources": [
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2087694/prime-minister-and-state-power-exposed-in-inam-case-congress"
+        },
+        {
+          "name": "प्रशासन डटकम",
+          "url": "https://prasashan.com/2026/12/29/828773/"
+        }
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "कर बक्यौता छुट पुस मसान्तसम्म मात्र; माघ १ देखि कडाइ: अर्थमन्त्री",
+      "summary": "अर्थमन्त्री डा. स्वर्णिम वाग्लेले पुस १५ मा नेपालगन्जको आन्तरिक राजस्व कार्यालय निरीक्षणका क्रममा चालु आर्थिक ऐनले दिएका कर छुट योजना पुस मसान्तसम्म मात्र लागू हुने बताएका छन्। माघ १ (जनवरी मध्य) देखि बक्यौता असुलीमा सरकार कडा हुने उनको भनाइ छ।",
+      "impact": "कर बक्यौता छुट लिन चाहने करदाताका लागि पुस मसान्त अन्तिम म्याद हो।",
+      "sources": [
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2087541/tax-exemption-schemes-are-only-valid-until-mid-february-government-will-become-stricter-from-january-finance-minister-wagle"
+        },
+        {
+          "name": "बिजनेस न्युज (शीर्षक)",
+          "url": "https://biznessnews.com/posts/59885"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "क्युबा संकटमा स्विट्जरल्यान्डको मध्यस्थता प्रस्ताव; ट्रम्पको चेतावनी",
+      "summary": "स्विट्जरल्यान्डको विदेश मन्त्रालयले बुधबार अमेरिका वा क्युबाले चाहे मध्यस्थता गर्न तयार रहेको बताएको छ। उसले सन् १९६१ देखि २०१५ सम्म यी दुई देशबीच प्रतिनिधिको काम गरेको थियो। क्युबाका राष्ट्रपति डियाज-क्यानेलले आत्मसमर्पण नगर्ने दोहोर्‍याएका छन्, भने ट्रम्पले 'क्युबाली तानाशाही' प्रतिको आफ्नो धैर्य असीमित नभएको बताएका छन्।",
+      "sides": [
+        {
+          "who": "अमेरिका",
+          "says": "ट्रम्पका अनुसार क्युबासँग 'अत्यन्त राम्रो' कुराकानी भइरहेको छ, तर धैर्यको सीमा छ।"
+        },
+        {
+          "who": "क्युबा",
+          "says": "डियाज-क्यानेलले अमेरिकाका आरोप अस्वीकार गर्दै साम्राज्यका अगाडि घुँडा नटेक्ने बताएका छन्।"
+        }
+      ],
+      "unverified": "स्विस प्रस्तावमाथि अमेरिका वा क्युबाको जवाफ भेटिएन।",
+      "sources": [
+        {
+          "name": "रोयटर्स (याहु)",
+          "url": "https://es-us.noticias.yahoo.com/suiza-lista-actuar-mediadora-estados-125209780.html"
+        },
+        {
+          "name": "युरोन्युज",
+          "url": "https://es.euronews.com/2026/12/30/diaz-canel-habla-resistir-trump-celebra-dialogo-izquierda-dividida-madrid"
+        },
+        {
+          "name": "सीएनबीसी",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "ठूला हमलापछि रुस–युक्रेनको ४८ घण्टे युद्धविरामको समय सुरु",
+      "summary": "नयाँ वर्षको ४८ घण्टे युद्धविराम नेपाली समयअनुसार बिहीबार बिहान करिब पौने ३ बजेबाट सुरु हुने तय थियो। दुवै पक्षले बुधबार ३५०–३५० युद्धबन्दी पनि साटे। त्यसअघि बुधबार युक्रेनका अनुसार रुसले करिब ५५ मिसाइल र ३५० ड्रोन हान्दा किभका धेरै भागमा बिजुली गयो। रुसको कुर्स्क क्षेत्रको ल्गोभ सहरमा युक्रेनी हमलामा मृत्यु हुनेको संख्या स्रोतअनुसार १० देखि १८ बताइएको छ।",
+      "sides": [
+        {
+          "who": "युक्रेन",
+          "says": "जेलेन्स्कीका अनुसार रुसी हमलाको मुख्य निशाना बिजुली, ताप र पानीका संरचना थिए।"
+        },
+        {
+          "who": "रुस",
+          "says": "कुर्स्कका गभर्नरले ल्गोभको हमलालाई सर्वसाधारणमाथिको लक्षित नरसंहार भनेका छन्। रुसी रक्षा मन्त्रालयले युद्धविराम उल्लंघन भए जवाफ दिने बताएको छ।"
+        }
+      ],
+      "unverified": "युद्धविराम व्यवहारमा पालना भयो कि भएन भन्ने विवरण आउन बाँकी छ। क्रेमलिन सल्लाहकारका अनुसार जनवरीमा अबु धाबीमा नयाँ वार्ता हुन सक्छ।",
+      "sources": [
+        {
+          "name": "रेडियो फ्री युरोप (रुसी सेवा)",
+          "url": "https://www.svoboda.org/a/v-nochj-na-31-dekabrya-nachinaetsya-novogodnee-peremirie/33930975.html"
+        },
+        {
+          "name": "रोसिस्काया गाजेता (रुस सरकारी)",
+          "url": "https://rg.ru/2026/12/31/tishina-po-raspisaniiu-na-fronte-nachalos-novogodnee-peremirie.html"
+        },
+        {
+          "name": "एपी (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5"
+        },
+        {
+          "name": "बीबीसी",
+          "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "१२ वर्षपछि भारतसँग सीमा संवादको संयन्त्र सक्रिय भएको सरकारको दाबी",
+      "summary": "अर्थमन्त्री वाग्लेले पुस १४ मा प्रतिनिधिसभामा सीमा विषयमा संवादका लागि परराष्ट्र सचिवस्तरीय संयन्त्र १२ वर्षपछि पहिलोपटक सक्रिय बनाइएको बताएका छन्। उनका अनुसार दुवै देशका प्रधानमन्त्रीले बाँकी सीमा विषय कूटनीतिक माध्यमबाट अघि बढाउन परराष्ट्र सचिवहरूलाई जिम्मा दिएका छन्। कालापानी, लिपुलेक र लिम्पियाधुरा हाल भारतको नियन्त्रणमा छन् र दुवै देशले आफ्नो भन्ने गरेका छन्।",
+      "impact": "यो नेपालको सीमा विवादसँग सिधै जोडिएको विषय हो।",
+      "unverified": "संयन्त्रको बैठक कहिले बस्ने भन्ने मिति र भारत सरकारको प्रतिक्रिया पढिएका स्रोतमा भेटिएन।",
+      "sources": [
+        {
+          "name": "अनलाइनखबर",
+          "url": "https://www.onlinekhabar.com/2026/12/2086794/government-claims-foreign-minister-level-mechanism-activated-for-nepal-india-border-dialogue-after-12-years"
+        },
+        {
+          "name": "आईएएनएस",
+          "url": "https://ianslive.in/significant-achievement-nepal-says-boundary-mechanism-with-india-revived-after-12-years--20261229214801"
+        }
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "भारतमा संसदीय क्षेत्रहरूको सीमा नयाँ गरी तोक्ने आयोग गठन",
+      "summary": "भारत सरकारले डिसेम्बर ३० मा परिसीमन आयोग (निर्वाचन क्षेत्रको सीमांकन गर्ने निकाय) गठन गरेको छ। सर्वोच्च अदालतका पूर्वन्यायाधीश सतीश चन्द्र शर्मा अध्यक्ष छन् र प्रमुख निर्वाचन आयुक्त ज्ञानेश कुमार पदेन सदस्य छन्। आयोगको कार्यकाल दुई वर्ष हो र यसले जनसंख्याको आधारमा लोकसभा तथा विधानसभा क्षेत्रहरूको सीमा तोक्नेछ।",
+      "sources": [
+        {
+          "name": "आज तक",
+          "url": "https://www.aajtak.in/india/news/story/new-delimitation-commission-2026-formed-justice-satish-chandra-sharma-chairman-ntc-drmt-rptc-2735253-2026-12-31"
+        },
+        {
+          "name": "द हिन्दू",
+          "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece"
+        }
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "अमेरिकी बजार लगातार तेस्रो दिन घट्यो; तेल पनि सस्तियो",
+      "summary": "बुधबार, डिसेम्बर ३० मा S&P 500 ०.८४, Nasdaq ०.८३ र Dow Jones ०.९८ प्रतिशत घटेर बन्द भए। AI क्षेत्रको तेजीबारे चिन्ता, भूराजनीतिक अनिश्चितता र अमेरिकी केन्द्रीय बैंक (फेड) ले ब्याजदर अझ बढाउन सक्ने संकेतले बजारमा दबाब परेको हो। फेडको डिसेम्बर बैठकको विवरणअनुसार झन्डै सबै अधिकारीले अर्को वर्ष क्रमशः ब्याजदर बढ्ने अपेक्षा गरेका छन्। ब्रेन्ट कच्चा तेल २.६२ प्रतिशत घटेर प्रतिब्यारल ८७.०३ डलरमा बन्द भयो।",
+      "sources": [
+        {
+          "name": "याहु फाइनान्स",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        },
+        {
+          "name": "इन्भेस्टमेन्ट एक्जिक्युटिभ",
+          "url": "https://www.investmentexecutive.com/news/markets/u-s-stocks-slide-for-third-straight-day/"
+        },
+        {
+          "name": "बीएनएन ब्लुमबर्ग (एपी)",
+          "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+        }
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "गुगलपछि एन्थ्रोपिकमा पनि घुसपैठको प्रयास; कम्पनीले रोकेको बताइयो",
+      "summary": "रोयटर्सले एक स्रोतलाई उद्धृत गर्दै AI कम्पनी एन्थ्रोपिकले गुगलले बताएजस्तै घुसपैठका प्रयास फेला पारेर विफल पारेको जनाएको छ; केही चोरिएको संकेत छैन। गुगलले भने डिसेम्बर २४ र २५ मा जेमिनाइ ४ का दुई मोडेलको कोड चोरिएको बताएको थियो। रिपोर्टअनुसार अमेरिकी संघीय प्रहरी FBI ले गुगलको घटनाको अनुसन्धान गर्दैछ।",
+      "unverified": "दुवै घटनामा एउटै समूहको हात छ कि छैन पुष्टि भएको छैन। FBI अनुसन्धानबारे फाइनान्सियल टाइम्सको स्रोतमा आधारित खबर हो; FBI ले रोयटर्ससँग टिप्पणी गर्न मानेन।",
+      "sources": [
+        {
+          "name": "रोयटर्स (केएफजीओ)",
+          "url": "https://kfgo.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/"
+        },
+        {
+          "name": "द भर्ज",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "name": "सीएनबीसी (शीर्षक)",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+        }
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "किशोरको सुरक्षा मुद्दामा स्न्यापच्याटले ५० करोड डलरसम्म तिर्ने",
+      "summary": "स्न्यापच्याट चलाउने कम्पनी स्न्यापले अमेरिकाका ३८ राज्यका महान्यायाधिवक्तासँग सहमति गर्दै ५० करोड डलरसम्म तिर्ने भएको छ। सुरुमा ३५ करोड डलर तिर्नेछ। सहभागी राज्यका १३ देखि १७ वर्षका प्रयोगकर्ताका लागि उमेर जाँच सुधार, तस्बिरसम्बन्धी सुरक्षा र अभिभावकको बढी नियन्त्रण जस्ता व्यवस्था सन् २०२७ फेब्रुअरी १ देखि क्रमशः लागू हुनेछन्। सहमतिलाई अदालतको स्वीकृति बाँकी छ।",
+      "sides": [
+        {
+          "who": "स्न्याप",
+          "says": "कम्पनीका कानुनी प्रमुखका अनुसार सहमतिले किशोरका लागि बलियो सुरक्षा र अभिभावकलाई बढी नियन्त्रण दिन्छ।"
+        },
+        {
+          "who": "राज्यहरू",
+          "says": "स्न्यापच्याटले किशोरमा लत लगाएको भन्ने आरोप थियो।"
+        }
+      ],
+      "sources": [
+        {
+          "name": "एप्पलइन्साइडर",
+          "url": "https://appleinsider.com/articles/26/12/30/snapchat-settles-child-safety-allegations-with-500-million-payouts"
+        },
+        {
+          "name": "रोयटर्स (शीर्षक)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5"
+        },
+        {
+          "name": "बीबीसी",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    }
+  ]
+}
