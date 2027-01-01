@@ -1,0 +1,281 @@
+{
+ "id": "2027-01-01-am",
+ "generated_at": "2027-01-01T06:15:44+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: बिहीबार, डिसेम्बर ३१ को बन्द · NEPSE: बिहीबार, पुस १६ को बन्द · डलर: नेपाल राष्ट्र बैंकको शुक्रबार, पुस १७ को खरिद दर",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7265.61,
+    "change_pct": -0.9,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 24493.17,
+    "change_pct": -1.0,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 49520.78,
+    "change_pct": -0.9,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2538.55,
+    "change_pct": -0.69,
+    "source": "कारोबार डेली",
+    "url": "https://www.karobardaily.com/news/452669"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 149.24,
+    "unit": "रु",
+    "change_pct": -0.23,
+    "source": "खबरहब (नेपाल राष्ट्र बैंकको दर)",
+    "url": "https://khabarhub.com/2027/01/1063855/"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 90.33,
+    "unit": "$",
+    "change_pct": 7.13,
+    "source": "GlobalEye24",
+    "url": "https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "भ्रष्टाचार मुद्दामा माधव नेपालसँग १ करोड धरौटी माग; बुझाएर घर फर्किए",
+   "summary": "विशेष अदालतले पुस १६ मा पूर्वप्रधानमन्त्री माधवकुमार नेपाललाई १ करोड रुपैयाँ धरौटी लिएर छाड्न आदेश दिएको छ। उनले बैंक ग्यारेन्टी बुझाएर घर फर्किए। मुद्दा विराटनगरको एउटा फार्मको हदबन्दीभन्दा बढी जग्गा सरकारको नाममा ल्याउनुपर्नेमा सट्टापट्टा गर्न दिइएको आरोपसँग सम्बन्धित छ। अख्तियारले कात्तिक १७ मा नेपाल र पूर्वमन्त्री मिनेन्द्र रिजालसहित ९७ जनाविरुद्ध यो मुद्दा दायर गरेको थियो। रातोपाटीका अनुसार अख्तियारले करिब ७३ करोड ४९ लाख रुपैयाँ बिगो, जरिवाना र कैद सजाय माग गरेको छ।",
+   "unverified": "आरोप अदालतमा विचाराधीन छ; दोष ठहर भएको होइन। यस आदेशबारे माधव नेपाल वा उनको पक्षको प्रतिक्रिया हामीले खोलेका स्रोतमा भेटिएन।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2088581/madhav-nepal-returns-home-after-posting-a-bail-of-rs-10-million"
+    },
+    {
+     "name": "कान्तिपुर",
+     "url": "https://ekantipur.com/politics/2026/12/31/special-court-seeks-rs-10-million-bail-from-madhav-nepal-in-corruption-case-14-40.html"
+    },
+    {
+     "name": "काठमाडौं पोस्ट",
+     "url": "https://kathmandupost.com/politics/2026/12/31/madhav-nepal-ordered-to-post-rs10m-bail-in-land-swap-case"
+    },
+    {
+     "name": "रातोपाटी",
+     "url": "https://ratopati.com/story/615505/madhav-kumar-nepal-ordered-to-be-released-on-bail-of-rs-10-million"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "सन् २०२६ मा १२ लाख २० हजार विदेशी पर्यटक नेपाल आए",
+   "summary": "नेपाल पर्यटन बोर्डका अनुसार सन् २०२६ मा करिब १२ लाख २० हजार विदेशी पर्यटक नेपाल आए, जुन हालसम्मकै धेरै हो। यसअघिको रेकर्ड सन् २०१९ को ११ लाख १७ हजार थियो। बोर्डकी प्रमुख कार्यकारी अधिकृत श्रद्धा श्रेष्ठले अब संख्यासँगै पर्यटकको बसाइ, खर्च र रोजगारी बढाउनमा ध्यान दिने बताएकी छन्। बोर्डले सन् २०२७ लाई ‘नेपाल आरोग्य पर्यटन वर्ष’ बनाउने योजना पनि सुनाएको छ।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2026/12/2088318/we-succeeded-in-attracting-the-most-tourists-to-nepal-in-2026-ceo-shrestha"
+    },
+    {
+     "name": "पर्दाफास",
+     "url": "https://www.pardafas.com/2026/12/31/200210/"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "इरानमाथि फेरि ठूलो हमला गर्ने विषयमा निर्णय भएको छैन: ट्रम्प; इरान भन्छ, जवाफ दिन तयार",
+   "summary": "अमेरिकी राष्ट्रपति ट्रम्पले इरानमाथि ठूलो सैनिक कारबाही फेरि सुरु गर्ने कि नगर्ने भन्नेबारे अझै निर्णय नभएको बताएका छन्। सञ्चारमाध्यमका अनुसार उनले बुधबार शीर्ष सुरक्षा सल्लाहकारहरूसँग विकल्पबारे छलफल गरेका थिए। इरानका विदेशमन्त्री अब्बास अराघ्चीले आफ्ना सेना पूर्ण तयारीमा रहेको र कुनै पनि आक्रमणको तुरुन्त र कडा जवाफ दिइने बताएका छन्।",
+   "sides": [
+    {
+     "who": "अमेरिका",
+     "says": "ट्रम्पले ‘हामीले निर्णय गरेका छैनौं’ भनेका छन्।"
+    },
+    {
+     "who": "इरान",
+     "says": "हमला भए पहिलेभन्दा व्यापक जवाफ दिने चेतावनी इरानी अधिकारीहरूले दिएका छन्।"
+    }
+   ],
+   "impact": "यो खबरसँगै कच्चा तेलको भाउ एकै दिन करिब ७ प्रतिशत बढेको छ।",
+   "sources": [
+    {
+     "name": "बीबीसी",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "रेडियो फर्दा (फारसी)",
+     "url": "https://radiofarda.com/a/trump-says-we-haven-t-made-a-decision-on-new-iran-strikes/33931397.html"
+    },
+    {
+     "name": "मिडल इस्ट आई",
+     "url": "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "क्युबाली राष्ट्रपति सर्तसहित वार्ताका लागि तयार; पक्राउ परेका विपक्षी नेता घरमै नजरबन्द",
+   "summary": "अमेरिकी हमलापछि क्युबाका राष्ट्रपति मिगेल डियाज-क्यानेलले बिहीबार अमेरिकासँगका मतभेद वार्ताबाट मिलाउन सकिने बताएका छन्। उनका अनुसार वार्ता पूर्वसर्तबिना, बराबरीका आधारमा र क्युबाको आन्तरिक मामिलामा हस्तक्षेप नगरी हुनुपर्छ। ट्रम्प प्रशासनले क्युबामा रोकिएका अमेरिकी नागरिकलाई निकाल्ने प्रयास भइरहेको बताएको छ। ५७ घण्टा हिरासतमा राखिएका विपक्षी अभियन्ता म्यानुएल कुएस्ता मोरुआलाई घरमै नजरबन्द गरिएको छ।",
+   "sides": [
+    {
+     "who": "क्युबा सरकार",
+     "says": "आफूसँग कुनै राजनीतिक बन्दी नभएको सरकारको भनाइ छ।"
+    },
+    {
+     "who": "अधिकार समूह",
+     "says": "‘जस्टिसिया ११जे’ का अनुसार हमलापछि पक्राउ परेका कम्तीमा पाँच जना अझै हिरासतमा वा बेपत्ता छन्।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "इन्फोबाए / एफे (स्पेनी)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/31/diaz-canel-cree-que-las-contradicciones-con-eeuu-podrian-abordarse-desde-el-dialogo/"
+    },
+    {
+     "name": "एपी (ABC News)",
+     "url": "https://abcnews.com/US/wireStory/cuba-releases-opposition-activist-detained-after-us-strike-139286159"
+    },
+    {
+     "name": "द गार्डियन",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "रुस–युक्रेन युद्धविराम जारी; दुवै पक्षले उल्लंघनको आरोप लगाए",
+   "summary": "नयाँ वर्षका लागि तय भएको ४८ घण्टे युद्धविराम युक्रेनी समयअनुसार जनवरी १ को राति ११ बजेसम्म रहनेछ। अमेरिकी सेनाको युरोपेली कमान्डले युद्धविराम कायमै रहेको जनाएको छ। दुवै देशले डिसेम्बर ३० र ३१ मा गरी ३५०–३५० का दरले दुई पटक, जम्मा ७००–७०० बन्दी फिर्ता पाएका छन्। अर्को युद्धविराम अर्थोडक्स क्रिसमसका बेला जनवरी ६ र ७ मा तय गरिएको छ।",
+   "sides": [
+    {
+     "who": "युक्रेन",
+     "says": "रुसले हजारौं पटक (३,९४० पटक) उल्लंघन गरेको र हमलामा तीन जना मारिएको युक्रेनको भनाइ छ।"
+    },
+    {
+     "who": "रुस",
+     "says": "युक्रेनले ४२० पटक उल्लंघन गरेको रुसी रक्षा मन्त्रालयको भनाइ छ।"
+    }
+   ],
+   "unverified": "दुवै पक्षका दाबी स्वतन्त्र रूपमा पुष्टि भएका छैनन्।",
+   "sources": [
+    {
+     "name": "आरएफई/आरएल",
+     "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+    },
+    {
+     "name": "बीबीसी",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "कश्मीरको गाउँमा हिमपहिरो: कम्तीमा ३१ शव भेटिए, दर्जनौं बेपत्ता",
+   "summary": "भारत प्रशासित कश्मीरको बान्दिपोरा जिल्लास्थित गुरेज क्षेत्रको एउटा दुर्गम गाउँमा डिसेम्बर २७ को बिहान हिमपहिरो गएको थियो। भारी हिमपातले मोबाइल सम्पर्क र बाटो अवरुद्ध हुँदा खबर र उद्धार ढिलो पुग्यो। प्रहरीका अनुसार ३१ शव भेटिएका छन् र एक बालकलाई जीवितै निकालिएको छ। भारतका प्रधानमन्त्रीले मृतकका परिवारलाई २ लाख भारतीय रुपैयाँ राहत घोषणा गरेका छन्।",
+   "unverified": "मृतक र बेपत्ताको संख्या स्रोतअनुसार फरक छ। एनपीआरका अनुसार एक भारतीय मन्त्रीले कम्तीमा ६५ जनाको ज्यान गएको बताएका छन्; बरामद शव भने ३१ बताइएको छ। बेपत्ता २५ देखि करिब ३० भनिएको छ।",
+   "sources": [
+    {
+     "name": "बीबीसी",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "द ट्रिब्युन",
+     "url": "https://www.tribuneindia.com/news/india/31-dead-30-feared-missing-as-massive-avalanche-buries-remote-gurez-village/"
+    },
+    {
+     "name": "कश्मीर इमेजेज",
+     "url": "https://thekashmirimages.com/2027/01/01/gurez-avalanche-31-dead-25-missing-as-remote-village-buried-under-snow/"
+    },
+    {
+     "name": "एनपीआर",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "चिनियाँ गाडीमा अमेरिकी प्रतिबन्धको चीनद्वारा कडा विरोध",
+   "summary": "चीनको विदेश मन्त्रालयकी प्रवक्ता माओ निङले डिसेम्बर ३१ मा अमेरिकाको नयाँ कानुनप्रति कडा असन्तुष्टि र विरोध जनाएकी छन्। ट्रम्पले हस्ताक्षर गरेको यो कानुनले चीन, रुस, इरान र उत्तर कोरियासँग जोडिएका गाडी र केही सफ्टवेयर तथा सामानको आयात, उत्पादन र बिक्रीमा रोक लगाउँछ।",
+   "sides": [
+    {
+     "who": "चीन",
+     "says": "अमेरिकाले राष्ट्रिय सुरक्षाको बहाना बढाएर व्यापारलाई राजनीतिक हतियार बनाएको र यसले अमेरिकी उपभोक्तालाई नै घाटा हुने चीनको भनाइ छ।"
+    },
+    {
+     "who": "अमेरिका",
+     "says": "राष्ट्रिय सुरक्षाका लागि यो प्रतिबन्ध ल्याइएको अमेरिकी पक्ष हो; अमेरिकी संसद्ले यसलाई दुवै दलको समर्थनमा पारित गरेको थियो।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "द पेपर (चिनियाँ)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34825621"
+    },
+    {
+     "name": "एपी (ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/business/2026/12/31/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years-handing-a-win-to-us-automakers/"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "अमेरिकी बजार वर्षको अन्तिम दिन पनि घट्यो; पूरै वर्षमा भने उकालो",
+   "summary": "डिसेम्बर ३१ मा S&P 500 र Dow Jones करिब ०.९ तथा Nasdaq करिब १ प्रतिशत घटेर बन्द भए। रोयटर्सका अनुसार यो लगातार चौथो दिनको गिरावट हो। साताभरिमा S&P 500 २.२ प्रतिशत घट्यो। तर सन् २०२६ भरिमा S&P 500 ६.१, Nasdaq ५.४ र Dow ३ प्रतिशत बढेका छन्।",
+   "sources": [
+    {
+     "name": "एपी (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+    },
+    {
+     "name": "रोयटर्स",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "कच्चा तेल एकै दिन करिब ७ प्रतिशत महँगो; ब्रेन्ट ९० डलर नाघ्यो",
+   "summary": "इरानमाथि अमेरिकाले फेरि हमला गर्न सक्ने खबरसँगै डिसेम्बर ३१ मा ब्रेन्ट कच्चा तेल ७.१३ प्रतिशत बढेर प्रतिब्यारल ९०.३३ डलरमा बन्द भयो। सन् २०२६ भरिमा यसको भाउ करिब ४८ प्रतिशत बढ्यो, जुन पाँच वर्षयताकै ठूलो वार्षिक वृद्धि हो। यो भाउ मार्च महिनाको सम्झौताको हो, त्यसैले अघिल्लो संस्करणमा दिइएको ८७.०३ डलरसँग सिधै तुलना मिल्दैन।",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+     "name": "GlobalEye24",
+     "url": "https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822"
+    },
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "अमेरिकाका केही राज्यमा जनवरी १ देखि AI सम्बन्धी नयाँ नियम",
+   "summary": "कोलोराडो राज्यमा जागिर र ऋणजस्ता महत्त्वपूर्ण निर्णयमा AI (कृत्रिम बुद्धिमत्ता, अर्थात् मानिसजस्तै काम गर्ने कम्प्युटर प्रविधि) प्रयोग भए सम्बन्धित व्यक्तिलाई जानकारी दिनुपर्ने कानुन लागू हुन्छ। प्रतिकूल निर्णय भएमा कारण बुझाउनुपर्छ र सम्भव भएसम्म मानिसबाट पुनरावलोकनको मौका दिनुपर्छ। एक रिपोर्टअनुसार वासिङ्टन, ओरेगन र कोलोराडोमा साथीजस्तै कुरा गर्ने AI च्याटबटले बालबालिकालाई भावनात्मक रूपमा फसाउन नपाउने नियम पनि लागू हुँदैछन्। यी नियमले निर्णय गर्ने AI का बारेमा प्रयोगकर्ताको अधिकार बढाउन खोज्छन्।",
+   "sources": [
+    {
+     "name": "कोलोराडो पब्लिक रेडियो",
+     "url": "https://www.cpr.org/2026/12/31/colorado-new-laws-effect-2027/"
+    },
+    {
+     "name": "TechBullion",
+     "url": "https://techbullion.com/ai-today-colorado-new-york-california-ai-rules-31-december-2026/"
+    },
+    {
+     "name": "Brushwood Media Network",
+     "url": "https://www.brushwoodmedianetwork.com/national/states-expand-ai-chatbot-regulations-heading-into-2027/"
+    }
+   ]
+  }
+ ]
+}
