@@ -1,0 +1,277 @@
+{
+ "id": "2027-01-01-pm",
+ "generated_at": "2027-01-01T18:16:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: बिहीबार, डिसेम्बर ३१ को बन्द · NEPSE: शुक्रबार, पुस १७ को बन्द · डलर: नेपाल राष्ट्र बैंकको शुक्रबार, पुस १७ को खरिद दर",
+  "items": [
+   {
+    "name": "S&P 500",
+    "value": 7265.61,
+    "change_pct": -0.9,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": 24493.17,
+    "change_pct": -1.0,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+   },
+   {
+    "name": "Dow Jones",
+    "value": 49520.78,
+    "change_pct": -0.9,
+    "source": "एपी (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+   },
+   {
+    "name": "NEPSE",
+    "value": 2531.05,
+    "change_pct": -0.3,
+    "source": "नेपालखबर",
+    "url": "https://nepalkhabar.com/economy/295265-2027-1-1-9-22-6"
+   },
+   {
+    "name": "डलर (USD→NPR)",
+    "value": 149.24,
+    "unit": "रु",
+    "change_pct": null,
+    "source": "कान्तिपुर (नेपाल राष्ट्र बैंकको दर)",
+    "url": "https://ekantipur.com/business/2027/01/01/january-1-2027-todays-foreign-exchange-rates.html"
+   },
+   {
+    "name": "ब्रेन्ट तेल (प्रतिब्यारल)",
+    "value": 90.33,
+    "unit": "$",
+    "change_pct": 7.1,
+    "source": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "अदालतमा ‘सेटिङ’ आरोपको मुद्दा: इनम सापकोटा थुनामा, दुई जना धरौटीमा छाड्न आदेश",
+   "summary": "काठमाडौं जिल्ला अदालतका न्यायाधीश मोहन सुवेदीको इजलासले पुस १७ मा इनम सापकोटालाई पुर्पक्ष (मुद्दाको फैसला नहुँदासम्म) का लागि थुनामा पठाउन आदेश दिएको छ। उनीमाथि अदालतका मुद्दामा बिचौलिया भएर ‘सेटिङ’ मिलाएको आरोप छ। लगानी बोर्डका पूर्व प्रमुख कार्यकारी अधिकृत सुशील भट्टलाई १० लाख र महेश श्रेष्ठलाई ५ लाख रुपैयाँ धरौटीमा छाड्न आदेश भएको छ। सरकारी वकिल कार्यालयले ठगी, सङ्गठित अपराध र सम्पत्ति शुद्धीकरण (अवैध पैसा वैध बनाउने) सम्बन्धी मुद्दा दायर गरेको थियो।",
+   "unverified": "यी आरोप अदालतमा प्रमाणित भइसकेका छैनन्। आरोपित पक्षको भनाइ आजका स्रोतमा भेटिएन।",
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2027/01/2088972/inam-case-sushil-bhatta-ordered-to-be-released-on-bail-of-rs-1-million-mahesh-shrestha-on-bail-of-rs-5-million"
+    },
+    {
+     "name": "कारोबार डेली",
+     "url": "https://www.karobardaily.com/news/453213"
+    },
+    {
+     "name": "पर्दाफास",
+     "url": "https://www.pardafas.com/2027/01/01/200322/"
+    }
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "दूधको भुक्तानी ढिला भएपछि कतिपय किसानले डीडीसीलाई दूध दिन घटाए",
+   "summary": "सरकारी दुग्ध विकास संस्थान (डीडीसी) ले भुक्तानी ढिला गरेको भन्दै विभिन्न जिल्लाका सहकारीले गुनासो गरेका छन्। अनलाइनखबरका अनुसार काभ्रे, इलाम, धनकुटा र बाँकेका कतिपय सहकारीको साढे दुईदेखि चार महिनासम्मको रकम बाँकी छ। इलामबाट आउने दूध दैनिक करिब ५५ हजार लिटरबाट ६ हजार लिटरमा झरेको बताइएको छ। बक्यौता कति छ भन्नेमा स्रोतअनुसार फरक छ।",
+   "sides": [
+    {
+     "who": "किसान र सहकारी",
+     "says": "भुक्तानी महिनौंसम्म रोकिएको, सहकारीले बैंकबाट ऋण लिएर किसानलाई पैसा दिनुपरेको र दूधको फ्याट जाँच पारदर्शी नभएको उनीहरूको गुनासो छ।"
+    },
+    {
+     "who": "डीडीसी",
+     "says": "महाप्रबन्धक शरणकुमार पाण्डेका अनुसार करिब एक महिनाको, झन्डै २० करोड रुपैयाँ मात्र बाँकी छ र भुक्तानी करिब २५ दिनमा हुन्छ। पहिलेको ठूलो बक्यौता घटाइएको संस्थानको भनाइ छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "अनलाइनखबर",
+     "url": "https://www.onlinekhabar.com/2027/01/2088622/ddc-delays-payment-saying-i-will-give-it-tomorrow-the-day-after-tomorrow-farmers-stop-giving-milk"
+    },
+    {
+     "name": "रेडियो नेपाल",
+     "url": "https://radionepalonline.com/2026/12/28/759688.html"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "पाँच देशका विदेशमन्त्री अर्को साता तेहरान जाने: इरान",
+   "summary": "इरानको विदेश मन्त्रालयका प्रवक्ता इस्माइल बघाईका अनुसार साउदी अरब, इजिप्ट, टर्की, पाकिस्तान र कतारका विदेशमन्त्री अर्को साताको सुरुमा तेहरान पुग्नेछन्। बैठकमा क्षेत्रीय सुरक्षा र सहकार्यबारे छलफल हुनेछ। अमेरिकी राष्ट्रपति ट्रम्पले इरानमाथि तत्काल हमलाको तयारी नभएको बताए पनि त्यो विकल्प खुलै रहेको संकेत गरेका छन्।",
+   "sides": [
+    {
+     "who": "इरान",
+     "says": "स्थायी सुरक्षाका लागि क्षेत्रीय देशहरूको सहकार्य चाहिने र बाहिरी हस्तक्षेप रोक्नुपर्ने प्रवक्ताको भनाइ छ।"
+    },
+    {
+     "who": "अमेरिका",
+     "says": "हमलाबारे निर्णय भएको छैन भन्ने ट्रम्पको भनाइ छ।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "इरानवायर (फारसी)",
+     "url": "https://iranwire.com/fa/news-1/162251-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%86%D8%B4%D8%B3%D8%AA-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D9%88%D8%B2%DB%8C%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D9%BE%D9%86%D8%AC-%DA%A9%D8%B4%D9%88%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF/"
+    },
+    {
+     "name": "गल्फ न्युज",
+     "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207"
+    },
+    {
+     "name": "अल जजिरा (शीर्षक)",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "रुस–युक्रेन युद्धविरामका बीच उल्लंघनका आरोप जारी; लामो दूरीका हमलाको खबर आएन",
+   "summary": "अमेरिकाको पहलमा भएको ४८ घण्टे युद्धविराम जनवरी २ को रातिसम्म लागू हुनेछ। अमेरिकी सेनाको युरोपेली कमान्डका अनुसार लामो दूरीका हमलाको कुनै खबर आएको छैन, तर अग्रमोर्चामा गतिविधि देखिएको छ। अर्को युद्धविराम जनवरी ६–७ मा गर्ने योजना छ।",
+   "sides": [
+    {
+     "who": "युक्रेन",
+     "says": "जनवरी १ को बिहानसम्म रुसले ५,७२६ पटक उल्लंघन गरेको र ६ जना सर्वसाधारण मारिएको युक्रेनको भनाइ छ।"
+    },
+    {
+     "who": "रुस",
+     "says": "युक्रेनले ४२० पटक उल्लंघन गरेको र मोर्चामा गोलाबारी भने घटेको रुसको भनाइ अघिल्लो दिन आएको थियो।"
+    }
+   ],
+   "unverified": "दुवै पक्षका आँकडा स्वतन्त्र रूपमा पुष्टि भएका छैनन्।",
+   "sources": [
+    {
+     "name": "द मस्को टाइम्स (रुसी)",
+     "url": "https://ru.themoscowtimes.com/2027/01/01/rossiya-i-ukraina-vo-vremya-novogodnego-peremiriya-ne-nanosili-dalnoboynyh-a815294"
+    },
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+    }
+   ]
+  },
+  {
+   "section": "world",
+   "title": "क्युबा सरकारका समर्थकमाथि पुरानो कम्युनिस्ट विरोधी कानुन लगाउन सकिने/नसकिने हेर्न ट्रम्पको निर्देशन",
+   "summary": "ट्रम्पले बिहीबार सन् १९५४ को ‘कम्युनिस्ट कन्ट्रोल एक्ट’ क्युबाको कम्युनिस्ट सरकारसँग जोडिएका व्यक्ति र संस्थामाथि लगाउन सकिन्छ कि भनी हेर्न महान्यायाधिवक्तालगायतलाई निर्देशन दिएका छन्। निर्देशनमा कसैको नाम तोकिएको छैन। शीतयुद्धकालको यो कानुन विरलै प्रयोग भएको छ। यो कदम क्युबामाथि अमेरिकी हमलाको आलोचना भइरहेका बेला आएको हो।",
+   "sides": [
+    {
+     "who": "ट्रम्प",
+     "says": "अमेरिकाभित्रका उग्रवादी वा राजद्रोही संस्थालाई क्युबा सरकारसँग मिलेर षड्यन्त्र गर्नबाट रोक्न यो कदम चालिएको उनको भनाइ छ।"
+    },
+    {
+     "who": "कानुन विज्ञ",
+     "says": "अभिव्यक्ति स्वतन्त्रतासम्बन्धी संस्था ‘फायर’ का निको पेरिनोका अनुसार यो कानुन आफैंमा असंवैधानिक छ र क्युबा सरकारको प्रशंसा गर्नेमाथि लगाउन मिल्दैन।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "एपी (ClickOnDetroit)",
+     "url": "https://www.clickondetroit.com/news/politics/2027/01/01/trump-administration-probes-supporters-of-cuban-government-citing-controversial-anti-communist-law/"
+    },
+    {
+     "name": "अल जजिरा",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "कश्मीरको गुरेज हिमपहिरोमा मृतक बढे; करिब पाँच दिनपछि एक किशोर जीवितै भेटिए",
+   "summary": "भारत प्रशासित कश्मीरको गुरेज उपत्यकाको एक गाउँमा डिसेम्बर २७ मा हिमपहिरो गएको थियो। भारतीय सञ्चारमाध्यम आज तकका अनुसार शुक्रबार साँझसम्म मृतक ५१ पुगेका छन्; दिउँसो ग्रेटर कश्मीरले ४२ लेखेको थियो। बीबीसीले कम्तीमा ६० जनाको मृत्यु भएको जनाएको छ। उमर नाम गरेका एक किशोरलाई हिउँमुनिबाट जीवितै निकालिएको छ र वायुसेनाले दर्जनौं मानिसलाई हेलिकप्टरबाट श्रीनगर पुर्‍याएको छ।",
+   "unverified": "मृतक र बेपत्ताको संख्यामा स्रोतअनुसार फरक छ।",
+   "sources": [
+    {
+     "name": "बीबीसी (शीर्षक)",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "आज तक (हिन्दी)",
+     "url": "https://www.aajtak.in/india/jammu-kashmir/story/jammu-kashmir-gurez-avalanche-death-toll-teenager-rescued-gg-village-ntc-rlch-rpti-2736327-2027-01-01"
+    },
+    {
+     "name": "ग्रेटर कश्मीर",
+     "url": "https://www.greaterkashmir.com/jammu-kashmir/gurez-avalanche-death-toll-rises-to-42-cm-omar-to-survey-affected-area-12975500"
+    }
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "चीनले ताइवानमा अमेरिकी सेना रोक्ने अभ्यास गरेको पेन्टागनको प्रतिवेदन; बेइजिङद्वारा विरोध",
+   "summary": "अमेरिकी रक्षा मन्त्रालय (पेन्टागन) को चीनको सैन्य शक्तिबारे नयाँ वार्षिक प्रतिवेदनअनुसार सन् २०२५ मा चिनियाँ सेनाले ताइवान वरपर गतिविधि बढायो। ताइवानका प्रमुख बन्दरगाहको घेराबन्दी र अमेरिकी हस्तक्षेप रोक्ने अभ्यास पनि गरेको प्रतिवेदनमा उल्लेख छ। ताइवानको हवाई निगरानी क्षेत्रमा देखिएका चिनियाँ सैनिक विमान सन् २०२४ को करिब ३,०७५ बाट २०२५ मा करिब ३,८०० पुगेका थिए।",
+   "sides": [
+    {
+     "who": "अमेरिका (पेन्टागन)",
+     "says": "चीन सन् २०२७ सम्ममा अमेरिकी हस्तक्षेप हुँदा पनि ताइवानसम्बन्धी युद्ध जित्न सक्ने क्षमता चाहन्छ, तर अमेरिकासँग सीधा भिडन्त भने टार्न चाहन्छ भन्ने आकलन छ।"
+    },
+    {
+     "who": "चीन",
+     "says": "रक्षा मन्त्रालयका प्रवक्ता झाङ सियाओगाङले अमेरिकाले चीनको नीति तोडमरोड गरेर ‘चीनबाट खतरा’ को झुटो हल्ला फैलाएको भन्दै कडा विरोध जनाएका छन्।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "सिना फाइनान्स (चीनको रक्षा मन्त्रालयको भनाइ, चिनियाँ)",
+     "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzura0339401.shtml?r=0&tr=381"
+    },
+    {
+     "name": "याहू ताइवान (चिनियाँ)",
+     "url": "https://tw.news.yahoo.com/%E4%BA%94%E8%A7%92%E5%A4%A7%E5%BB%88-%E4%B8%AD%E5%9C%8B%E6%9B%BE%E6%BC%94%E7%B7%B4%E9%98%BB%E7%BE%8E%E8%BB%8D%E4%BB%8B%E5%85%A5%E5%8F%B0%E6%B5%B7-%E6%B1%82%E7%BE%8E%E4%BB%8B%E5%85%A5%E4%BB%8D%E8%83%BD%E5%8F%96%E5%8B%9D-065941385.html"
+    },
+    {
+     "name": "CNBC (शीर्षक)",
+     "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+    }
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "अमेरिकाले प्रशोधित तामामा १५ प्रतिशत भन्सार लगाउने; तामाको भाउ उकालो",
+   "summary": "ट्रम्प प्रशासनले विदेशबाट आउने प्रशोधित तामामा जनवरी १ देखि १५ प्रतिशत भन्सार शुल्क लगाउने घोषणा गरेको छ। यो दर सन् २०२८ को जनवरी १ देखि ३० प्रतिशत पुग्नेछ। घोषणापछि डिसेम्बर ३१ मा बजारमा तामाको भाउ तीव्र बढ्यो; लन्डन बजारमा करिब ८ देखि ९ प्रतिशतसम्म र अमेरिकी बजारमा त्योभन्दा धेरै बढेको थियो। तामा बिजुलीका तार र धेरै औद्योगिक सामानमा प्रयोग हुन्छ।",
+   "sources": [
+    {
+     "name": "अल जजिरा (शीर्षक)",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+    },
+    {
+     "name": "द पेपर (चिनियाँ)",
+     "url": "https://www.thepaper.cn/newsDetail_forward_34833927"
+    },
+    {
+     "name": "Investing.com (चिनियाँ)",
+     "url": "https://cn.investing.com/news/economy-news/article-3733215"
+    }
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "प्रयोगकर्ताको गोपनीयता सम्बन्धी दुई घटनापछि AI कम्पनी एन्थ्रोपिकले माफी माग्यो",
+   "summary": "Claude नामको AI (कृत्रिम बुद्धिमत्ता) च्याटबोट बनाउने कम्पनी एन्थ्रोपिकले दुई गल्ती स्वीकारेको छ। पहिलो, कुराकानी र परियोजनाका शीर्षक तथा केही अवस्थामा मोबाइलको स्थान (लोकेसन) जानकारी ठगी पत्ता लगाउने अर्को कम्पनी ‘सिफ्ट’ लाई पठाइएको थियो; पूरा कुराकानी भने पठाइएको थिएन। दोस्रो, कम्प्युटर एपमा डिसेम्बर १५ देखि २७ सम्म केही प्रयोगकर्ताबाट उपकरणको जानकारी लिन सक्ने परीक्षण चलाइएको थियो। कम्पनीले बाहिरी साझेदार र आफ्नै तथ्याङ्क सङ्कलनको जाँच गर्ने बताएको छ।",
+   "sides": [
+    {
+     "who": "कम्पनी",
+     "says": "प्रयोगकर्ताका च्याट, फाइल वा टाइप गरेका कुरा पढिएका थिएनन्, तर परीक्षणको कोड चाहिनेभन्दा धेरै फराकिलो थियो र कम्पनीले पहिल्यै स्पष्ट बताउनुपर्थ्यो।"
+    },
+    {
+     "who": "स्वतन्त्र जाँचकर्ता",
+     "says": "लिटलोडरसीसी नामको जाँचकर्ताका अनुसार त्यो कोडले उपकरण, सुरक्षा र नेटवर्कबारे धेरै किसिमका जानकारी जाँच्न सक्थ्यो; यसले वास्तवमा सबै सङ्कलन गर्‍यो भन्ने होइन।"
+    }
+   ],
+   "sources": [
+    {
+     "name": "रोयटर्स (शीर्षक)",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
+    },
+    {
+     "name": "बिजनेस टुडे",
+     "url": "https://www.businesstoday.in/technology/news/story/were-sorry-anthropic-apologises-after-claude-privacy-backlash-disables-device-tracking-test-for-all-users-576128-2026-12-29"
+    }
+   ]
+  }
+ ]
+}
