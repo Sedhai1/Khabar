@@ -1,0 +1,128 @@
+{
+ "id": "2027-01-02-md",
+ "generated_at": "2027-01-02T12:21:00+05:45",
+ "markets": {
+  "as_of": "अमेरिकी बजार र ब्रेन्ट: बिहीबार, डिसेम्बर ३१ को बन्द · NEPSE: शुक्रबार, पुस १७ को बन्द · डलर: नेपाल राष्ट्र बैंकको शनिबार, पुस १८ को खरिद दर",
+  "items": [
+   {"name": "S&P 500", "value": 7265.61, "change_pct": -0.9, "source": "एपी (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"},
+   {"name": "Nasdaq Composite", "value": 24493.17, "change_pct": -1.0, "source": "एपी (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"},
+   {"name": "Dow Jones", "value": 49520.78, "change_pct": -0.9, "source": "एपी (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"},
+   {"name": "NEPSE", "value": 2531.05, "change_pct": -0.29, "source": "NepseTrading", "url": "https://nepsetrading.com/news/nepse-falls-749-points-to-close-at-253105-level"},
+   {"name": "डलर (USD→NPR)", "value": 149.4, "unit": "रु", "change_pct": null, "source": "कान्तिपुर (नेपाल राष्ट्र बैंकको दर)", "url": "https://ekantipur.com/business/2027/01/02/january-2-2027-whats-the-exchange-rate.html"},
+   {"name": "ब्रेन्ट तेल (प्रतिब्यारल)", "value": 90.33, "unit": "$", "change_pct": 7.1, "source": "Global Oil Shock", "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"}
+  ]
+ },
+ "stories": [
+  {
+   "section": "nepal",
+   "title": "सन् २०२६ मा नेपाल आउने विदेशी पर्यटक १२ लाख २० हजार नाघे, अहिलेसम्मकै धेरै",
+   "summary": "नेपाल पर्यटन बोर्डका अनुसार सन् २०२६ मा १२ लाख २० हजारभन्दा बढी विदेशी पर्यटक नेपाल आए। यसले कोभिड महामारीअघि सन् २०१९ मा बनेको कीर्तिमान तोडेको छ। काठमाडौं पोस्टका अनुसार सबैभन्दा धेरै भारतबाट करिब ३ लाख १२ हजार, चीनबाट १ लाख ३२ हजार र अमेरिकाबाट १ लाख १६ हजार आए। भोटेकोशी बाढी, पश्चिम एसियाको युद्ध र चुनावजस्ता घटना भएको वर्षमा यो सङ्ख्या आएको हो।",
+   "sides": [
+    {"who": "पर्यटन बोर्ड", "says": "कार्यकारी प्रमुख श्रद्धा श्रेष्ठले यसलाई ऐतिहासिक उपलब्धि भनेकी छन् र अन्तर्राष्ट्रिय बजारको भरोसा बढेको बताएकी छन्।"},
+    {"who": "ट्रेकिङ व्यवसायी", "says": "ट्रेकिङ एजेन्सीहरूको संघका अध्यक्ष केशव पाण्डेका अनुसार प्रचार, हवाई तथा अन्य सम्पर्क र नीतिका योजना लागू नभएसम्म सङ्ख्या बढेर मात्र लगानीकर्ता उत्साहित हुँदैनन्।"}
+   ],
+   "sources": [
+    {"name": "काठमाडौं पोस्ट", "url": "https://kathmandupost.com/money/2027/01/02/nepal-draws-record-tourists-despite-a-turbulent-year"},
+    {"name": "अनलाइनखबर (अंग्रेजी)", "url": "https://english.onlinekhabar.com/nepal-foreign-tourist-arrival-record.html"}
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "सहकारी पीडितको ८० अर्ब रुपैयाँमध्ये नौ महिनामा करिब १६ करोड मात्र फिर्ता",
+   "summary": "समस्याग्रस्त घोषणा गरिएका ३५ सहकारीका १ लाख ८ हजार १४७ बचतकर्ताले ८० अर्ब १८ करोड रुपैयाँ दाबी गरेका छन्। नयाँ सरकार बनेपछिको नौ महिनामा १० हजार २०४ जनाले करिब १६ करोड १५ लाख रुपैयाँ मात्र फिर्ता पाएका छन्। यो कुल दाबीको करिब ०.२ प्रतिशत हो।",
+   "sides": [
+    {"who": "बचतकर्ताको अभियान", "says": "कुशल केसीका अनुसार नौ महिनामा बाँकी रकमको एक प्रतिशत पनि फिर्ता भएन, र कर्जा मिलान गरेको रकमलाई फिर्ता मान्न मिल्दैन।"},
+    {"who": "समितिका पूर्वअध्यक्ष", "says": "दिल्लीराज आचार्यका अनुसार केही काम नै भएन भन्नु ठीक होइन, तर फिर्ता अपेक्षाभन्दा कम भएको हो।"}
+   ],
+   "sources": [
+    {"name": "कान्तिपुर", "url": "https://ekantipur.com/business/2027/01/02/only-rs-160-million-returned-to-cooperative-victims-in-9-months-leaving-rs-80-billion-stranded-24-23.html"},
+    {"name": "काठमाडौं पोस्ट", "url": "https://kathmandupost.com/national/2027/01/02/rs80-billion-in-cooperative-deposits-yet-to-be-returned"}
+   ]
+  },
+  {
+   "section": "nepal",
+   "title": "नेपाली कांग्रेसको प्रदेश अधिवेशन लुम्बिनीबाट सुरु",
+   "summary": "कांग्रेसको १५ औं महाधिवेशनअन्तर्गत सातमध्ये पहिलो प्रदेश अधिवेशन शनिबार बुटवलमा सुरु हुने कार्यक्रम छ। सभापति गगन थापाले दिउँसो १ बजे उद्घाटन गर्ने तय छ। अधिवेशनमा २ हजार ४ सय प्रतिनिधि छन् र प्रदेश सभापति पदमा तीन जना उम्मेदवार छन्। बाँकी पदमा सहमति खोजिँदै छ; सहमति नभए आइतबार मतदान हुनेछ।",
+   "sources": [
+    {"name": "लोकान्तर", "url": "https://lokaantar.com/story/336813/2027/1/2/politics/lumbini-congress-convention-336813"},
+    {"name": "हाम्रो अनलाइन", "url": "https://www.hamroonline.com/archives/147820"}
+   ]
+  },
+  {
+   "section": "world",
+   "title": "इरानमाथि अमेरिका–इजरायलको ठूलो हमला; सर्वोच्च नेता मारिए–नमारिएको पुष्टि भएन",
+   "summary": "अमेरिका र इजरायलले शनिबार बिहानै इरानमाथि फेरि संयुक्त हमला गरे। इरानी रेड क्रिसेन्टका अनुसार ३१ मध्ये २७ प्रान्तमा हमला भएको छ। ट्रम्पले सर्वोच्च नेता मोज्तबा खामेनी मारिएको सम्भावना ‘५०–५०, हुनसक्छ ७०–३०’ रहेको बताएका छन्। इरानी समाचार संस्था फार्सका अनुसार पूर्व आणविक वार्ताकार सइद जलिली मारिएका छन्। यो युद्ध फेब्रुअरी २०२६ मा सुरु भएको थियो र पछिल्ला केही महिना तुलनात्मक रूपमा शान्त थियो।",
+   "sides": [
+    {"who": "अमेरिका", "says": "इरानले अमेरिकी अधिकारीको हत्या गर्ने र अन्य हमलाको षड्यन्त्र गरेको ट्रम्प प्रशासनको आरोप छ। ट्रम्पले अब इरानसँग वार्ता गर्न इच्छुक नरहेको बताएका छन्।"},
+    {"who": "इरान", "says": "सर्वोच्च राष्ट्रिय सुरक्षा परिषद्‌को सचिवालयले इरान युद्ध नचाहने तर तयार रहेको, हमलाकारीलाई ‘ऐतिहासिक पाठ’ सिकाउने र सरकारी सेवा नरोकिने बताएको छ।"}
+   ],
+   "unverified": "खामेनीको अवस्था पुष्टि भएको छैन। हताहतको पूरा विवरण आएको छैन।",
+   "sources": [
+    {"name": "एपी (WRAL)", "url": "https://www.wral.com/news/ap/3bc20-iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/"},
+    {"name": "गल्फ न्युज", "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"},
+    {"name": "चाइना न्युज सर्भिस (चिनियाँ)", "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758818.shtml"},
+    {"name": "अनलाइनखबर", "url": "https://www.onlinekhabar.com/2027/01/2089268/us-attack-and-irans-counterattack-what-has-happened-so-far"}
+   ]
+  },
+  {
+   "section": "world",
+   "title": "इरानको जवाफी हमला खाडीसम्म; दुबईमा एक भारतीयको मृत्यु, उडान प्रभावित",
+   "summary": "इरानले इजरायलका साथै साउदी अरेबिया र कुवेतमा रहेका सैन्य ठेगानामा हमला गरेको दाबी गरेको छ। साउदीले पाँच र जोर्डनले सात ब्यालिस्टिक क्षेप्यास्त्र खसालेको बताएका छन्। दुबईमा रोकिएको हमलाको भग्नावशेष एउटा भवनमा खस्दा एक भारतीय नागरिकको मृत्यु भयो र दुई जना घाइते भए। युएईको हवाई क्षेत्र आंशिक बन्द हुँदा केही उडान ढिलो वा रद्द भए, र एमिरेट्सले दुबईबाट जाने उडानको चेक–इन रोकेको छ।",
+   "impact": "दुबई भएर यात्रा गर्ने नेपालीले विमानस्थल जानुअघि एयरलाइन्ससँग उडानको अवस्था बुझ्नुपर्ने अवस्था छ।",
+   "unverified": "खाडीमा रहेका कुनै नेपाली हताहत भएको वा काठमाडौंका उडान रद्द भएको खबर खुलेका स्रोतमा भेटिएन।",
+   "sources": [
+    {"name": "द नेसनल", "url": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/"},
+    {"name": "गल्फ न्युज", "url": "https://gulfnews.com/world/gulf/iran-fires-missiles-at-saudi-arabia-kuwait-and-israel-as-qatar-reports-attack-1.500802968"},
+    {"name": "अमर उजाला (हिन्दी)", "url": "https://www.amarujala.com/india-news/west-asia-tension-air-india-ai-express-indigo-intl-flights-hit-after-us-israel-strikes-on-iran-advisory-issued-2027-01-02"},
+    {"name": "आजतक (हिन्दी)", "url": "https://www.aajtak.in/world/story/israel-usa-attack-iran-retaliation-dubai-indian-national-killed-two-injured-ntc-acwi-dskc-2736735-2027-01-02"}
+   ]
+  },
+  {
+   "section": "world",
+   "title": "अमेरिकी डेमोक्र्याटले इरान युद्ध रोक्ने प्रस्ताव ल्याउने तयारी गरे",
+   "summary": "आइतबार बस्ने नयाँ अमेरिकी संसद्‌मा डेमोक्र्याट पार्टीको नियन्त्रण हुनेछ। पार्टीका नेताले संसद्‌को अनुमतिबिना इरानमा सेना प्रयोग रोक्ने प्रस्ताव चाँडै मतदानमा लैजाने बताएका छन्। केही सांसदले ट्रम्पविरुद्ध महाभियोग प्रस्ताव पनि दर्ता गर्ने तयारी गरेका छन्, तर एपीका अनुसार त्यसले व्यापक समर्थन पाउने सम्भावना कम छ।",
+   "sides": [
+    {"who": "डेमोक्र्याट", "says": "सिनेट नेता चक शुमरले यो युद्ध तुरुन्त अन्त्य हुनुपर्ने र ट्रम्पलाई रोक्न सबै संवैधानिक उपाय प्रयोग गरिने बताएका छन्।"},
+    {"who": "ह्वाइट हाउस", "says": "अधिकारी स्टेफन मिलरका अनुसार इरानले अमेरिकी अधिकारीको हत्या गर्न ठूलो प्रयास गरेको गुप्तचर जानकारी सार्वजनिक गरिएको छ; डेमोक्र्याटले त्यस्ता षड्यन्त्रकारीसामु आत्मसमर्पण खोजेको उनको आरोप छ।"}
+   ],
+   "sources": [
+    {"name": "एपी (ClickOnDetroit)", "url": "https://www.clickondetroit.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/"},
+    {"name": "बिजनेस स्ट्यान्डर्ड", "url": "https://www.business-standard.com/amp/world-news/us-democrats-vow-to-curb-trump-s-war-powers-after-fresh-strikes-on-iran-127010200068_1.html"}
+   ]
+  },
+  {
+   "section": "india_china",
+   "title": "भारतका दुई नयाँ बन्दरगाह प्रयोग गर्न नेपालको तयारी, तुरुन्तै सम्भव छैन",
+   "summary": "प्रधानमन्त्री बालेन्द्र शाहको भारत भ्रमणका बेला भएको समझदारीअनुसार नेपालले गुजरातको काण्डला र ओडिशाको पारादीप बन्दरगाहबाट तेस्रो देशसँग व्यापार गर्ने बाटो खुलाउन खोजेको छ। पारादीप पूर्वाधार तयार भएपछि मात्र खुल्नेछ। नेपालले वाणिज्य सचिवस्तरको बैठक भारतमा चैत वा जेठमा गर्न प्रस्ताव गरेको छ।",
+   "sides": [
+    {"who": "नेपाली अधिकारी", "says": "बैठकअघि दुवै बन्दरगाहका लागि कागजी र आधारभूत तयारी पूरा गर्ने प्रयास भइरहेको परराष्ट्रका एक अधिकारीको भनाइ छ।"},
+    {"who": "व्यापार विज्ञ", "says": "राजन शर्माका अनुसार यी बन्दरगाह तुरुन्त प्रयोग गर्न सकिँदैन, र कति खर्च बच्छ भन्ने अध्ययन भएको छैन।"}
+   ],
+   "impact": "नेपालले तेस्रो देशसँगको व्यापारका लागि कोलकाता, हल्दियाबाहेक थप बाटो पाउन सक्छ।",
+   "sources": [
+    {"name": "काठमाडौं पोस्ट", "url": "https://kathmandupost.com/money/2027/01/02/nepal-pushes-for-operationalising-promised-access-to-gujarat-and-odisha-ports"},
+    {"name": "कान्तिपुर", "url": "https://ekantipur.com/business/2027/01/01/nepal-india-ready-to-advance-trade-and-transit-talks-nepal-emphasizes-two-new-ports-31-54.html"}
+   ]
+  },
+  {
+   "section": "economy",
+   "title": "इरान तनावबीच सन् २०२६ को अन्त्यमा तेलको भाउ उकालो",
+   "summary": "अन्तर्राष्ट्रिय बजारमा ब्रेन्ट कच्चा तेल डिसेम्बर ३१ मा ७.१ प्रतिशत बढेर प्रतिब्यारल ९०.३३ डलरमा बन्द भयो। सीएनबीसीका अनुसार सन् २०२६ को वार्षिक वृद्धि पाँच वर्षयताकै धेरै हो। रोयटर्सका अनुसार इरानमाथिको नयाँ हमलाले तेलको भाउमा थप दबाब दिएको छ। सप्ताहन्त भएकाले हमलापछिको बजार भाउ आइसकेको छैन।",
+   "sources": [
+    {"name": "रोयटर्स (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"},
+    {"name": "Global Oil Shock", "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"},
+    {"name": "सीएनबीसी (शीर्षक)", "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"}
+   ]
+  },
+  {
+   "section": "ai",
+   "title": "न्युयोर्कमा शक्तिशाली AI बनाउने कम्पनीका लागि सुरक्षा कानुन लागू",
+   "summary": "अमेरिकाको न्युयोर्क राज्यमा RAISE नामको कानुन जनवरी १ देखि लागू भएको छ। यसले धेरै शक्तिशाली AI (कृत्रिम बुद्धिमत्ता) बनाउने कम्पनीले गम्भीर सुरक्षा घटना भए ७२ घण्टाभित्र राज्यलाई जानकारी दिनुपर्ने व्यवस्था गरेको छ। ज्यान जाने वा गम्भीर चोटको तत्काल जोखिम भए २४ घण्टाभित्रै प्रहरी वा सम्बन्धित निकायलाई खबर गर्नुपर्छ। वार्षिक ५० करोड डलरभन्दा बढी कमाइ हुने कम्पनीले सुरक्षा योजना पनि सार्वजनिक गर्नुपर्छ। ठूला कम्पनीलाई पहिलो उल्लंघनमा १० लाख डलरसम्म र त्यसपछि ३० लाख डलरसम्म जरिवाना हुन सक्छ।",
+   "sources": [
+    {"name": "इन्टरनेसनल बिजनेस टाइम्स", "url": "https://www.ibtimes.co.uk/new-york-raise-act-ai-safety-reporting-rules-1842372"},
+    {"name": "सीएनबीसी (शीर्षक)", "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"},
+    {"name": "Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/york-raise-act-takes-effect-155236401.html"}
+   ]
+  }
+ ]
+}
