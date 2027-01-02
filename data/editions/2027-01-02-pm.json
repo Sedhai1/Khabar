@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-02-pm",
+  "generated_at": "2027-01-02T18:18:00+05:45",
+  "markets": {
+    "as_of": "अमेरिकी बजार र ब्रेन्ट: बिहीबार, डिसेम्बर ३१ को बन्द · NEPSE: शुक्रबार, पुस १७ को बन्द · डलर: नेपाल राष्ट्र बैंकको शनिबार, पुस १८ को खरिद दर",
+    "items": [
+      {"name": "S&P 500", "value": 7265.61, "change_pct": -0.9, "source": "एपी (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"},
+      {"name": "Nasdaq Composite", "value": 24493.17, "change_pct": -1.0, "source": "एपी (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"},
+      {"name": "Dow Jones", "value": 49520.78, "change_pct": -0.9, "source": "एपी (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"},
+      {"name": "NEPSE", "value": 2531.05, "change_pct": -0.29, "source": "NepseTrading", "url": "https://nepsetrading.com/news/nepse-falls-749-points-to-close-at-253105-level"},
+      {"name": "डलर (USD→NPR)", "value": 149.4, "unit": "रु", "change_pct": null, "source": "कान्तिपुर (नेपाल राष्ट्र बैंकको दर)", "url": "https://ekantipur.com/business/2027/01/02/january-2-2027-whats-the-exchange-rate.html"},
+      {"name": "ब्रेन्ट तेल (प्रतिब्यारल)", "value": 90.33, "unit": "$", "change_pct": 7.1, "source": "Global Oil Shock", "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"}
+    ]
+  },
+  "stories": [
+    {
+      "section": "nepal",
+      "title": "पश्चिम एसियाका नेपालीलाई उच्च सतर्कता अपनाउन सरकारको आग्रह",
+      "summary": "इरान र खाडी क्षेत्रमा हमला बढेपछि परराष्ट्र मन्त्रालयले शनिबार पश्चिम एसियामा रहेका नेपालीलाई सकेसम्म घरभित्रै बस्न, अनावश्यक यात्रा नगर्न र हमलाका तस्बिर वा भिडियो नखिच्न भनेको छ। परिस्थिति सुरक्षित नभएसम्म त्यस क्षेत्रको यात्रा स्थगित गर्न पनि आग्रह गरिएको छ। दिउँसो प्रकाशित अनलाइनखबरको समाचारअनुसार त्यतिबेलासम्म कुनै नेपालीलाई क्षति पुगेको खबर थिएन। कुवेतस्थित नेपाली दूतावासले कुवेत र इराकका नेपालीका लागि हटलाइन (ह्वाट्सएप) +९६५ ६१००८९५६ दिएको छ। रातोपाटीका अनुसार साउदी अरबको सुरक्षा अवस्थाका कारण नेपाल एयरलाइन्सका दमाम उडान जनवरी १६–१७ सम्म रद्द छन्।",
+      "impact": "रातोपाटीले उद्धृत गरेको परराष्ट्र मन्त्रालयको सन् २०२६ मार्चको तथ्याङ्कअनुसार पश्चिम एसियामा वैधानिक रूपमा करिब १७ लाख २९ हजार नेपाली छन्।",
+      "sources": [
+        {"name": "कान्तिपुर", "url": "https://ekantipur.com/news/2027/01/02/embassy-urges-nepalis-in-kuwait-and-iraq-to-be-vigilant-32-53.html"},
+        {"name": "अनलाइनखबर", "url": "https://www.onlinekhabar.com/2027/01/2089304/from-israel-to-dubai-nepalis-in-fear-of-missiles"},
+        {"name": "रातोपाटी", "url": "https://www.ratopati.com/story/615894/dark-clouds-of-war-in-west-asia-nepali-workers-safety-concerns"},
+        {"name": "Nepal Japan", "url": "https://www.nepaljapan.com/01/02/754258/"}
+      ]
+    },
+    {
+      "section": "nepal",
+      "title": "कांग्रेसको लुम्बिनी प्रदेश अधिवेशन बुटवलमा सुरु",
+      "summary": "नेपाली कांग्रेसको लुम्बिनी प्रदेश अधिवेशन शनिबार बुटवलमा सुरु भएको छ। सभापति गगन थापाले त्यसको उद्घाटन गरे। उद्घाटनअघि १२ वटै जिल्लाका नेता र कार्यकर्ताले सहरमा र्‍याली निकालेका थिए। दुई दिने अधिवेशनले नयाँ प्रदेश नेतृत्व चुन्नेछ। प्रदेश सभापति पदमा भुवन श्रेष्ठ, राजु खनाल र सुरेन्द्रराज आचार्यले उम्मेदवारी दिएका छन्।",
+      "sources": [
+        {"name": "सङ्कल्प खबर", "url": "https://www.sankalpakhabar.com/news/2027/01/02/667494/"},
+        {"name": "रातोपाटी", "url": "https://www.ratopati.com/story/615787/nepali-congress-provincial-convention-begins-today-president-thapa-in-butwal"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "खामेनीलाई निशाना बनाएको इजरायली सेनाको पुष्टि; इरानका विदेशमन्त्री भन्छन्— उनी जीवित छन्",
+      "summary": "इजरायली सेनाका प्रवक्ताले शनिबारको हमलामा इरानका सर्वोच्च नेता मोज्तबा खामेनीलाई निशाना बनाइएको पुष्टि गरेका छन् र नतिजा हेरिरहेको बताएका छन्। अमेरिकी राष्ट्रपति ट्रम्पले उनी मारिएको सम्भावना ‘५०–५०, हुनसक्छ ७०–३०’ रहेको भनेका छन्। द गार्डियनलाई उद्धृत गर्दै रिपोर्ट.एजेडले इरानका विदेशमन्त्री अब्बास अराघचीले क्षेत्रीय नेताहरूलाई खामेनी जीवित रहेको बताएको लेखेको छ। सीएनएनले इरानी सरकारनिकट सञ्चारमाध्यमलाई उद्धृत गर्दै इरानमा कम्तीमा ३७ जना मारिएको जनाएको छ।",
+      "sides": [
+        {"who": "अमेरिका", "says": "ट्रम्पले इरानको बढ्दो आक्रामक व्यवहारलाई कारण बताएका छन् र इरानले रासायनिक हतियार बनाइरहेको आरोप लगाएका छन्। एपीका अनुसार उनले त्यसको प्रमाण दिएका छैनन्।"},
+        {"who": "इरान", "says": "इरानले आफूसँग रासायनिक हतियार नभएको बताएको छ। रिभोलुसनरी गार्ड (इरानको शक्तिशाली सेना) ले युद्ध कहिले सकिन्छ भन्ने कुरा इरानकै हातमा हुने भनेको छ।"}
+      ],
+      "unverified": "खामेनीको अवस्था स्वतन्त्र रूपमा पुष्टि भएको छैन। मृतकको सङ्ख्या प्रारम्भिक हो।",
+      "sources": [
+        {"name": "एबीसी (अस्ट्रेलिया)", "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"},
+        {"name": "एपी (News4Jax)", "url": "https://www.news4jax.com/news/politics/2027/01/02/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/"},
+        {"name": "सीबीएस न्युज", "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"},
+        {"name": "Report.az", "url": "https://report.az/en/other-countries/araghchi-denies-reports-of-mojtaba-khamenei-s-death"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "इरानको जवाफी हमला खाडीभर; कुवेतमा तीन इजिप्टेली नागरिकको मृत्यु",
+      "summary": "कुवेतको रक्षा मन्त्रालयका अनुसार आकाशमै रोकिएका इरानी क्षेप्यास्त्र र ड्रोनका टुक्रा खस्दा शनिबार तीन इजिप्टेली नागरिकको मृत्यु भयो र तीन जना घाइते भए। युएईमा पनि भग्नावशेषका कारण ज्यान गएको र मानिस घाइते भएको खबर छ। साउदी अरेबियाको राजधानी रियादस्थित अमेरिकी दूतावासमा ड्रोन हमलापछि आगो लागेको थियो। इराकी सेनाले बगदादको अमेरिकी दूतावासलाई पाँच ड्रोनले निशाना बनाएको बताएको छ। रोयटर्सलाई उद्धृत गर्दै एबीसीले हमला जारी रहे इरानले बन्दरगाह, तेल टर्मिनल र समुद्रमुनिका इन्टरनेट केबललाई निशाना बनाउन सक्ने जनाएको छ।",
+      "sides": [
+        {"who": "इरान", "says": "रिभोलुसनरी गार्डले अमेरिकी र इजरायली ठेगानामा क्षेप्यास्त्र र ड्रोन हमला गरेको बताएको छ।"},
+        {"who": "साउदी अरेबिया", "says": "इरानबाट आएका पाँच क्षेप्यास्त्र रोकेको र जवाफ दिने अधिकार आफूसँग रहेको बताएको छ।"}
+      ],
+      "unverified": "युएईका मृतक र घाइतेको सङ्ख्या स्रोतअनुसार फरक छ। बगदादको हमलाको जिम्मेवारी कसैले लिएको छैन।",
+      "sources": [
+        {"name": "गल्फ न्युज", "url": "https://gulfnews.com/world/mena/three-egyptians-killed-in-kuwait-following-iranian-missile-and-drone-attacks-1.500803460"},
+        {"name": "एबीसी (अस्ट्रेलिया)", "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"},
+        {"name": "सीबीएस न्युज", "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"},
+        {"name": "रोयटर्स (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5"}
+      ]
+    },
+    {
+      "section": "world",
+      "title": "नयाँ वर्षको युद्धविराम सकिएपछि रुस र युक्रेनका लामो दूरीका हमला फेरि सुरु",
+      "summary": "४८ घण्टे युद्धविराम सकिएपछि शुक्रबार राति दुवै पक्षले हमला गरे। युक्रेनका अनुसार रुसले क्षेप्यास्त्र र १०७ ड्रोन पठायो, र सुमी सहरमा तीन बालबालिकासहित १३ जना घाइते भए। रुसले कालो सागरमा युक्रेनी सेनाका लागि सामान बोकेको जहाजमा प्रहार गरेको र युक्रेनका ९१ ड्रोन खसालेको बताएको छ। अर्को युद्धविराम रुसी क्रिसमसका बेला हुने कार्यक्रम छ।",
+      "sides": [
+        {"who": "रुस", "says": "युद्धविरामका बेला आफूले त्यसको कडाइका साथ पालना गरेको र युक्रेनले हजारौं ड्रोन हमला गरेको रुसको भनाइ छ।"},
+        {"who": "युक्रेन", "says": "रुसले ड्रोन र गोलाबारीबाट हजारौं पटक युद्धविराम तोडेको र कम्तीमा ६ सर्वसाधारण मारिएको युक्रेनको भनाइ छ।"}
+      ],
+      "unverified": "दुवै पक्षका दाबी स्वतन्त्र रूपमा पुष्टि भएका छैनन्।",
+      "sources": [
+        {"name": "द इन्डिपेन्डेन्ट (Yahoo)", "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-110328588.html"},
+        {"name": "एसएफजी मिडिया", "url": "https://sfg.media/en/a/russia-and-ukraine-resume-long-range-strikes-after-new-year-truce/"},
+        {"name": "अल जजिरा", "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"}
+      ]
+    },
+    {
+      "section": "india_china",
+      "title": "इरानमाथिको हमलाको चीनद्वारा निन्दा; भारतले गहिरो चिन्ता जनायो",
+      "summary": "चीनको विदेश मन्त्रालयले शनिबार अमेरिका र इजरायलको हमलाको विरोध र निन्दा गर्दै सैन्य कारबाही तुरुन्त रोक्न आग्रह गर्‍यो। भारतका प्रधानमन्त्री मोदीले गहिरो चिन्ता जनाउँदै सबै पक्षलाई संयम अपनाउन भने। उनले सुरक्षा मामिलासम्बन्धी मन्त्रिपरिषद् समितिको बैठक पनि बोलाए। बैठकमा त्यस क्षेत्रका भारतीयको सुरक्षा र भारतको इन्धन आपूर्ति जोगाउने विषयमा जोड दिइयो।",
+      "sides": [
+        {"who": "चीन", "says": "सैन्य बलले समस्या समाधान हुँदैन, संवाद र वार्ता मात्र सही बाटो हो।"},
+        {"who": "भारत", "says": "नयाँ हमलाले क्षेत्रको शान्ति, विश्वको ऊर्जा सुरक्षा र व्यापारलाई असर गर्न सक्छ; दिगो समाधान संवाद र कूटनीतिबाटै आउँछ।"}
+      ],
+      "sources": [
+        {"name": "चाइना न्युज सर्भिस", "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759013.shtml"},
+        {"name": "आईएएनएस (Morung Express)", "url": "https://www.morungexpress.com/ccs-meet-pm-modi-stresses-safety-of-indians-in-gulf-nations-measures-to-ensure-energy-security"},
+        {"name": "The News Mill", "url": "https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/"}
+      ]
+    },
+    {
+      "section": "economy",
+      "title": "इरान युद्ध चर्किँदा खाडी आउने–जाने धेरै उडान रद्द वा ढिला",
+      "summary": "रातोपाटीका अनुसार शनिबार दुबईमा १५० भन्दा बढी उडान ढिला भए र करिब ३० उडान रद्द भए वा अन्यत्र मोडिए। एमिरेट्सले दुबईबाट जाने उडानको चेक–इन केही समयका लागि रोक्यो। भारतको इन्डिगो एयरलाइन्सले कुवेत, बहराइन, दोहा र युएईका उडान रद्द गरेको छ। एयर अरेबियाका काठमाडौंसहितका तोकिएका उडान भने त्यतिबेलासम्म चलिरहेका थिए। उडान तालिका छिटो फेरिन सक्ने भएकाले यो जानकारी बदलिन सक्छ।",
+      "impact": "खाडी आउने–जाने नेपालीले विमानस्थल जानुअघि सम्बन्धित वायुसेवासँग आफ्नो उडानको अवस्था बुझ्न कुवेतस्थित नेपाली दूतावासले सल्लाह दिएको छ।",
+      "sources": [
+        {"name": "रातोपाटी", "url": "https://www.ratopati.com/story/615847/air-travel-in-the-gulf-region-affected-after-us-iran-war"},
+        {"name": "अनलाइनखबर", "url": "https://www.onlinekhabar.com/2027/01/2089391/indian-airlines-cancel-several-flights-to-and-from-gulf-countries"},
+        {"name": "रोयटर्स (शीर्षक)", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5"},
+        {"name": "कान्तिपुर", "url": "https://ekantipur.com/news/2027/01/02/embassy-urges-nepalis-in-kuwait-and-iraq-to-be-vigilant-32-53.html"}
+      ]
+    },
+    {
+      "section": "ai",
+      "title": "क्यालिफोर्नियामा AI च्याटबोट भएका बालखेलौना बेच्न रोक",
+      "summary": "अमेरिकाको क्यालिफोर्निया राज्यमा जनवरी १ देखि AI (कृत्रिम बुद्धिमत्ता) सम्बन्धी नयाँ कानुन लागू भएका छन्। एउटा कानुनले १६ वर्षमुनिका बालबालिकाका लागि च्याटबोट (मान्छेजस्तै कुरा गर्ने कम्प्युटर कार्यक्रम) राखिएका खेलौना बनाउन र बेच्न सन् २०३१ सम्म रोक लगाएको छ। अर्को कानुनअनुसार वार्षिक ५० करोड डलरभन्दा बढी कमाउने कम्पनीले ग्राहक सेवामा फोन गर्नेलाई मान्छेसँग जोडिदिने प्रयास गर्नुपर्छ, र तिनका च्याटबोटले आफूलाई मान्छे भनेर देखाउन पाउँदैनन्। AI का कारण कर्मचारी हटाउने कम्पनीले सूचनामा त्यो कुरा खुलाउनुपर्ने व्यवस्था पनि छ।",
+      "sources": [
+        {"name": "न्युजविक (Yahoo)", "url": "https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html"},
+        {"name": "Chip Dispatch", "url": "https://chipdispatch.com/articles/four-year-ban-on-ai-chatbot-toys-for-under-16s-takes-effect-in-california"}
+      ]
+    }
+  ]
+}
